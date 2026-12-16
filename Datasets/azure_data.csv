@@ -1,0 +1,1501 @@
+BillingAccountId,SubscriptionId,ResourceGroup,ResourceLocation,ProductName,MeterCategory,MeterName,Date,Quantity,UnitOfMeasure,Currency,CostInBillingCurrency
+BA1003,SUB103,Development,Europe,Virtual Machines,Database,Hot LRS,2026-01-01 00:00:00,343.65,Hours,USD,199.44
+BA1001,SUB103,Development,Europe,SQL Database,Compute,D2s v3,2026-01-01 01:00:00,122.56,Hours,USD,148.02
+BA1003,SUB101,Analytics,Central India,Azure Functions,Storage,SQL S0,2026-01-01 02:00:00,399.48,Hours,USD,25.13
+BA1003,SUB101,Testing,Central India,Azure Functions,Compute,Bandwidth,2026-01-01 03:00:00,54.41,Requests,USD,137.46
+BA1001,SUB101,Testing,Europe,SQL Database,Storage,SQL S0,2026-01-01 04:00:00,390.57,GB,USD,175.98
+BA1001,SUB102,Testing,Central India,Virtual Machines,Compute,Bandwidth,2026-01-01 05:00:00,455.19,GB,USD,198.38
+BA1003,SUB101,Analytics,Central India,SQL Database,Database,Bandwidth,2026-01-01 06:00:00,192.03,GB,USD,157.65
+BA1002,SUB103,Development,East US,SQL Database,Compute,SQL S0,2026-01-01 07:00:00,315.69,Requests,USD,39.01
+BA1003,SUB101,Analytics,East US,Azure Functions,Networking,Hot LRS,2026-01-01 08:00:00,215.64,GB,USD,177.83
+BA1003,SUB103,Development,Central India,Virtual Machines,Storage,Bandwidth,2026-01-01 09:00:00,219.44,Requests,USD,169.66
+BA1003,SUB102,Analytics,Europe,Blob Storage,Storage,SQL S0,2026-01-01 10:00:00,155.88,GB,USD,7.08
+BA1003,SUB103,Analytics,West US,Virtual Machines,Database,D2s v3,2026-01-01 11:00:00,381.3,Hours,USD,103.53
+BA1001,SUB103,Development,Europe,SQL Database,Storage,SQL S0,2026-01-01 12:00:00,468.15,Requests,USD,83.9
+BA1003,SUB101,Testing,West US,SQL Database,Networking,D2s v3,2026-01-01 13:00:00,470.43,GB,USD,167.68
+BA1002,SUB101,Development,Europe,SQL Database,Compute,Bandwidth,2026-01-01 14:00:00,88.22,Hours,USD,54.82
+BA1001,SUB103,Production,East US,Virtual Machines,Database,SQL S0,2026-01-01 15:00:00,437.5,Hours,USD,148.13
+BA1002,SUB101,Production,Central India,Azure Functions,Networking,SQL S0,2026-01-01 16:00:00,368.98,Hours,USD,228.39
+BA1002,SUB102,Development,Central India,SQL Database,Storage,D2s v3,2026-01-01 17:00:00,127.17,Requests,USD,199.65
+BA1002,SUB102,Analytics,East US,SQL Database,Storage,SQL S0,2026-01-01 18:00:00,34.58,Requests,USD,230.44
+BA1002,SUB101,Production,West US,Virtual Machines,Networking,SQL S0,2026-01-01 19:00:00,134.73,GB,USD,244.65
+BA1001,SUB102,Production,West US,Blob Storage,Compute,Bandwidth,2026-01-01 20:00:00,456.19,Hours,USD,3.66
+BA1001,SUB101,Analytics,West US,Blob Storage,Compute,SQL S0,2026-01-01 21:00:00,316.96,GB,USD,156.06
+BA1002,SUB103,Analytics,East US,Azure Functions,Database,Hot LRS,2026-01-01 22:00:00,360.81,GB,USD,103.8
+BA1002,SUB103,Testing,West US,Azure Functions,Storage,D2s v3,2026-01-01 23:00:00,129.32,Hours,USD,215.1
+BA1001,SUB102,Analytics,East US,SQL Database,Networking,SQL S0,2026-01-02 00:00:00,359.97,GB,USD,63.7
+BA1001,SUB101,Development,Europe,Virtual Machines,Compute,D2s v3,2026-01-02 01:00:00,15.03,Requests,USD,245.28
+BA1001,SUB101,Development,Europe,SQL Database,Database,D2s v3,2026-01-02 02:00:00,188.29,GB,USD,153.81
+BA1003,SUB102,Testing,East US,Azure Functions,Storage,D2s v3,2026-01-02 03:00:00,313.75,Hours,USD,198.59
+BA1003,SUB103,Production,Central India,Virtual Machines,Storage,SQL S0,2026-01-02 04:00:00,73.9,Requests,USD,22.31
+BA1003,SUB102,Production,Europe,Virtual Machines,Database,SQL S0,2026-01-02 05:00:00,411.68,Requests,USD,46.68
+BA1002,SUB103,Analytics,West US,Azure Functions,Database,D2s v3,2026-01-02 06:00:00,118.28,GB,USD,189.84
+BA1003,SUB101,Development,East US,Blob Storage,Compute,Hot LRS,2026-01-02 07:00:00,326.49,GB,USD,6.47
+BA1002,SUB103,Production,West US,Blob Storage,Networking,D2s v3,2026-01-02 08:00:00,203.19,Requests,USD,204.4
+BA1002,SUB102,Testing,West US,Virtual Machines,Storage,Hot LRS,2026-01-02 09:00:00,298.43,GB,USD,4.47
+BA1003,SUB101,Testing,Central India,SQL Database,Networking,D2s v3,2026-01-02 10:00:00,54.62,Hours,USD,164.62
+BA1002,SUB102,Development,West US,Blob Storage,Storage,Bandwidth,2026-01-02 11:00:00,9.44,GB,USD,91.91
+BA1003,SUB102,Testing,Central India,SQL Database,Storage,D2s v3,2026-01-02 12:00:00,454.87,GB,USD,153.26
+BA1003,SUB103,Testing,Europe,Blob Storage,Networking,D2s v3,2026-01-02 13:00:00,135.55,Requests,USD,174.31
+BA1001,SUB102,Development,East US,Blob Storage,Database,SQL S0,2026-01-02 14:00:00,410.02,GB,USD,86.28
+BA1003,SUB103,Analytics,West US,SQL Database,Compute,Hot LRS,2026-01-02 15:00:00,499.68,GB,USD,27.88
+BA1001,SUB101,Analytics,East US,Azure Functions,Storage,Bandwidth,2026-01-02 16:00:00,106.5,GB,USD,18.34
+BA1003,SUB103,Testing,West US,Blob Storage,Database,Hot LRS,2026-01-02 17:00:00,133.32,Hours,USD,147.65
+BA1003,SUB101,Analytics,East US,Blob Storage,Storage,Bandwidth,2026-01-02 18:00:00,331.77,GB,USD,130.64
+BA1001,SUB103,Analytics,West US,SQL Database,Compute,D2s v3,2026-01-02 19:00:00,482.76,Hours,USD,185.81
+BA1001,SUB102,Testing,West US,Azure Functions,Storage,SQL S0,2026-01-02 20:00:00,457.99,Hours,USD,127.92
+BA1003,SUB103,Analytics,West US,Blob Storage,Compute,SQL S0,2026-01-02 21:00:00,251.93,Hours,USD,106.19
+BA1002,SUB103,Testing,West US,Blob Storage,Compute,Hot LRS,2026-01-02 22:00:00,397.76,Hours,USD,100.12
+BA1001,SUB101,Production,West US,Azure Functions,Storage,SQL S0,2026-01-02 23:00:00,68.74,Requests,USD,7.59
+BA1002,SUB102,Development,West US,Blob Storage,Storage,Hot LRS,2026-01-03 00:00:00,488.74,Hours,USD,84.55
+BA1002,SUB103,Development,West US,Azure Functions,Compute,Hot LRS,2026-01-03 01:00:00,482.21,GB,USD,244.03
+BA1002,SUB102,Analytics,West US,Azure Functions,Database,Bandwidth,2026-01-03 02:00:00,82.7,Hours,USD,218.52
+BA1001,SUB103,Analytics,West US,SQL Database,Networking,Hot LRS,2026-01-03 03:00:00,150.41,GB,USD,83.02
+BA1002,SUB103,Analytics,East US,Virtual Machines,Compute,Bandwidth,2026-01-03 04:00:00,50.98,Hours,USD,147.36
+BA1001,SUB102,Development,Central India,Azure Functions,Storage,SQL S0,2026-01-03 05:00:00,136.59,Requests,USD,211.98
+BA1002,SUB103,Production,West US,SQL Database,Storage,Hot LRS,2026-01-03 06:00:00,408.16,Hours,USD,110.88
+BA1003,SUB102,Production,Central India,Virtual Machines,Database,Hot LRS,2026-01-03 07:00:00,189.78,Hours,USD,5.47
+BA1003,SUB103,Development,West US,Blob Storage,Networking,D2s v3,2026-01-03 08:00:00,45.11,Requests,USD,19.55
+BA1001,SUB101,Production,West US,Virtual Machines,Compute,Hot LRS,2026-01-03 09:00:00,171.77,Hours,USD,128.09
+BA1003,SUB102,Development,East US,Azure Functions,Compute,Hot LRS,2026-01-03 10:00:00,490.71,GB,USD,242.39
+BA1003,SUB103,Production,Europe,Azure Functions,Networking,D2s v3,2026-01-03 11:00:00,315.21,Hours,USD,173.61
+BA1002,SUB103,Testing,Europe,Azure Functions,Compute,D2s v3,2026-01-03 12:00:00,208.66,Hours,USD,18.66
+BA1001,SUB101,Testing,East US,Azure Functions,Networking,SQL S0,2026-01-03 13:00:00,84.1,Hours,USD,48.15
+BA1002,SUB102,Development,Central India,Azure Functions,Storage,Hot LRS,2026-01-03 14:00:00,493.1,Requests,USD,193.06
+BA1002,SUB103,Production,Europe,SQL Database,Networking,SQL S0,2026-01-03 15:00:00,410.6,Hours,USD,210.52
+BA1002,SUB101,Analytics,East US,Azure Functions,Compute,SQL S0,2026-01-03 16:00:00,141.46,Hours,USD,154.81
+BA1002,SUB103,Production,East US,SQL Database,Networking,D2s v3,2026-01-03 17:00:00,35.96,GB,USD,161.46
+BA1002,SUB102,Testing,Europe,Blob Storage,Database,Bandwidth,2026-01-03 18:00:00,29.26,Hours,USD,8.06
+BA1002,SUB103,Testing,Central India,Azure Functions,Storage,SQL S0,2026-01-03 19:00:00,61.07,Hours,USD,207.3
+BA1002,SUB103,Production,East US,Azure Functions,Storage,Bandwidth,2026-01-03 20:00:00,290.8,Hours,USD,197.28
+BA1001,SUB103,Production,West US,Virtual Machines,Networking,Hot LRS,2026-01-03 21:00:00,464.45,Hours,USD,65.5
+BA1003,SUB103,Analytics,Central India,Blob Storage,Compute,D2s v3,2026-01-03 22:00:00,248.87,GB,USD,177.46
+BA1002,SUB101,Analytics,Central India,Azure Functions,Database,Hot LRS,2026-01-03 23:00:00,421.63,GB,USD,54.5
+BA1002,SUB101,Production,Europe,Azure Functions,Storage,Hot LRS,2026-01-04 00:00:00,223.5,Requests,USD,11.04
+BA1002,SUB102,Production,Europe,Blob Storage,Storage,D2s v3,2026-01-04 01:00:00,354.58,Hours,USD,51.08
+BA1002,SUB101,Production,West US,SQL Database,Compute,Hot LRS,2026-01-04 02:00:00,366.2,Requests,USD,45.48
+BA1002,SUB101,Production,East US,Azure Functions,Compute,D2s v3,2026-01-04 03:00:00,87.81,Requests,USD,85.1
+BA1002,SUB102,Development,Europe,Virtual Machines,Database,Bandwidth,2026-01-04 04:00:00,181.25,Hours,USD,105.19
+BA1003,SUB101,Production,Europe,Azure Functions,Networking,Hot LRS,2026-01-04 05:00:00,319.01,GB,USD,127.63
+BA1003,SUB101,Analytics,Central India,Virtual Machines,Compute,D2s v3,2026-01-04 06:00:00,36.28,GB,USD,119.71
+BA1002,SUB102,Testing,Europe,Virtual Machines,Networking,SQL S0,2026-01-04 07:00:00,181.41,Hours,USD,68.4
+BA1003,SUB102,Development,Europe,Azure Functions,Database,Hot LRS,2026-01-04 08:00:00,267.86,Hours,USD,8.26
+BA1001,SUB102,Production,Europe,Azure Functions,Networking,Bandwidth,2026-01-04 09:00:00,498.12,GB,USD,151.67
+BA1002,SUB103,Testing,Europe,Virtual Machines,Storage,D2s v3,2026-01-04 10:00:00,237.79,Hours,USD,99.54
+BA1001,SUB103,Development,Central India,Blob Storage,Networking,Hot LRS,2026-01-04 11:00:00,408.21,Hours,USD,75.37
+BA1001,SUB102,Testing,West US,Blob Storage,Database,Hot LRS,2026-01-04 12:00:00,216.6,Hours,USD,216.87
+BA1002,SUB102,Production,West US,Azure Functions,Database,Hot LRS,2026-01-04 13:00:00,398.4,GB,USD,186.94
+BA1003,SUB102,Production,East US,SQL Database,Database,Bandwidth,2026-01-04 14:00:00,298.11,Requests,USD,214.58
+BA1001,SUB103,Analytics,Europe,Blob Storage,Networking,D2s v3,2026-01-04 15:00:00,443.41,Requests,USD,124.25
+BA1002,SUB103,Production,Central India,Azure Functions,Storage,SQL S0,2026-01-04 16:00:00,206.06,Hours,USD,33.6
+BA1001,SUB101,Production,East US,Blob Storage,Compute,SQL S0,2026-01-04 17:00:00,302.55,GB,USD,174.36
+BA1001,SUB101,Development,East US,SQL Database,Storage,SQL S0,2026-01-04 18:00:00,315.38,Hours,USD,52.31
+BA1001,SUB102,Analytics,West US,Azure Functions,Networking,D2s v3,2026-01-04 19:00:00,209.27,GB,USD,110.87
+BA1001,SUB103,Development,Central India,SQL Database,Networking,SQL S0,2026-01-04 20:00:00,73.01,Hours,USD,17.19
+BA1003,SUB103,Testing,Central India,Azure Functions,Compute,Bandwidth,2026-01-04 21:00:00,47.69,GB,USD,206.5
+BA1001,SUB103,Production,Central India,SQL Database,Networking,D2s v3,2026-01-04 22:00:00,9.32,GB,USD,32.36
+BA1001,SUB102,Testing,West US,Blob Storage,Database,Hot LRS,2026-01-04 23:00:00,436.89,Requests,USD,225.87
+BA1001,SUB101,Development,West US,Blob Storage,Database,Bandwidth,2026-01-05 00:00:00,119.0,Hours,USD,216.19
+BA1003,SUB102,Production,West US,SQL Database,Database,Hot LRS,2026-01-05 01:00:00,106.54,Requests,USD,116.68
+BA1001,SUB101,Production,West US,SQL Database,Database,SQL S0,2026-01-05 02:00:00,368.28,Requests,USD,186.35
+BA1001,SUB101,Development,West US,SQL Database,Database,Bandwidth,2026-01-05 03:00:00,160.69,GB,USD,155.24
+BA1003,SUB102,Development,Europe,Azure Functions,Networking,D2s v3,2026-01-05 04:00:00,253.52,Hours,USD,200.97
+BA1003,SUB101,Development,Europe,Blob Storage,Compute,Bandwidth,2026-01-05 05:00:00,82.09,GB,USD,108.52
+BA1003,SUB101,Development,Central India,Azure Functions,Compute,Hot LRS,2026-01-05 06:00:00,479.91,GB,USD,196.67
+BA1001,SUB103,Development,East US,Blob Storage,Database,D2s v3,2026-01-05 07:00:00,425.94,GB,USD,116.15
+BA1003,SUB101,Production,Central India,Virtual Machines,Networking,Bandwidth,2026-01-05 08:00:00,432.03,Hours,USD,235.3
+BA1003,SUB102,Development,East US,Azure Functions,Storage,Bandwidth,2026-01-05 09:00:00,203.98,Hours,USD,122.11
+BA1001,SUB102,Production,West US,Blob Storage,Storage,Bandwidth,2026-01-05 10:00:00,381.42,GB,USD,116.19
+BA1003,SUB101,Production,East US,Blob Storage,Networking,Bandwidth,2026-01-05 11:00:00,72.79,Hours,USD,196.48
+BA1001,SUB103,Development,Central India,Azure Functions,Database,D2s v3,2026-01-05 12:00:00,5.3,GB,USD,205.57
+BA1002,SUB103,Development,Central India,Azure Functions,Compute,Hot LRS,2026-01-05 13:00:00,10.97,Hours,USD,139.07
+BA1003,SUB101,Analytics,East US,Blob Storage,Networking,Bandwidth,2026-01-05 14:00:00,293.71,Hours,USD,45.77
+BA1002,SUB101,Production,Europe,Azure Functions,Storage,D2s v3,2026-01-05 15:00:00,228.24,Requests,USD,117.47
+BA1001,SUB102,Development,West US,SQL Database,Storage,Hot LRS,2026-01-05 16:00:00,259.49,GB,USD,242.05
+BA1003,SUB101,Development,West US,Azure Functions,Storage,Bandwidth,2026-01-05 17:00:00,4.72,Requests,USD,188.49
+BA1001,SUB103,Development,Central India,Azure Functions,Database,Hot LRS,2026-01-05 18:00:00,211.92,Requests,USD,202.98
+BA1002,SUB101,Analytics,Europe,Azure Functions,Storage,Hot LRS,2026-01-05 19:00:00,359.32,GB,USD,9.17
+BA1001,SUB102,Analytics,East US,Blob Storage,Networking,D2s v3,2026-01-05 20:00:00,221.9,GB,USD,117.5
+BA1003,SUB102,Testing,West US,SQL Database,Networking,Hot LRS,2026-01-05 21:00:00,366.38,Hours,USD,162.01
+BA1003,SUB102,Production,Europe,Virtual Machines,Storage,D2s v3,2026-01-05 22:00:00,117.28,GB,USD,207.68
+BA1002,SUB102,Testing,West US,Virtual Machines,Networking,Bandwidth,2026-01-05 23:00:00,406.76,Requests,USD,13.27
+BA1001,SUB102,Development,Europe,SQL Database,Storage,Hot LRS,2026-01-06 00:00:00,294.63,Requests,USD,213.26
+BA1003,SUB101,Analytics,Europe,SQL Database,Storage,Hot LRS,2026-01-06 01:00:00,106.17,GB,USD,137.55
+BA1002,SUB101,Analytics,Central India,SQL Database,Compute,SQL S0,2026-01-06 02:00:00,119.12,Requests,USD,50.13
+BA1003,SUB101,Testing,West US,Blob Storage,Database,Bandwidth,2026-01-06 03:00:00,314.39,Hours,USD,80.0
+BA1003,SUB101,Analytics,East US,Virtual Machines,Database,Bandwidth,2026-01-06 04:00:00,415.14,Requests,USD,71.2
+BA1001,SUB102,Development,Central India,SQL Database,Compute,SQL S0,2026-01-06 05:00:00,208.4,Hours,USD,133.18
+BA1003,SUB103,Analytics,Central India,Blob Storage,Compute,SQL S0,2026-01-06 06:00:00,129.89,Requests,USD,13.87
+BA1001,SUB101,Testing,East US,Virtual Machines,Database,D2s v3,2026-01-06 07:00:00,433.64,Hours,USD,40.48
+BA1003,SUB103,Development,Central India,Azure Functions,Storage,D2s v3,2026-01-06 08:00:00,334.96,Hours,USD,203.36
+BA1002,SUB101,Testing,Europe,Blob Storage,Storage,Hot LRS,2026-01-06 09:00:00,224.59,GB,USD,34.02
+BA1003,SUB101,Analytics,Europe,Virtual Machines,Database,Hot LRS,2026-01-06 10:00:00,244.46,Hours,USD,59.12
+BA1001,SUB103,Testing,West US,Blob Storage,Storage,Hot LRS,2026-01-06 11:00:00,102.92,GB,USD,113.89
+BA1001,SUB102,Testing,West US,Virtual Machines,Compute,Hot LRS,2026-01-06 12:00:00,313.77,Requests,USD,129.76
+BA1002,SUB101,Production,East US,Virtual Machines,Storage,D2s v3,2026-01-06 13:00:00,180.01,Requests,USD,191.14
+BA1003,SUB101,Analytics,West US,Azure Functions,Storage,Bandwidth,2026-01-06 14:00:00,497.83,Requests,USD,112.39
+BA1003,SUB101,Analytics,Europe,Blob Storage,Networking,Hot LRS,2026-01-06 15:00:00,240.61,Hours,USD,197.68
+BA1002,SUB103,Testing,East US,SQL Database,Networking,Bandwidth,2026-01-06 16:00:00,243.46,Requests,USD,154.97
+BA1003,SUB102,Production,East US,Azure Functions,Networking,Hot LRS,2026-01-06 17:00:00,283.36,Requests,USD,29.16
+BA1003,SUB103,Analytics,West US,Azure Functions,Storage,SQL S0,2026-01-06 18:00:00,458.46,GB,USD,39.93
+BA1001,SUB103,Development,Europe,Virtual Machines,Database,Hot LRS,2026-01-06 19:00:00,400.61,GB,USD,109.82
+BA1003,SUB102,Testing,East US,SQL Database,Compute,Hot LRS,2026-01-06 20:00:00,226.11,Requests,USD,99.83
+BA1003,SUB103,Analytics,Europe,Blob Storage,Storage,Hot LRS,2026-01-06 21:00:00,359.63,Requests,USD,186.14
+BA1002,SUB102,Development,Europe,SQL Database,Database,D2s v3,2026-01-06 22:00:00,293.53,Hours,USD,145.6
+BA1002,SUB101,Analytics,Europe,SQL Database,Storage,SQL S0,2026-01-06 23:00:00,246.69,Hours,USD,97.65
+BA1001,SUB102,Development,West US,SQL Database,Compute,Hot LRS,2026-01-07 00:00:00,96.97,Requests,USD,43.52
+BA1003,SUB101,Testing,Central India,SQL Database,Storage,Hot LRS,2026-01-07 01:00:00,232.5,GB,USD,57.48
+BA1003,SUB103,Analytics,Central India,SQL Database,Compute,Bandwidth,2026-01-07 02:00:00,123.66,Requests,USD,144.3
+BA1003,SUB103,Analytics,East US,Virtual Machines,Storage,SQL S0,2026-01-07 03:00:00,457.51,Hours,USD,106.44
+BA1001,SUB101,Production,Europe,Virtual Machines,Compute,Hot LRS,2026-01-07 04:00:00,168.37,GB,USD,129.22
+BA1001,SUB103,Testing,West US,Azure Functions,Storage,Bandwidth,2026-01-07 05:00:00,476.18,GB,USD,43.5
+BA1002,SUB102,Development,Europe,Virtual Machines,Compute,Bandwidth,2026-01-07 06:00:00,266.99,Hours,USD,166.06
+BA1001,SUB101,Analytics,Europe,Azure Functions,Networking,D2s v3,2026-01-07 07:00:00,316.14,Requests,USD,213.28
+BA1003,SUB103,Analytics,West US,Azure Functions,Storage,Bandwidth,2026-01-07 08:00:00,271.93,Requests,USD,65.23
+BA1003,SUB101,Development,Central India,Blob Storage,Storage,Hot LRS,2026-01-07 09:00:00,65.56,Requests,USD,123.39
+BA1001,SUB102,Testing,Europe,SQL Database,Database,D2s v3,2026-01-07 10:00:00,188.53,Hours,USD,243.91
+BA1003,SUB102,Production,Europe,Virtual Machines,Database,D2s v3,2026-01-07 11:00:00,50.47,GB,USD,83.98
+BA1003,SUB103,Production,Central India,Blob Storage,Compute,Hot LRS,2026-01-07 12:00:00,311.85,Hours,USD,149.17
+BA1001,SUB102,Analytics,West US,Virtual Machines,Storage,SQL S0,2026-01-07 13:00:00,223.99,Requests,USD,23.46
+BA1001,SUB101,Development,East US,Azure Functions,Compute,Bandwidth,2026-01-07 14:00:00,389.21,Hours,USD,151.9
+BA1003,SUB102,Analytics,Central India,Virtual Machines,Networking,D2s v3,2026-01-07 15:00:00,111.01,GB,USD,23.32
+BA1003,SUB101,Development,East US,SQL Database,Database,SQL S0,2026-01-07 16:00:00,83.12,Hours,USD,239.85
+BA1003,SUB101,Production,East US,Azure Functions,Compute,Hot LRS,2026-01-07 17:00:00,203.76,Requests,USD,179.2
+BA1002,SUB102,Testing,Central India,Azure Functions,Compute,Bandwidth,2026-01-07 18:00:00,463.37,GB,USD,197.25
+BA1002,SUB103,Development,Europe,Blob Storage,Database,Bandwidth,2026-01-07 19:00:00,355.5,Hours,USD,176.32
+BA1002,SUB102,Production,East US,SQL Database,Storage,D2s v3,2026-01-07 20:00:00,210.04,Hours,USD,147.84
+BA1001,SUB101,Analytics,East US,Azure Functions,Compute,Bandwidth,2026-01-07 21:00:00,259.12,GB,USD,113.03
+BA1002,SUB101,Development,West US,SQL Database,Database,Bandwidth,2026-01-07 22:00:00,43.02,GB,USD,214.73
+BA1001,SUB102,Testing,Europe,Virtual Machines,Storage,Bandwidth,2026-01-07 23:00:00,492.3,Requests,USD,239.25
+BA1001,SUB103,Analytics,East US,SQL Database,Networking,Bandwidth,2026-01-08 00:00:00,333.54,GB,USD,125.26
+BA1002,SUB103,Analytics,West US,Azure Functions,Database,Hot LRS,2026-01-08 01:00:00,143.42,Requests,USD,232.95
+BA1002,SUB101,Production,Europe,Blob Storage,Compute,SQL S0,2026-01-08 02:00:00,293.32,Hours,USD,146.25
+BA1002,SUB101,Development,Central India,Azure Functions,Networking,Hot LRS,2026-01-08 03:00:00,55.63,Requests,USD,135.06
+BA1003,SUB103,Analytics,Central India,SQL Database,Storage,Hot LRS,2026-01-08 04:00:00,482.95,Hours,USD,114.17
+BA1002,SUB102,Testing,West US,SQL Database,Storage,D2s v3,2026-01-08 05:00:00,88.22,GB,USD,53.11
+BA1003,SUB101,Development,Central India,Azure Functions,Database,Bandwidth,2026-01-08 06:00:00,324.37,Hours,USD,1.93
+BA1001,SUB101,Testing,East US,SQL Database,Database,Hot LRS,2026-01-08 07:00:00,123.48,GB,USD,61.14
+BA1003,SUB103,Analytics,Europe,Virtual Machines,Database,Bandwidth,2026-01-08 08:00:00,359.06,Hours,USD,127.92
+BA1002,SUB102,Testing,East US,Azure Functions,Storage,Hot LRS,2026-01-08 09:00:00,388.63,Hours,USD,95.61
+BA1001,SUB103,Production,East US,Blob Storage,Networking,Hot LRS,2026-01-08 10:00:00,337.04,Hours,USD,112.67
+BA1001,SUB102,Testing,Central India,Azure Functions,Storage,D2s v3,2026-01-08 11:00:00,307.64,Hours,USD,245.18
+BA1001,SUB102,Development,East US,Virtual Machines,Compute,SQL S0,2026-01-08 12:00:00,446.34,Requests,USD,88.22
+BA1003,SUB102,Testing,Central India,Virtual Machines,Storage,SQL S0,2026-01-08 13:00:00,40.23,Hours,USD,113.59
+BA1002,SUB101,Testing,Europe,Virtual Machines,Compute,Hot LRS,2026-01-08 14:00:00,166.13,Requests,USD,34.25
+BA1001,SUB103,Production,Europe,Virtual Machines,Networking,D2s v3,2026-01-08 15:00:00,124.9,GB,USD,12.94
+BA1001,SUB103,Testing,East US,Virtual Machines,Database,Bandwidth,2026-01-08 16:00:00,494.02,GB,USD,194.08
+BA1001,SUB102,Testing,West US,Blob Storage,Database,Bandwidth,2026-01-08 17:00:00,195.31,Requests,USD,143.1
+BA1003,SUB101,Analytics,Central India,SQL Database,Storage,Hot LRS,2026-01-08 18:00:00,366.57,GB,USD,190.42
+BA1003,SUB101,Analytics,Central India,Virtual Machines,Database,SQL S0,2026-01-08 19:00:00,342.68,GB,USD,38.32
+BA1002,SUB103,Development,East US,Virtual Machines,Networking,D2s v3,2026-01-08 20:00:00,106.83,Hours,USD,143.39
+BA1003,SUB101,Analytics,Central India,Azure Functions,Database,SQL S0,2026-01-08 21:00:00,120.26,Hours,USD,64.16
+BA1001,SUB101,Analytics,Central India,Blob Storage,Storage,Bandwidth,2026-01-08 22:00:00,141.36,Hours,USD,57.79
+BA1002,SUB102,Analytics,West US,Blob Storage,Networking,SQL S0,2026-01-08 23:00:00,206.15,Requests,USD,3.87
+BA1001,SUB101,Analytics,West US,SQL Database,Compute,Bandwidth,2026-01-09 00:00:00,117.93,Requests,USD,33.45
+BA1001,SUB102,Production,East US,Blob Storage,Storage,D2s v3,2026-01-09 01:00:00,10.81,GB,USD,78.01
+BA1003,SUB103,Analytics,West US,Azure Functions,Compute,D2s v3,2026-01-09 02:00:00,439.82,Hours,USD,30.1
+BA1002,SUB101,Production,East US,Azure Functions,Networking,Hot LRS,2026-01-09 03:00:00,482.84,Requests,USD,246.48
+BA1003,SUB103,Production,Europe,SQL Database,Storage,Hot LRS,2026-01-09 04:00:00,171.44,Requests,USD,77.85
+BA1003,SUB103,Analytics,East US,Azure Functions,Storage,SQL S0,2026-01-09 05:00:00,169.91,Hours,USD,33.45
+BA1002,SUB101,Testing,Europe,Virtual Machines,Networking,D2s v3,2026-01-09 06:00:00,4.54,Requests,USD,50.57
+BA1001,SUB101,Production,East US,Virtual Machines,Database,D2s v3,2026-01-09 07:00:00,340.45,Hours,USD,147.34
+BA1001,SUB103,Testing,Central India,Azure Functions,Storage,Hot LRS,2026-01-09 08:00:00,412.89,GB,USD,16.95
+BA1002,SUB101,Testing,West US,SQL Database,Storage,Bandwidth,2026-01-09 09:00:00,74.16,GB,USD,215.75
+BA1001,SUB102,Analytics,Europe,Blob Storage,Compute,SQL S0,2026-01-09 10:00:00,80.67,GB,USD,240.41
+BA1002,SUB102,Development,East US,SQL Database,Database,SQL S0,2026-01-09 11:00:00,395.25,Hours,USD,62.44
+BA1002,SUB101,Analytics,West US,Blob Storage,Compute,Hot LRS,2026-01-09 12:00:00,308.53,Requests,USD,113.07
+BA1003,SUB103,Development,East US,Azure Functions,Compute,D2s v3,2026-01-09 13:00:00,23.39,GB,USD,6.51
+BA1002,SUB101,Development,West US,Azure Functions,Database,Hot LRS,2026-01-09 14:00:00,311.65,GB,USD,160.54
+BA1003,SUB101,Analytics,West US,Virtual Machines,Database,Hot LRS,2026-01-09 15:00:00,155.15,GB,USD,104.07
+BA1001,SUB103,Analytics,East US,Blob Storage,Networking,Hot LRS,2026-01-09 16:00:00,184.99,Requests,USD,68.24
+BA1001,SUB103,Development,Europe,SQL Database,Database,Hot LRS,2026-01-09 17:00:00,385.1,Requests,USD,52.5
+BA1001,SUB102,Analytics,Europe,Azure Functions,Storage,Bandwidth,2026-01-09 18:00:00,405.66,Hours,USD,163.85
+BA1001,SUB103,Development,Central India,SQL Database,Database,Bandwidth,2026-01-09 19:00:00,200.78,GB,USD,104.64
+BA1003,SUB102,Testing,West US,Virtual Machines,Networking,D2s v3,2026-01-09 20:00:00,473.63,Requests,USD,45.74
+BA1001,SUB103,Analytics,Central India,Blob Storage,Networking,Hot LRS,2026-01-09 21:00:00,203.82,Hours,USD,172.59
+BA1002,SUB101,Testing,Central India,Blob Storage,Networking,Bandwidth,2026-01-09 22:00:00,386.15,GB,USD,141.7
+BA1002,SUB102,Production,East US,Azure Functions,Database,D2s v3,2026-01-09 23:00:00,242.45,Requests,USD,214.81
+BA1002,SUB102,Testing,East US,Blob Storage,Database,Hot LRS,2026-01-10 00:00:00,448.87,Requests,USD,30.25
+BA1003,SUB102,Testing,East US,Azure Functions,Compute,SQL S0,2026-01-10 01:00:00,453.97,Hours,USD,196.63
+BA1001,SUB101,Development,West US,Virtual Machines,Compute,Bandwidth,2026-01-10 02:00:00,44.62,GB,USD,168.71
+BA1001,SUB101,Testing,East US,Blob Storage,Storage,D2s v3,2026-01-10 03:00:00,468.31,GB,USD,29.64
+BA1001,SUB101,Analytics,East US,Azure Functions,Compute,SQL S0,2026-01-10 04:00:00,412.94,Requests,USD,174.01
+BA1003,SUB101,Development,West US,SQL Database,Storage,Hot LRS,2026-01-10 05:00:00,395.86,GB,USD,110.95
+BA1002,SUB101,Production,West US,Azure Functions,Networking,Hot LRS,2026-01-10 06:00:00,101.25,Hours,USD,236.3
+BA1002,SUB102,Analytics,Europe,Blob Storage,Compute,Hot LRS,2026-01-10 07:00:00,402.75,Requests,USD,36.26
+BA1001,SUB101,Production,East US,Virtual Machines,Database,Bandwidth,2026-01-10 08:00:00,425.22,Requests,USD,161.07
+BA1002,SUB102,Testing,East US,Blob Storage,Compute,D2s v3,2026-01-10 09:00:00,145.29,Hours,USD,96.11
+BA1002,SUB101,Analytics,East US,Blob Storage,Storage,SQL S0,2026-01-10 10:00:00,476.18,Requests,USD,239.25
+BA1003,SUB103,Analytics,Europe,Azure Functions,Compute,D2s v3,2026-01-10 11:00:00,25.88,GB,USD,83.16
+BA1003,SUB102,Production,East US,SQL Database,Networking,Bandwidth,2026-01-10 12:00:00,75.8,GB,USD,240.58
+BA1003,SUB103,Analytics,Europe,Blob Storage,Database,D2s v3,2026-01-10 13:00:00,269.25,Requests,USD,225.47
+BA1003,SUB102,Analytics,Central India,SQL Database,Storage,Bandwidth,2026-01-10 14:00:00,288.32,Hours,USD,68.33
+BA1001,SUB103,Analytics,Europe,Azure Functions,Database,Hot LRS,2026-01-10 15:00:00,322.93,Hours,USD,201.08
+BA1003,SUB101,Testing,Central India,SQL Database,Database,SQL S0,2026-01-10 16:00:00,9.47,GB,USD,248.91
+BA1002,SUB101,Production,East US,Azure Functions,Storage,Hot LRS,2026-01-10 17:00:00,480.22,Hours,USD,63.91
+BA1001,SUB101,Analytics,Central India,Virtual Machines,Database,D2s v3,2026-01-10 18:00:00,23.25,Requests,USD,109.76
+BA1002,SUB102,Development,Europe,SQL Database,Database,Hot LRS,2026-01-10 19:00:00,72.39,Requests,USD,130.53
+BA1002,SUB103,Development,West US,SQL Database,Compute,SQL S0,2026-01-10 20:00:00,7.99,GB,USD,74.44
+BA1002,SUB101,Development,Central India,Virtual Machines,Database,Hot LRS,2026-01-10 21:00:00,283.86,GB,USD,4.8
+BA1003,SUB103,Development,Central India,SQL Database,Database,SQL S0,2026-01-10 22:00:00,466.2,GB,USD,55.81
+BA1003,SUB103,Testing,East US,Virtual Machines,Database,SQL S0,2026-01-10 23:00:00,333.31,Hours,USD,71.2
+BA1001,SUB101,Analytics,Europe,Blob Storage,Database,Hot LRS,2026-01-11 00:00:00,411.51,Requests,USD,111.46
+BA1001,SUB101,Production,Central India,Azure Functions,Storage,Bandwidth,2026-01-11 01:00:00,7.63,Requests,USD,43.6
+BA1003,SUB103,Analytics,Central India,Virtual Machines,Networking,D2s v3,2026-01-11 02:00:00,271.47,Requests,USD,218.44
+BA1002,SUB101,Testing,Central India,SQL Database,Compute,Bandwidth,2026-01-11 03:00:00,230.32,GB,USD,176.52
+BA1001,SUB101,Development,Central India,Virtual Machines,Database,Bandwidth,2026-01-11 04:00:00,249.99,Requests,USD,22.21
+BA1003,SUB101,Testing,West US,SQL Database,Database,Hot LRS,2026-01-11 05:00:00,37.03,Hours,USD,162.87
+BA1003,SUB102,Analytics,Europe,Blob Storage,Storage,D2s v3,2026-01-11 06:00:00,342.53,Hours,USD,163.76
+BA1003,SUB103,Production,East US,Virtual Machines,Networking,D2s v3,2026-01-11 07:00:00,252.11,Requests,USD,239.1
+BA1002,SUB103,Testing,East US,Blob Storage,Database,Bandwidth,2026-01-11 08:00:00,382.81,GB,USD,1.75
+BA1003,SUB102,Production,West US,Azure Functions,Storage,Hot LRS,2026-01-11 09:00:00,243.16,Requests,USD,62.74
+BA1003,SUB103,Testing,Europe,SQL Database,Compute,D2s v3,2026-01-11 10:00:00,75.54,Hours,USD,232.02
+BA1003,SUB101,Production,Central India,SQL Database,Compute,Bandwidth,2026-01-11 11:00:00,324.48,Hours,USD,233.1
+BA1003,SUB103,Production,West US,Blob Storage,Database,D2s v3,2026-01-11 12:00:00,87.02,Hours,USD,180.43
+BA1001,SUB101,Development,Europe,Azure Functions,Database,Hot LRS,2026-01-11 13:00:00,436.32,Requests,USD,191.68
+BA1001,SUB102,Production,Central India,Virtual Machines,Networking,Hot LRS,2026-01-11 14:00:00,306.95,Hours,USD,23.78
+BA1003,SUB101,Development,West US,Virtual Machines,Networking,Hot LRS,2026-01-11 15:00:00,79.44,GB,USD,128.96
+BA1002,SUB103,Analytics,Europe,SQL Database,Database,D2s v3,2026-01-11 16:00:00,481.21,Requests,USD,58.66
+BA1001,SUB103,Analytics,East US,Blob Storage,Storage,SQL S0,2026-01-11 17:00:00,259.66,Requests,USD,46.12
+BA1003,SUB103,Development,East US,Blob Storage,Networking,D2s v3,2026-01-11 18:00:00,37.38,Hours,USD,202.77
+BA1001,SUB102,Development,Europe,Virtual Machines,Database,SQL S0,2026-01-11 19:00:00,313.79,Hours,USD,34.62
+BA1001,SUB102,Testing,East US,Azure Functions,Networking,Hot LRS,2026-01-11 20:00:00,127.35,GB,USD,117.69
+BA1002,SUB103,Testing,Europe,Azure Functions,Database,Bandwidth,2026-01-11 21:00:00,402.04,Requests,USD,234.71
+BA1003,SUB101,Testing,Central India,Virtual Machines,Compute,SQL S0,2026-01-11 22:00:00,409.09,Hours,USD,47.27
+BA1003,SUB102,Analytics,Europe,Virtual Machines,Database,Hot LRS,2026-01-11 23:00:00,489.49,GB,USD,244.52
+BA1002,SUB103,Testing,Central India,Blob Storage,Compute,Hot LRS,2026-01-12 00:00:00,251.43,Hours,USD,248.58
+BA1002,SUB103,Production,West US,Azure Functions,Networking,SQL S0,2026-01-12 01:00:00,228.02,Requests,USD,139.35
+BA1003,SUB102,Production,Europe,Virtual Machines,Database,Bandwidth,2026-01-12 02:00:00,376.98,Hours,USD,43.37
+BA1003,SUB102,Testing,West US,Virtual Machines,Networking,Hot LRS,2026-01-12 03:00:00,67.1,Requests,USD,79.71
+BA1002,SUB102,Production,East US,SQL Database,Compute,SQL S0,2026-01-12 04:00:00,273.91,Hours,USD,106.7
+BA1001,SUB101,Analytics,Central India,Virtual Machines,Database,Bandwidth,2026-01-12 05:00:00,273.58,Requests,USD,78.02
+BA1001,SUB101,Production,Europe,Virtual Machines,Networking,Bandwidth,2026-01-12 06:00:00,45.65,GB,USD,70.88
+BA1002,SUB103,Analytics,West US,Azure Functions,Compute,Hot LRS,2026-01-12 07:00:00,209.57,Requests,USD,243.09
+BA1001,SUB102,Development,Central India,Blob Storage,Networking,D2s v3,2026-01-12 08:00:00,426.79,GB,USD,39.19
+BA1002,SUB101,Development,Central India,Azure Functions,Storage,D2s v3,2026-01-12 09:00:00,428.22,Requests,USD,183.6
+BA1001,SUB102,Development,East US,Blob Storage,Compute,Hot LRS,2026-01-12 10:00:00,50.52,GB,USD,1.1
+BA1001,SUB103,Development,East US,SQL Database,Compute,Bandwidth,2026-01-12 11:00:00,46.27,Hours,USD,149.45
+BA1003,SUB101,Production,Central India,Virtual Machines,Compute,Hot LRS,2026-01-12 12:00:00,132.09,Requests,USD,229.07
+BA1003,SUB101,Testing,Central India,SQL Database,Database,SQL S0,2026-01-12 13:00:00,437.51,Hours,USD,72.7
+BA1001,SUB101,Production,Europe,Blob Storage,Database,D2s v3,2026-01-12 14:00:00,65.32,GB,USD,47.2
+BA1001,SUB103,Analytics,Central India,Azure Functions,Database,SQL S0,2026-01-12 15:00:00,360.28,Requests,USD,163.27
+BA1003,SUB102,Production,Europe,Azure Functions,Storage,Hot LRS,2026-01-12 16:00:00,51.48,Requests,USD,178.44
+BA1003,SUB101,Production,Central India,SQL Database,Storage,Hot LRS,2026-01-12 17:00:00,311.95,Hours,USD,172.32
+BA1003,SUB103,Analytics,East US,Blob Storage,Compute,Bandwidth,2026-01-12 18:00:00,178.68,Requests,USD,80.51
+BA1002,SUB102,Development,Europe,SQL Database,Storage,Bandwidth,2026-01-12 19:00:00,394.67,Requests,USD,63.8
+BA1001,SUB103,Development,West US,SQL Database,Networking,Bandwidth,2026-01-12 20:00:00,117.61,Hours,USD,239.02
+BA1003,SUB102,Development,East US,Virtual Machines,Compute,SQL S0,2026-01-12 21:00:00,319.96,Requests,USD,230.9
+BA1001,SUB103,Testing,Europe,SQL Database,Compute,Bandwidth,2026-01-12 22:00:00,118.61,Hours,USD,114.87
+BA1002,SUB102,Analytics,Europe,Virtual Machines,Networking,Hot LRS,2026-01-12 23:00:00,357.12,Hours,USD,211.7
+BA1002,SUB101,Analytics,West US,Virtual Machines,Compute,Bandwidth,2026-01-13 00:00:00,436.97,Hours,USD,113.63
+BA1003,SUB102,Production,Europe,Azure Functions,Storage,D2s v3,2026-01-13 01:00:00,64.27,Hours,USD,106.67
+BA1002,SUB103,Testing,Central India,Virtual Machines,Database,Bandwidth,2026-01-13 02:00:00,433.43,Hours,USD,40.03
+BA1001,SUB103,Development,West US,Virtual Machines,Networking,SQL S0,2026-01-13 03:00:00,297.19,GB,USD,107.18
+BA1003,SUB102,Testing,East US,Azure Functions,Storage,D2s v3,2026-01-13 04:00:00,64.43,GB,USD,134.82
+BA1001,SUB101,Analytics,East US,SQL Database,Networking,D2s v3,2026-01-13 05:00:00,214.34,Hours,USD,6.6
+BA1001,SUB101,Analytics,Central India,Blob Storage,Networking,D2s v3,2026-01-13 06:00:00,81.27,GB,USD,111.58
+BA1002,SUB102,Production,East US,Blob Storage,Compute,SQL S0,2026-01-13 07:00:00,350.47,GB,USD,195.56
+BA1002,SUB102,Production,Europe,Blob Storage,Compute,Hot LRS,2026-01-13 08:00:00,379.68,Requests,USD,170.33
+BA1002,SUB103,Analytics,Europe,SQL Database,Storage,Bandwidth,2026-01-13 09:00:00,53.79,Hours,USD,159.15
+BA1002,SUB101,Development,Central India,Virtual Machines,Networking,D2s v3,2026-01-13 10:00:00,253.56,GB,USD,227.48
+BA1002,SUB102,Development,East US,Blob Storage,Compute,D2s v3,2026-01-13 11:00:00,407.5,Requests,USD,5.49
+BA1003,SUB101,Testing,East US,SQL Database,Compute,D2s v3,2026-01-13 12:00:00,468.15,Requests,USD,139.7
+BA1001,SUB102,Analytics,Central India,Virtual Machines,Networking,Hot LRS,2026-01-13 13:00:00,257.25,Hours,USD,197.05
+BA1001,SUB102,Analytics,West US,Azure Functions,Storage,Hot LRS,2026-01-13 14:00:00,475.19,Hours,USD,135.79
+BA1001,SUB101,Development,East US,Blob Storage,Storage,SQL S0,2026-01-13 15:00:00,268.31,Requests,USD,81.65
+BA1001,SUB102,Development,West US,Virtual Machines,Networking,Hot LRS,2026-01-13 16:00:00,197.7,Hours,USD,34.93
+BA1002,SUB102,Analytics,East US,Blob Storage,Storage,Bandwidth,2026-01-13 17:00:00,424.25,Hours,USD,222.0
+BA1001,SUB103,Production,East US,Blob Storage,Compute,SQL S0,2026-01-13 18:00:00,247.0,Requests,USD,118.22
+BA1003,SUB102,Analytics,East US,Blob Storage,Networking,SQL S0,2026-01-13 19:00:00,236.48,Requests,USD,219.65
+BA1003,SUB102,Analytics,East US,Virtual Machines,Compute,Bandwidth,2026-01-13 20:00:00,245.67,Hours,USD,146.88
+BA1001,SUB102,Development,Europe,SQL Database,Database,Bandwidth,2026-01-13 21:00:00,423.55,GB,USD,168.87
+BA1001,SUB103,Development,West US,Virtual Machines,Database,Bandwidth,2026-01-13 22:00:00,416.14,Hours,USD,201.26
+BA1003,SUB101,Production,West US,Blob Storage,Storage,SQL S0,2026-01-13 23:00:00,202.36,GB,USD,165.13
+BA1003,SUB103,Production,East US,Virtual Machines,Database,SQL S0,2026-01-14 00:00:00,167.32,Requests,USD,100.12
+BA1002,SUB103,Testing,East US,Azure Functions,Compute,SQL S0,2026-01-14 01:00:00,246.47,GB,USD,128.89
+BA1003,SUB101,Analytics,West US,SQL Database,Database,Bandwidth,2026-01-14 02:00:00,286.81,Requests,USD,200.96
+BA1002,SUB103,Development,Europe,Virtual Machines,Compute,Bandwidth,2026-01-14 03:00:00,119.93,Hours,USD,94.04
+BA1002,SUB101,Production,Central India,Azure Functions,Storage,D2s v3,2026-01-14 04:00:00,397.18,Hours,USD,97.64
+BA1002,SUB103,Testing,Central India,SQL Database,Storage,Hot LRS,2026-01-14 05:00:00,243.75,Requests,USD,24.83
+BA1002,SUB101,Testing,West US,Azure Functions,Compute,D2s v3,2026-01-14 06:00:00,167.69,Requests,USD,228.73
+BA1002,SUB102,Development,East US,SQL Database,Database,Bandwidth,2026-01-14 07:00:00,54.3,Requests,USD,23.67
+BA1001,SUB103,Development,East US,Virtual Machines,Storage,SQL S0,2026-01-14 08:00:00,120.18,Hours,USD,162.4
+BA1003,SUB103,Testing,Europe,Azure Functions,Networking,Bandwidth,2026-01-14 09:00:00,474.69,Hours,USD,103.89
+BA1002,SUB103,Production,Central India,Blob Storage,Storage,Hot LRS,2026-01-14 10:00:00,153.24,GB,USD,102.0
+BA1003,SUB103,Testing,Europe,Azure Functions,Database,D2s v3,2026-01-14 11:00:00,85.26,Requests,USD,170.21
+BA1003,SUB102,Analytics,Central India,SQL Database,Networking,D2s v3,2026-01-14 12:00:00,230.88,GB,USD,17.71
+BA1002,SUB103,Analytics,West US,Virtual Machines,Database,SQL S0,2026-01-14 13:00:00,154.24,Hours,USD,148.83
+BA1001,SUB102,Development,Central India,SQL Database,Compute,D2s v3,2026-01-14 14:00:00,18.54,GB,USD,193.24
+BA1002,SUB102,Production,Europe,Azure Functions,Networking,D2s v3,2026-01-14 15:00:00,162.25,GB,USD,207.22
+BA1001,SUB102,Production,Europe,Azure Functions,Database,Bandwidth,2026-01-14 16:00:00,272.51,Hours,USD,43.46
+BA1003,SUB102,Analytics,Europe,Blob Storage,Networking,D2s v3,2026-01-14 17:00:00,276.3,Hours,USD,224.46
+BA1001,SUB101,Testing,West US,Virtual Machines,Database,D2s v3,2026-01-14 18:00:00,178.92,Requests,USD,164.38
+BA1001,SUB101,Development,Central India,Virtual Machines,Networking,D2s v3,2026-01-14 19:00:00,224.2,GB,USD,220.58
+BA1001,SUB103,Testing,Central India,Azure Functions,Database,SQL S0,2026-01-14 20:00:00,482.79,Hours,USD,121.83
+BA1003,SUB101,Testing,Europe,Virtual Machines,Compute,SQL S0,2026-01-14 21:00:00,189.3,Hours,USD,135.97
+BA1003,SUB101,Testing,Central India,Blob Storage,Networking,Bandwidth,2026-01-14 22:00:00,129.86,GB,USD,229.84
+BA1001,SUB103,Production,East US,SQL Database,Networking,D2s v3,2026-01-14 23:00:00,122.49,Hours,USD,225.08
+BA1001,SUB103,Analytics,East US,Virtual Machines,Networking,SQL S0,2026-01-15 00:00:00,229.42,Requests,USD,112.59
+BA1002,SUB103,Production,East US,Azure Functions,Networking,SQL S0,2026-01-15 01:00:00,380.0,Requests,USD,69.33
+BA1001,SUB101,Analytics,Central India,SQL Database,Compute,Bandwidth,2026-01-15 02:00:00,103.79,GB,USD,98.9
+BA1002,SUB101,Development,West US,SQL Database,Networking,Hot LRS,2026-01-15 03:00:00,354.94,Requests,USD,97.55
+BA1001,SUB103,Development,West US,Blob Storage,Storage,D2s v3,2026-01-15 04:00:00,11.55,Hours,USD,72.43
+BA1002,SUB102,Testing,West US,Azure Functions,Compute,SQL S0,2026-01-15 05:00:00,210.05,Hours,USD,67.88
+BA1003,SUB103,Analytics,West US,Virtual Machines,Storage,Bandwidth,2026-01-15 06:00:00,388.16,Hours,USD,215.4
+BA1001,SUB102,Analytics,East US,Azure Functions,Networking,Bandwidth,2026-01-15 07:00:00,170.03,Hours,USD,18.4
+BA1001,SUB102,Analytics,East US,SQL Database,Database,Bandwidth,2026-01-15 08:00:00,282.3,GB,USD,169.73
+BA1001,SUB103,Testing,Europe,Azure Functions,Storage,SQL S0,2026-01-15 09:00:00,103.28,Requests,USD,44.03
+BA1001,SUB103,Testing,Central India,Virtual Machines,Networking,D2s v3,2026-01-15 10:00:00,371.26,Requests,USD,86.78
+BA1002,SUB103,Development,Central India,Virtual Machines,Storage,Hot LRS,2026-01-15 11:00:00,27.09,Hours,USD,16.32
+BA1001,SUB101,Production,West US,Blob Storage,Networking,D2s v3,2026-01-15 12:00:00,426.42,GB,USD,68.22
+BA1003,SUB102,Analytics,East US,Virtual Machines,Networking,Bandwidth,2026-01-15 13:00:00,99.9,Hours,USD,192.34
+BA1003,SUB101,Analytics,West US,Virtual Machines,Networking,Bandwidth,2026-01-15 14:00:00,437.32,Hours,USD,221.37
+BA1001,SUB101,Production,Europe,Azure Functions,Database,Hot LRS,2026-01-15 15:00:00,176.91,GB,USD,56.16
+BA1003,SUB103,Analytics,Central India,Azure Functions,Storage,D2s v3,2026-01-15 16:00:00,361.62,GB,USD,116.42
+BA1001,SUB101,Testing,Central India,SQL Database,Compute,Bandwidth,2026-01-15 17:00:00,160.29,Hours,USD,118.11
+BA1001,SUB103,Testing,West US,Blob Storage,Compute,Bandwidth,2026-01-15 18:00:00,453.05,Requests,USD,218.52
+BA1003,SUB102,Analytics,Europe,Azure Functions,Compute,D2s v3,2026-01-15 19:00:00,64.19,Hours,USD,190.94
+BA1001,SUB103,Testing,Central India,Virtual Machines,Compute,Bandwidth,2026-01-15 20:00:00,90.08,Requests,USD,128.76
+BA1003,SUB101,Testing,Europe,SQL Database,Networking,D2s v3,2026-01-15 21:00:00,247.02,Requests,USD,168.02
+BA1002,SUB101,Analytics,Europe,Azure Functions,Storage,Bandwidth,2026-01-15 22:00:00,41.89,GB,USD,211.99
+BA1001,SUB103,Development,West US,Blob Storage,Storage,D2s v3,2026-01-15 23:00:00,98.79,GB,USD,3.38
+BA1002,SUB103,Production,East US,Blob Storage,Database,Hot LRS,2026-01-16 00:00:00,471.94,Hours,USD,101.32
+BA1003,SUB101,Testing,West US,SQL Database,Storage,Bandwidth,2026-01-16 01:00:00,488.27,Requests,USD,226.9
+BA1002,SUB102,Development,East US,SQL Database,Storage,Hot LRS,2026-01-16 02:00:00,188.75,Requests,USD,185.34
+BA1002,SUB102,Testing,Europe,SQL Database,Storage,Bandwidth,2026-01-16 03:00:00,461.72,Hours,USD,136.17
+BA1003,SUB103,Testing,East US,SQL Database,Database,Bandwidth,2026-01-16 04:00:00,272.87,Hours,USD,132.88
+BA1002,SUB102,Production,Europe,SQL Database,Compute,SQL S0,2026-01-16 05:00:00,135.6,Hours,USD,87.59
+BA1002,SUB101,Testing,Central India,Virtual Machines,Storage,D2s v3,2026-01-16 06:00:00,351.5,GB,USD,130.61
+BA1003,SUB103,Production,Central India,Virtual Machines,Database,Hot LRS,2026-01-16 07:00:00,329.79,Hours,USD,164.19
+BA1002,SUB101,Production,Central India,Azure Functions,Database,Hot LRS,2026-01-16 08:00:00,494.57,Hours,USD,105.17
+BA1003,SUB101,Production,West US,Blob Storage,Networking,Hot LRS,2026-01-16 09:00:00,133.26,Requests,USD,178.82
+BA1002,SUB102,Development,West US,Virtual Machines,Database,D2s v3,2026-01-16 10:00:00,336.36,Hours,USD,215.45
+BA1003,SUB103,Analytics,Europe,Virtual Machines,Compute,SQL S0,2026-01-16 11:00:00,26.96,Requests,USD,39.52
+BA1003,SUB103,Development,Central India,Virtual Machines,Storage,Hot LRS,2026-01-16 12:00:00,57.71,Requests,USD,113.44
+BA1002,SUB102,Analytics,West US,Azure Functions,Database,D2s v3,2026-01-16 13:00:00,2.96,GB,USD,102.6
+BA1002,SUB101,Analytics,Central India,SQL Database,Compute,Bandwidth,2026-01-16 14:00:00,499.73,Hours,USD,172.18
+BA1002,SUB101,Production,West US,Azure Functions,Database,Hot LRS,2026-01-16 15:00:00,401.33,Hours,USD,63.22
+BA1001,SUB101,Testing,East US,Blob Storage,Database,Hot LRS,2026-01-16 16:00:00,393.57,Requests,USD,160.42
+BA1001,SUB101,Production,East US,Blob Storage,Database,SQL S0,2026-01-16 17:00:00,255.35,GB,USD,219.49
+BA1001,SUB103,Testing,Central India,Blob Storage,Database,Hot LRS,2026-01-16 18:00:00,150.73,GB,USD,105.11
+BA1003,SUB103,Analytics,Europe,Blob Storage,Database,Hot LRS,2026-01-16 19:00:00,76.48,Hours,USD,227.84
+BA1002,SUB102,Production,West US,Virtual Machines,Compute,Bandwidth,2026-01-16 20:00:00,143.05,Requests,USD,248.3
+BA1003,SUB102,Testing,West US,Virtual Machines,Storage,D2s v3,2026-01-16 21:00:00,188.61,Hours,USD,27.42
+BA1001,SUB103,Development,East US,Azure Functions,Storage,D2s v3,2026-01-16 22:00:00,378.4,Hours,USD,59.03
+BA1002,SUB103,Testing,East US,SQL Database,Storage,SQL S0,2026-01-16 23:00:00,270.29,Hours,USD,237.64
+BA1003,SUB101,Production,Europe,Blob Storage,Storage,Bandwidth,2026-01-17 00:00:00,39.66,Hours,USD,239.62
+BA1002,SUB101,Development,Europe,Azure Functions,Compute,D2s v3,2026-01-17 01:00:00,10.0,Requests,USD,25.33
+BA1003,SUB102,Testing,Europe,Virtual Machines,Networking,Bandwidth,2026-01-17 02:00:00,52.06,GB,USD,4.73
+BA1002,SUB103,Testing,Central India,Virtual Machines,Networking,D2s v3,2026-01-17 03:00:00,205.84,Hours,USD,41.11
+BA1001,SUB102,Testing,East US,SQL Database,Compute,Bandwidth,2026-01-17 04:00:00,466.66,Hours,USD,249.01
+BA1001,SUB103,Testing,Central India,SQL Database,Compute,SQL S0,2026-01-17 05:00:00,319.06,Hours,USD,45.82
+BA1002,SUB101,Testing,East US,SQL Database,Database,Hot LRS,2026-01-17 06:00:00,401.11,Hours,USD,126.13
+BA1003,SUB102,Development,East US,Azure Functions,Database,SQL S0,2026-01-17 07:00:00,233.72,GB,USD,212.26
+BA1001,SUB102,Analytics,West US,Virtual Machines,Database,D2s v3,2026-01-17 08:00:00,181.47,GB,USD,6.08
+BA1001,SUB103,Development,East US,Virtual Machines,Storage,SQL S0,2026-01-17 09:00:00,55.09,GB,USD,151.52
+BA1001,SUB101,Development,East US,SQL Database,Database,Hot LRS,2026-01-17 10:00:00,438.09,GB,USD,69.98
+BA1002,SUB102,Development,Central India,Blob Storage,Networking,SQL S0,2026-01-17 11:00:00,391.8,Hours,USD,215.72
+BA1002,SUB101,Analytics,East US,SQL Database,Storage,D2s v3,2026-01-17 12:00:00,84.89,Requests,USD,71.58
+BA1003,SUB102,Production,Central India,Azure Functions,Database,D2s v3,2026-01-17 13:00:00,256.62,GB,USD,172.0
+BA1003,SUB101,Analytics,Europe,SQL Database,Storage,SQL S0,2026-01-17 14:00:00,244.2,GB,USD,168.88
+BA1003,SUB103,Development,East US,SQL Database,Networking,Hot LRS,2026-01-17 15:00:00,312.92,Hours,USD,56.15
+BA1002,SUB102,Testing,East US,Azure Functions,Database,SQL S0,2026-01-17 16:00:00,473.15,Hours,USD,9.67
+BA1002,SUB102,Testing,Central India,SQL Database,Networking,Hot LRS,2026-01-17 17:00:00,290.31,Hours,USD,102.9
+BA1003,SUB101,Development,Europe,Virtual Machines,Networking,Bandwidth,2026-01-17 18:00:00,270.57,Hours,USD,73.01
+BA1003,SUB101,Testing,West US,Blob Storage,Networking,Hot LRS,2026-01-17 19:00:00,26.11,Requests,USD,202.44
+BA1002,SUB102,Development,Europe,SQL Database,Database,Bandwidth,2026-01-17 20:00:00,32.39,Requests,USD,200.29
+BA1003,SUB103,Testing,Central India,Azure Functions,Compute,SQL S0,2026-01-17 21:00:00,94.49,GB,USD,114.8
+BA1001,SUB101,Analytics,Europe,Blob Storage,Database,Hot LRS,2026-01-17 22:00:00,17.2,Requests,USD,152.02
+BA1002,SUB101,Production,Central India,Azure Functions,Networking,Bandwidth,2026-01-17 23:00:00,371.93,GB,USD,151.46
+BA1003,SUB101,Production,Central India,Blob Storage,Database,Bandwidth,2026-01-18 00:00:00,361.94,GB,USD,206.96
+BA1002,SUB102,Analytics,West US,Blob Storage,Networking,Bandwidth,2026-01-18 01:00:00,68.89,Requests,USD,106.83
+BA1001,SUB102,Analytics,East US,SQL Database,Compute,D2s v3,2026-01-18 02:00:00,418.2,GB,USD,69.59
+BA1002,SUB102,Development,Central India,Virtual Machines,Storage,SQL S0,2026-01-18 03:00:00,78.24,Hours,USD,66.99
+BA1002,SUB102,Development,Central India,SQL Database,Compute,Bandwidth,2026-01-18 04:00:00,151.29,GB,USD,134.51
+BA1002,SUB103,Development,West US,Azure Functions,Compute,Hot LRS,2026-01-18 05:00:00,125.24,Hours,USD,112.84
+BA1002,SUB103,Testing,Central India,Azure Functions,Storage,Bandwidth,2026-01-18 06:00:00,186.78,Requests,USD,110.59
+BA1001,SUB102,Development,East US,Blob Storage,Database,D2s v3,2026-01-18 07:00:00,128.08,Requests,USD,23.69
+BA1002,SUB103,Analytics,West US,Blob Storage,Storage,SQL S0,2026-01-18 08:00:00,244.99,GB,USD,179.93
+BA1002,SUB101,Production,East US,Virtual Machines,Database,D2s v3,2026-01-18 09:00:00,204.3,Hours,USD,54.22
+BA1003,SUB101,Testing,East US,SQL Database,Database,D2s v3,2026-01-18 10:00:00,493.3,GB,USD,50.04
+BA1002,SUB101,Development,West US,Azure Functions,Networking,D2s v3,2026-01-18 11:00:00,28.91,Requests,USD,103.78
+BA1003,SUB102,Testing,Central India,Blob Storage,Networking,Hot LRS,2026-01-18 12:00:00,71.95,GB,USD,57.72
+BA1001,SUB101,Testing,East US,Virtual Machines,Storage,SQL S0,2026-01-18 13:00:00,27.36,GB,USD,146.38
+BA1001,SUB103,Development,East US,Azure Functions,Compute,SQL S0,2026-01-18 14:00:00,313.29,Hours,USD,93.49
+BA1001,SUB102,Testing,East US,Blob Storage,Storage,Hot LRS,2026-01-18 15:00:00,28.2,Requests,USD,112.78
+BA1001,SUB103,Production,East US,Azure Functions,Database,SQL S0,2026-01-18 16:00:00,418.38,GB,USD,134.76
+BA1003,SUB101,Analytics,West US,Virtual Machines,Networking,D2s v3,2026-01-18 17:00:00,256.46,Hours,USD,51.68
+BA1002,SUB101,Analytics,West US,Virtual Machines,Storage,SQL S0,2026-01-18 18:00:00,263.98,GB,USD,39.78
+BA1001,SUB101,Production,Europe,Azure Functions,Storage,Hot LRS,2026-01-18 19:00:00,281.24,Hours,USD,220.23
+BA1002,SUB102,Testing,Europe,SQL Database,Networking,D2s v3,2026-01-18 20:00:00,86.24,Hours,USD,109.0
+BA1003,SUB103,Development,East US,Azure Functions,Networking,Hot LRS,2026-01-18 21:00:00,99.65,GB,USD,103.61
+BA1003,SUB102,Testing,Central India,Blob Storage,Networking,Bandwidth,2026-01-18 22:00:00,160.09,Requests,USD,9.87
+BA1003,SUB102,Production,East US,SQL Database,Database,D2s v3,2026-01-18 23:00:00,297.15,Requests,USD,125.0
+BA1001,SUB101,Testing,Central India,Blob Storage,Networking,D2s v3,2026-01-19 00:00:00,105.85,Hours,USD,138.99
+BA1002,SUB102,Analytics,East US,Azure Functions,Compute,SQL S0,2026-01-19 01:00:00,59.05,Requests,USD,140.15
+BA1002,SUB102,Testing,Europe,SQL Database,Storage,D2s v3,2026-01-19 02:00:00,485.09,Hours,USD,177.05
+BA1002,SUB101,Production,Europe,Blob Storage,Networking,Hot LRS,2026-01-19 03:00:00,11.97,Requests,USD,45.19
+BA1003,SUB102,Analytics,Central India,Azure Functions,Networking,SQL S0,2026-01-19 04:00:00,401.55,GB,USD,63.8
+BA1001,SUB101,Testing,East US,Azure Functions,Database,Bandwidth,2026-01-19 05:00:00,394.23,Requests,USD,202.87
+BA1003,SUB101,Testing,Central India,SQL Database,Database,Hot LRS,2026-01-19 06:00:00,149.31,Hours,USD,236.85
+BA1003,SUB101,Analytics,Europe,Azure Functions,Storage,Bandwidth,2026-01-19 07:00:00,68.68,Hours,USD,34.85
+BA1002,SUB101,Development,East US,Virtual Machines,Compute,Bandwidth,2026-01-19 08:00:00,73.67,Requests,USD,124.91
+BA1003,SUB102,Analytics,East US,Blob Storage,Storage,Bandwidth,2026-01-19 09:00:00,349.02,GB,USD,54.33
+BA1002,SUB101,Development,Central India,Blob Storage,Networking,D2s v3,2026-01-19 10:00:00,321.76,Hours,USD,15.96
+BA1001,SUB101,Production,West US,Azure Functions,Compute,Hot LRS,2026-01-19 11:00:00,391.59,Hours,USD,82.05
+BA1002,SUB102,Production,Central India,Azure Functions,Compute,Hot LRS,2026-01-19 12:00:00,468.8,Hours,USD,36.78
+BA1001,SUB102,Analytics,Europe,Virtual Machines,Compute,D2s v3,2026-01-19 13:00:00,346.27,Hours,USD,177.77
+BA1002,SUB103,Analytics,Europe,SQL Database,Compute,SQL S0,2026-01-19 14:00:00,78.77,Hours,USD,133.9
+BA1003,SUB102,Production,Europe,Azure Functions,Storage,Bandwidth,2026-01-19 15:00:00,122.48,GB,USD,36.81
+BA1003,SUB102,Development,Europe,Azure Functions,Database,Hot LRS,2026-01-19 16:00:00,421.25,Requests,USD,3.3
+BA1001,SUB103,Production,Europe,Azure Functions,Database,D2s v3,2026-01-19 17:00:00,105.44,GB,USD,202.23
+BA1001,SUB102,Analytics,West US,Azure Functions,Networking,Bandwidth,2026-01-19 18:00:00,37.19,GB,USD,44.87
+BA1001,SUB102,Production,East US,Blob Storage,Database,SQL S0,2026-01-19 19:00:00,351.94,Hours,USD,151.95
+BA1002,SUB102,Analytics,Central India,Azure Functions,Database,SQL S0,2026-01-19 20:00:00,201.86,GB,USD,84.89
+BA1002,SUB102,Analytics,Central India,Blob Storage,Database,Bandwidth,2026-01-19 21:00:00,460.1,Hours,USD,146.79
+BA1001,SUB103,Production,Europe,Azure Functions,Database,SQL S0,2026-01-19 22:00:00,325.48,GB,USD,79.6
+BA1003,SUB102,Development,Central India,SQL Database,Networking,Hot LRS,2026-01-19 23:00:00,46.12,Hours,USD,22.65
+BA1002,SUB102,Testing,Europe,Virtual Machines,Storage,Hot LRS,2026-01-20 00:00:00,473.98,Hours,USD,56.51
+BA1002,SUB103,Production,West US,SQL Database,Compute,Hot LRS,2026-01-20 01:00:00,130.02,GB,USD,47.83
+BA1002,SUB101,Testing,West US,Azure Functions,Database,SQL S0,2026-01-20 02:00:00,169.27,GB,USD,107.58
+BA1001,SUB103,Production,East US,Azure Functions,Storage,Hot LRS,2026-01-20 03:00:00,201.73,Requests,USD,164.91
+BA1001,SUB101,Testing,West US,Azure Functions,Database,D2s v3,2026-01-20 04:00:00,26.56,Requests,USD,66.69
+BA1001,SUB103,Development,West US,SQL Database,Database,Hot LRS,2026-01-20 05:00:00,248.76,Requests,USD,4.01
+BA1001,SUB103,Development,East US,Azure Functions,Compute,Hot LRS,2026-01-20 06:00:00,62.54,GB,USD,130.22
+BA1001,SUB102,Production,Central India,SQL Database,Compute,SQL S0,2026-01-20 07:00:00,201.08,GB,USD,151.83
+BA1003,SUB101,Analytics,Europe,Blob Storage,Compute,Hot LRS,2026-01-20 08:00:00,176.0,Hours,USD,240.75
+BA1003,SUB102,Testing,Europe,Virtual Machines,Database,Bandwidth,2026-01-20 09:00:00,386.65,Requests,USD,147.78
+BA1001,SUB101,Analytics,Central India,Virtual Machines,Database,D2s v3,2026-01-20 10:00:00,401.78,Hours,USD,118.32
+BA1002,SUB103,Analytics,East US,SQL Database,Database,SQL S0,2026-01-20 11:00:00,77.55,Hours,USD,143.78
+BA1001,SUB103,Analytics,Central India,Blob Storage,Compute,D2s v3,2026-01-20 12:00:00,183.91,Hours,USD,232.05
+BA1003,SUB101,Development,West US,SQL Database,Networking,Bandwidth,2026-01-20 13:00:00,187.3,Hours,USD,207.27
+BA1003,SUB102,Production,East US,Blob Storage,Storage,SQL S0,2026-01-20 14:00:00,76.55,Requests,USD,81.42
+BA1002,SUB102,Production,East US,Azure Functions,Networking,SQL S0,2026-01-20 15:00:00,399.43,Hours,USD,60.08
+BA1003,SUB102,Development,East US,Blob Storage,Database,Hot LRS,2026-01-20 16:00:00,353.91,GB,USD,66.4
+BA1001,SUB102,Development,Europe,Blob Storage,Database,D2s v3,2026-01-20 17:00:00,96.0,GB,USD,126.6
+BA1002,SUB103,Production,Central India,Blob Storage,Networking,Bandwidth,2026-01-20 18:00:00,183.99,GB,USD,186.27
+BA1001,SUB103,Analytics,East US,Virtual Machines,Database,Bandwidth,2026-01-20 19:00:00,53.8,Requests,USD,126.3
+BA1001,SUB103,Testing,East US,Blob Storage,Storage,SQL S0,2026-01-20 20:00:00,314.48,Hours,USD,17.88
+BA1002,SUB103,Testing,East US,Azure Functions,Database,Hot LRS,2026-01-20 21:00:00,61.56,Requests,USD,181.17
+BA1001,SUB103,Testing,Central India,Azure Functions,Storage,SQL S0,2026-01-20 22:00:00,492.98,Hours,USD,201.69
+BA1003,SUB102,Analytics,Europe,Azure Functions,Networking,SQL S0,2026-01-20 23:00:00,390.56,Requests,USD,73.08
+BA1001,SUB102,Production,West US,Blob Storage,Networking,SQL S0,2026-01-21 00:00:00,195.73,Requests,USD,166.37
+BA1002,SUB102,Development,Europe,SQL Database,Database,SQL S0,2026-01-21 01:00:00,289.7,Hours,USD,107.22
+BA1002,SUB102,Production,East US,SQL Database,Storage,Bandwidth,2026-01-21 02:00:00,455.76,Requests,USD,222.39
+BA1002,SUB103,Analytics,Europe,Azure Functions,Database,Bandwidth,2026-01-21 03:00:00,277.5,Hours,USD,211.46
+BA1001,SUB103,Development,Europe,Virtual Machines,Compute,SQL S0,2026-01-21 04:00:00,88.07,GB,USD,131.83
+BA1002,SUB103,Analytics,West US,SQL Database,Compute,SQL S0,2026-01-21 05:00:00,189.97,GB,USD,173.18
+BA1002,SUB101,Testing,Central India,Blob Storage,Compute,Hot LRS,2026-01-21 06:00:00,421.73,GB,USD,220.95
+BA1001,SUB102,Testing,Central India,SQL Database,Compute,SQL S0,2026-01-21 07:00:00,322.46,Requests,USD,124.43
+BA1003,SUB102,Analytics,Europe,Azure Functions,Database,Bandwidth,2026-01-21 08:00:00,325.71,GB,USD,79.0
+BA1001,SUB103,Development,Europe,Virtual Machines,Compute,D2s v3,2026-01-21 09:00:00,433.54,Hours,USD,188.66
+BA1002,SUB102,Development,Central India,SQL Database,Storage,Bandwidth,2026-01-21 10:00:00,447.09,GB,USD,55.8
+BA1002,SUB102,Production,Central India,SQL Database,Networking,Hot LRS,2026-01-21 11:00:00,459.98,GB,USD,97.74
+BA1001,SUB103,Testing,West US,Azure Functions,Networking,Bandwidth,2026-01-21 12:00:00,48.33,Requests,USD,216.57
+BA1003,SUB101,Production,East US,Virtual Machines,Compute,D2s v3,2026-01-21 13:00:00,272.52,Hours,USD,181.38
+BA1002,SUB101,Production,Europe,Virtual Machines,Compute,SQL S0,2026-01-21 14:00:00,370.51,Requests,USD,101.55
+BA1002,SUB101,Analytics,Central India,Azure Functions,Compute,D2s v3,2026-01-21 15:00:00,378.71,Requests,USD,54.47
+BA1002,SUB103,Analytics,Europe,Blob Storage,Database,SQL S0,2026-01-21 16:00:00,303.75,Hours,USD,89.64
+BA1001,SUB102,Production,Europe,SQL Database,Networking,SQL S0,2026-01-21 17:00:00,84.23,Requests,USD,71.74
+BA1002,SUB103,Testing,Central India,Blob Storage,Compute,Bandwidth,2026-01-21 18:00:00,398.91,Hours,USD,44.85
+BA1003,SUB103,Analytics,West US,SQL Database,Storage,Bandwidth,2026-01-21 19:00:00,360.34,GB,USD,186.09
+BA1002,SUB102,Production,Europe,SQL Database,Compute,Bandwidth,2026-01-21 20:00:00,43.98,Hours,USD,63.77
+BA1002,SUB101,Production,West US,Blob Storage,Networking,Hot LRS,2026-01-21 21:00:00,232.44,Hours,USD,114.09
+BA1003,SUB101,Production,Central India,Azure Functions,Compute,Bandwidth,2026-01-21 22:00:00,87.81,Hours,USD,97.08
+BA1002,SUB103,Production,East US,Azure Functions,Networking,Hot LRS,2026-01-21 23:00:00,169.4,Requests,USD,245.54
+BA1001,SUB101,Production,East US,SQL Database,Compute,Bandwidth,2026-01-22 00:00:00,10.02,Hours,USD,98.38
+BA1001,SUB103,Production,Europe,Azure Functions,Storage,SQL S0,2026-01-22 01:00:00,200.76,Hours,USD,20.92
+BA1001,SUB103,Analytics,Central India,SQL Database,Compute,Hot LRS,2026-01-22 02:00:00,275.39,Hours,USD,23.37
+BA1003,SUB102,Testing,West US,Azure Functions,Storage,D2s v3,2026-01-22 03:00:00,310.17,GB,USD,148.1
+BA1002,SUB102,Production,Europe,SQL Database,Storage,Hot LRS,2026-01-22 04:00:00,332.08,Hours,USD,150.24
+BA1001,SUB102,Development,Central India,Azure Functions,Compute,Hot LRS,2026-01-22 05:00:00,418.31,Requests,USD,105.27
+BA1003,SUB103,Analytics,Central India,Virtual Machines,Storage,D2s v3,2026-01-22 06:00:00,108.52,Hours,USD,108.53
+BA1002,SUB102,Analytics,West US,Blob Storage,Database,Hot LRS,2026-01-22 07:00:00,61.12,Hours,USD,14.43
+BA1003,SUB101,Production,Europe,Virtual Machines,Compute,SQL S0,2026-01-22 08:00:00,425.92,GB,USD,129.62
+BA1001,SUB101,Analytics,Central India,Blob Storage,Compute,Bandwidth,2026-01-22 09:00:00,79.15,Hours,USD,126.68
+BA1001,SUB103,Production,Central India,Blob Storage,Storage,D2s v3,2026-01-22 10:00:00,487.41,Requests,USD,38.24
+BA1001,SUB103,Testing,Central India,SQL Database,Storage,Bandwidth,2026-01-22 11:00:00,421.43,Hours,USD,26.86
+BA1003,SUB102,Testing,West US,Blob Storage,Compute,SQL S0,2026-01-22 12:00:00,250.94,Requests,USD,31.77
+BA1003,SUB103,Analytics,Europe,Virtual Machines,Database,D2s v3,2026-01-22 13:00:00,490.73,GB,USD,26.16
+BA1001,SUB103,Analytics,Europe,Virtual Machines,Storage,Bandwidth,2026-01-22 14:00:00,49.59,Hours,USD,152.82
+BA1003,SUB101,Development,Europe,Azure Functions,Storage,Bandwidth,2026-01-22 15:00:00,152.23,GB,USD,49.92
+BA1001,SUB101,Analytics,Europe,Virtual Machines,Networking,SQL S0,2026-01-22 16:00:00,319.47,Hours,USD,63.61
+BA1001,SUB102,Development,East US,Azure Functions,Database,Bandwidth,2026-01-22 17:00:00,175.65,Requests,USD,44.22
+BA1002,SUB103,Testing,East US,Blob Storage,Database,SQL S0,2026-01-22 18:00:00,464.26,GB,USD,239.5
+BA1003,SUB103,Testing,Europe,Virtual Machines,Compute,Hot LRS,2026-01-22 19:00:00,33.75,Hours,USD,213.8
+BA1001,SUB101,Production,West US,Blob Storage,Database,SQL S0,2026-01-22 20:00:00,275.16,Requests,USD,58.39
+BA1001,SUB103,Testing,East US,Virtual Machines,Compute,Hot LRS,2026-01-22 21:00:00,295.84,GB,USD,82.56
+BA1003,SUB101,Development,Central India,Virtual Machines,Networking,D2s v3,2026-01-22 22:00:00,326.71,Hours,USD,53.26
+BA1002,SUB102,Analytics,East US,Azure Functions,Database,Bandwidth,2026-01-22 23:00:00,128.58,GB,USD,123.48
+BA1002,SUB101,Production,Central India,Blob Storage,Storage,SQL S0,2026-01-23 00:00:00,182.92,Hours,USD,5.88
+BA1001,SUB103,Development,Europe,Virtual Machines,Networking,SQL S0,2026-01-23 01:00:00,422.0,Requests,USD,168.17
+BA1003,SUB102,Analytics,East US,SQL Database,Compute,Bandwidth,2026-01-23 02:00:00,98.28,Requests,USD,131.27
+BA1002,SUB101,Production,West US,Blob Storage,Networking,Bandwidth,2026-01-23 03:00:00,413.61,GB,USD,224.76
+BA1003,SUB101,Testing,East US,Blob Storage,Compute,D2s v3,2026-01-23 04:00:00,281.77,GB,USD,41.93
+BA1003,SUB102,Development,East US,Blob Storage,Networking,D2s v3,2026-01-23 05:00:00,381.33,Hours,USD,201.22
+BA1001,SUB102,Analytics,East US,Azure Functions,Compute,SQL S0,2026-01-23 06:00:00,357.09,Requests,USD,198.2
+BA1002,SUB101,Production,Europe,SQL Database,Database,D2s v3,2026-01-23 07:00:00,104.55,Hours,USD,32.67
+BA1001,SUB103,Production,West US,Blob Storage,Storage,Hot LRS,2026-01-23 08:00:00,284.84,Requests,USD,100.24
+BA1002,SUB101,Testing,East US,Virtual Machines,Compute,D2s v3,2026-01-23 09:00:00,433.99,GB,USD,43.37
+BA1002,SUB102,Analytics,West US,Virtual Machines,Networking,D2s v3,2026-01-23 10:00:00,216.63,Hours,USD,64.43
+BA1002,SUB101,Testing,Europe,Azure Functions,Compute,SQL S0,2026-01-23 11:00:00,483.33,Hours,USD,66.55
+BA1002,SUB102,Testing,Central India,Virtual Machines,Compute,Hot LRS,2026-01-23 12:00:00,226.66,Requests,USD,139.5
+BA1002,SUB102,Analytics,East US,Blob Storage,Compute,D2s v3,2026-01-23 13:00:00,72.25,Requests,USD,103.44
+BA1003,SUB103,Analytics,West US,Virtual Machines,Networking,Hot LRS,2026-01-23 14:00:00,195.33,Requests,USD,236.99
+BA1001,SUB102,Analytics,West US,Blob Storage,Storage,Hot LRS,2026-01-23 15:00:00,475.9,GB,USD,32.47
+BA1003,SUB102,Development,Europe,Virtual Machines,Database,Hot LRS,2026-01-23 16:00:00,160.54,Hours,USD,243.45
+BA1002,SUB103,Analytics,East US,SQL Database,Storage,Bandwidth,2026-01-23 17:00:00,434.18,Requests,USD,58.43
+BA1001,SUB102,Production,Central India,Azure Functions,Compute,Bandwidth,2026-01-23 18:00:00,440.74,GB,USD,193.45
+BA1002,SUB103,Testing,West US,Azure Functions,Networking,Bandwidth,2026-01-23 19:00:00,175.74,Requests,USD,85.4
+BA1001,SUB103,Development,East US,SQL Database,Storage,Bandwidth,2026-01-23 20:00:00,42.55,Hours,USD,36.63
+BA1003,SUB102,Analytics,Central India,SQL Database,Compute,SQL S0,2026-01-23 21:00:00,362.55,Requests,USD,214.61
+BA1001,SUB102,Development,West US,Azure Functions,Database,D2s v3,2026-01-23 22:00:00,156.44,Hours,USD,77.91
+BA1001,SUB101,Analytics,West US,SQL Database,Database,Bandwidth,2026-01-23 23:00:00,391.68,GB,USD,165.05
+BA1001,SUB103,Development,Central India,Blob Storage,Database,SQL S0,2026-01-24 00:00:00,221.88,GB,USD,142.04
+BA1001,SUB101,Testing,Central India,Virtual Machines,Compute,D2s v3,2026-01-24 01:00:00,243.15,Requests,USD,118.47
+BA1001,SUB102,Testing,Europe,Azure Functions,Networking,Bandwidth,2026-01-24 02:00:00,389.18,Hours,USD,124.46
+BA1002,SUB101,Production,East US,SQL Database,Storage,D2s v3,2026-01-24 03:00:00,191.8,Hours,USD,183.33
+BA1001,SUB103,Production,East US,Blob Storage,Database,Bandwidth,2026-01-24 04:00:00,222.12,Hours,USD,22.86
+BA1001,SUB101,Analytics,Europe,Azure Functions,Compute,SQL S0,2026-01-24 05:00:00,188.72,Requests,USD,167.38
+BA1003,SUB103,Testing,West US,SQL Database,Compute,Hot LRS,2026-01-24 06:00:00,184.3,Hours,USD,224.06
+BA1001,SUB102,Development,Central India,Azure Functions,Storage,Hot LRS,2026-01-24 07:00:00,263.45,Hours,USD,15.39
+BA1003,SUB102,Development,Central India,SQL Database,Database,D2s v3,2026-01-24 08:00:00,404.59,Hours,USD,36.02
+BA1002,SUB103,Development,Central India,Azure Functions,Compute,SQL S0,2026-01-24 09:00:00,181.52,Hours,USD,179.44
+BA1001,SUB102,Production,West US,Blob Storage,Storage,Hot LRS,2026-01-24 10:00:00,262.6,Requests,USD,109.88
+BA1003,SUB102,Development,Central India,Blob Storage,Networking,Bandwidth,2026-01-24 11:00:00,335.69,Requests,USD,101.48
+BA1003,SUB102,Production,Central India,Virtual Machines,Networking,Hot LRS,2026-01-24 12:00:00,135.45,Hours,USD,35.1
+BA1002,SUB102,Production,Europe,Azure Functions,Networking,D2s v3,2026-01-24 13:00:00,139.48,Hours,USD,127.19
+BA1001,SUB103,Analytics,West US,Virtual Machines,Database,D2s v3,2026-01-24 14:00:00,466.77,GB,USD,32.51
+BA1001,SUB101,Development,East US,Azure Functions,Storage,SQL S0,2026-01-24 15:00:00,362.04,GB,USD,119.68
+BA1003,SUB101,Development,Europe,SQL Database,Storage,D2s v3,2026-01-24 16:00:00,289.02,Hours,USD,191.14
+BA1001,SUB102,Testing,Europe,SQL Database,Compute,Hot LRS,2026-01-24 17:00:00,324.21,Hours,USD,65.31
+BA1003,SUB101,Analytics,East US,Virtual Machines,Compute,Hot LRS,2026-01-24 18:00:00,15.62,GB,USD,120.72
+BA1001,SUB101,Testing,Europe,Azure Functions,Compute,Hot LRS,2026-01-24 19:00:00,309.43,GB,USD,248.01
+BA1003,SUB102,Analytics,West US,Virtual Machines,Storage,Hot LRS,2026-01-24 20:00:00,255.24,Hours,USD,171.98
+BA1001,SUB102,Development,Central India,Blob Storage,Compute,SQL S0,2026-01-24 21:00:00,273.33,Requests,USD,210.5
+BA1002,SUB101,Production,West US,Virtual Machines,Storage,Bandwidth,2026-01-24 22:00:00,180.35,Requests,USD,104.3
+BA1001,SUB103,Production,East US,Virtual Machines,Storage,Bandwidth,2026-01-24 23:00:00,41.66,Hours,USD,192.2
+BA1001,SUB102,Production,East US,SQL Database,Networking,SQL S0,2026-01-25 00:00:00,97.48,Hours,USD,11.09
+BA1002,SUB103,Production,Europe,Virtual Machines,Compute,D2s v3,2026-01-25 01:00:00,475.42,GB,USD,31.6
+BA1001,SUB101,Production,West US,Azure Functions,Networking,Bandwidth,2026-01-25 02:00:00,204.94,GB,USD,51.56
+BA1002,SUB102,Testing,West US,SQL Database,Database,D2s v3,2026-01-25 03:00:00,233.87,Requests,USD,101.09
+BA1001,SUB103,Analytics,East US,Virtual Machines,Database,Bandwidth,2026-01-25 04:00:00,27.3,Hours,USD,211.59
+BA1003,SUB102,Development,West US,Blob Storage,Database,D2s v3,2026-01-25 05:00:00,19.75,GB,USD,87.22
+BA1003,SUB101,Testing,East US,Virtual Machines,Storage,SQL S0,2026-01-25 06:00:00,358.87,Requests,USD,164.0
+BA1001,SUB103,Analytics,West US,Virtual Machines,Storage,Hot LRS,2026-01-25 07:00:00,269.51,Requests,USD,177.62
+BA1001,SUB101,Production,West US,Virtual Machines,Storage,D2s v3,2026-01-25 08:00:00,254.84,Requests,USD,146.96
+BA1001,SUB101,Analytics,West US,SQL Database,Compute,Hot LRS,2026-01-25 09:00:00,122.32,GB,USD,89.95
+BA1003,SUB102,Analytics,East US,Azure Functions,Networking,D2s v3,2026-01-25 10:00:00,372.63,GB,USD,144.69
+BA1001,SUB103,Production,Europe,Blob Storage,Storage,D2s v3,2026-01-25 11:00:00,84.95,Hours,USD,86.22
+BA1003,SUB101,Production,West US,Virtual Machines,Networking,D2s v3,2026-01-25 12:00:00,95.78,Hours,USD,21.88
+BA1002,SUB101,Production,East US,Azure Functions,Networking,D2s v3,2026-01-25 13:00:00,230.9,Requests,USD,248.21
+BA1003,SUB103,Development,East US,Azure Functions,Networking,D2s v3,2026-01-25 14:00:00,143.85,Requests,USD,32.67
+BA1003,SUB101,Production,West US,SQL Database,Compute,Hot LRS,2026-01-25 15:00:00,124.48,GB,USD,19.01
+BA1002,SUB101,Development,West US,Blob Storage,Compute,D2s v3,2026-01-25 16:00:00,322.97,GB,USD,219.75
+BA1003,SUB103,Production,Europe,SQL Database,Database,Hot LRS,2026-01-25 17:00:00,325.83,Hours,USD,76.16
+BA1001,SUB103,Development,East US,Azure Functions,Database,SQL S0,2026-01-25 18:00:00,412.43,Hours,USD,162.92
+BA1001,SUB103,Analytics,East US,Azure Functions,Networking,Bandwidth,2026-01-25 19:00:00,209.44,Hours,USD,82.92
+BA1003,SUB103,Testing,Central India,Azure Functions,Database,D2s v3,2026-01-25 20:00:00,37.47,GB,USD,98.47
+BA1001,SUB102,Analytics,East US,SQL Database,Networking,Bandwidth,2026-01-25 21:00:00,137.56,Requests,USD,66.27
+BA1003,SUB103,Analytics,Europe,Blob Storage,Compute,Hot LRS,2026-01-25 22:00:00,490.02,Hours,USD,86.42
+BA1001,SUB102,Production,Central India,Virtual Machines,Compute,SQL S0,2026-01-25 23:00:00,298.53,Hours,USD,103.26
+BA1001,SUB102,Development,Central India,SQL Database,Compute,SQL S0,2026-01-26 00:00:00,355.16,GB,USD,180.38
+BA1003,SUB102,Testing,Central India,Azure Functions,Storage,SQL S0,2026-01-26 01:00:00,4.67,Hours,USD,128.37
+BA1001,SUB101,Production,West US,SQL Database,Networking,Bandwidth,2026-01-26 02:00:00,259.58,Requests,USD,235.95
+BA1003,SUB102,Production,West US,Azure Functions,Compute,Hot LRS,2026-01-26 03:00:00,19.73,GB,USD,11.43
+BA1001,SUB102,Production,East US,Virtual Machines,Networking,D2s v3,2026-01-26 04:00:00,285.05,Hours,USD,126.26
+BA1001,SUB101,Analytics,Central India,Virtual Machines,Database,D2s v3,2026-01-26 05:00:00,460.46,Hours,USD,146.47
+BA1002,SUB101,Development,Europe,Blob Storage,Database,Hot LRS,2026-01-26 06:00:00,484.24,GB,USD,230.13
+BA1002,SUB101,Development,West US,Azure Functions,Compute,Bandwidth,2026-01-26 07:00:00,270.74,GB,USD,13.24
+BA1003,SUB103,Testing,Europe,Blob Storage,Networking,D2s v3,2026-01-26 08:00:00,229.64,Hours,USD,143.8
+BA1002,SUB101,Development,Europe,Blob Storage,Compute,Hot LRS,2026-01-26 09:00:00,472.56,Requests,USD,213.55
+BA1003,SUB101,Development,West US,Virtual Machines,Database,D2s v3,2026-01-26 10:00:00,337.13,GB,USD,61.24
+BA1002,SUB102,Production,West US,SQL Database,Compute,SQL S0,2026-01-26 11:00:00,33.38,Requests,USD,219.2
+BA1001,SUB101,Production,West US,SQL Database,Networking,D2s v3,2026-01-26 12:00:00,233.4,Hours,USD,5.74
+BA1003,SUB103,Analytics,West US,Blob Storage,Database,Bandwidth,2026-01-26 13:00:00,120.88,Requests,USD,183.38
+BA1003,SUB101,Production,Central India,Virtual Machines,Storage,Hot LRS,2026-01-26 14:00:00,235.43,Hours,USD,233.35
+BA1001,SUB103,Production,Central India,Azure Functions,Database,Bandwidth,2026-01-26 15:00:00,228.28,Hours,USD,164.64
+BA1003,SUB101,Production,Central India,SQL Database,Storage,Hot LRS,2026-01-26 16:00:00,291.49,Hours,USD,110.32
+BA1003,SUB101,Production,Central India,Blob Storage,Compute,SQL S0,2026-01-26 17:00:00,179.03,Hours,USD,12.18
+BA1002,SUB101,Analytics,East US,SQL Database,Compute,Hot LRS,2026-01-26 18:00:00,82.97,Requests,USD,230.11
+BA1003,SUB101,Production,Central India,SQL Database,Networking,D2s v3,2026-01-26 19:00:00,252.36,Hours,USD,118.1
+BA1001,SUB103,Testing,West US,Azure Functions,Storage,D2s v3,2026-01-26 20:00:00,415.27,Hours,USD,8.22
+BA1002,SUB103,Testing,Europe,Virtual Machines,Compute,SQL S0,2026-01-26 21:00:00,332.34,Requests,USD,172.77
+BA1002,SUB102,Testing,Central India,Azure Functions,Storage,Hot LRS,2026-01-26 22:00:00,169.85,GB,USD,120.98
+BA1001,SUB103,Testing,East US,Virtual Machines,Compute,SQL S0,2026-01-26 23:00:00,467.83,Requests,USD,31.96
+BA1001,SUB101,Production,West US,SQL Database,Database,D2s v3,2026-01-27 00:00:00,456.19,Requests,USD,54.35
+BA1002,SUB102,Testing,Europe,Blob Storage,Compute,Bandwidth,2026-01-27 01:00:00,105.46,Requests,USD,17.06
+BA1003,SUB102,Production,Europe,Azure Functions,Networking,SQL S0,2026-01-27 02:00:00,20.67,Hours,USD,144.0
+BA1002,SUB102,Analytics,Central India,Virtual Machines,Database,Bandwidth,2026-01-27 03:00:00,370.91,Hours,USD,155.89
+BA1001,SUB101,Testing,Europe,SQL Database,Networking,Bandwidth,2026-01-27 04:00:00,413.98,Hours,USD,126.93
+BA1002,SUB103,Development,Central India,Virtual Machines,Database,Hot LRS,2026-01-27 05:00:00,483.96,GB,USD,204.46
+BA1001,SUB101,Testing,Central India,Virtual Machines,Storage,SQL S0,2026-01-27 06:00:00,445.03,Hours,USD,215.39
+BA1002,SUB102,Testing,West US,Virtual Machines,Networking,Bandwidth,2026-01-27 07:00:00,300.67,GB,USD,154.29
+BA1003,SUB101,Production,West US,SQL Database,Compute,Bandwidth,2026-01-27 08:00:00,265.5,Hours,USD,4.18
+BA1002,SUB101,Testing,East US,Blob Storage,Storage,Hot LRS,2026-01-27 09:00:00,14.89,Requests,USD,174.11
+BA1002,SUB103,Development,West US,Blob Storage,Compute,Hot LRS,2026-01-27 10:00:00,124.08,Hours,USD,105.08
+BA1001,SUB103,Production,West US,Blob Storage,Database,D2s v3,2026-01-27 11:00:00,230.35,GB,USD,141.82
+BA1001,SUB102,Production,Central India,Virtual Machines,Database,Bandwidth,2026-01-27 12:00:00,314.62,GB,USD,162.62
+BA1001,SUB101,Analytics,West US,SQL Database,Compute,D2s v3,2026-01-27 13:00:00,279.07,Hours,USD,88.21
+BA1002,SUB101,Analytics,Central India,Virtual Machines,Compute,Bandwidth,2026-01-27 14:00:00,371.58,Requests,USD,229.36
+BA1003,SUB103,Testing,Central India,Blob Storage,Storage,D2s v3,2026-01-27 15:00:00,140.6,Hours,USD,34.36
+BA1001,SUB101,Analytics,West US,Blob Storage,Compute,Hot LRS,2026-01-27 16:00:00,282.91,Hours,USD,168.21
+BA1001,SUB101,Analytics,East US,SQL Database,Networking,SQL S0,2026-01-27 17:00:00,44.98,Hours,USD,2.09
+BA1002,SUB101,Analytics,East US,Virtual Machines,Networking,Hot LRS,2026-01-27 18:00:00,207.42,Requests,USD,231.24
+BA1001,SUB103,Production,Europe,Azure Functions,Compute,D2s v3,2026-01-27 19:00:00,375.33,GB,USD,29.01
+BA1003,SUB102,Production,Europe,Azure Functions,Networking,D2s v3,2026-01-27 20:00:00,347.01,Requests,USD,24.63
+BA1003,SUB102,Production,West US,Blob Storage,Compute,SQL S0,2026-01-27 21:00:00,495.33,GB,USD,83.92
+BA1001,SUB101,Analytics,East US,SQL Database,Storage,Bandwidth,2026-01-27 22:00:00,139.67,GB,USD,94.02
+BA1001,SUB102,Production,Central India,Virtual Machines,Networking,D2s v3,2026-01-27 23:00:00,249.6,GB,USD,54.36
+BA1002,SUB103,Analytics,Europe,Virtual Machines,Networking,D2s v3,2026-01-28 00:00:00,165.44,Requests,USD,146.7
+BA1003,SUB103,Production,Central India,Blob Storage,Compute,D2s v3,2026-01-28 01:00:00,220.86,Hours,USD,111.29
+BA1003,SUB102,Production,Europe,Blob Storage,Networking,SQL S0,2026-01-28 02:00:00,428.62,Hours,USD,9.51
+BA1001,SUB102,Development,West US,Virtual Machines,Database,Hot LRS,2026-01-28 03:00:00,342.42,Hours,USD,80.59
+BA1002,SUB101,Testing,East US,Virtual Machines,Storage,D2s v3,2026-01-28 04:00:00,441.34,Hours,USD,202.8
+BA1003,SUB102,Analytics,Europe,Blob Storage,Storage,SQL S0,2026-01-28 05:00:00,102.55,Hours,USD,172.74
+BA1003,SUB101,Development,East US,Virtual Machines,Networking,D2s v3,2026-01-28 06:00:00,436.81,Requests,USD,181.49
+BA1002,SUB101,Production,Central India,Azure Functions,Networking,Bandwidth,2026-01-28 07:00:00,30.82,Requests,USD,174.83
+BA1002,SUB103,Analytics,West US,Blob Storage,Database,SQL S0,2026-01-28 08:00:00,444.41,Requests,USD,78.43
+BA1003,SUB103,Production,East US,Virtual Machines,Database,D2s v3,2026-01-28 09:00:00,165.21,Requests,USD,25.82
+BA1003,SUB103,Testing,West US,Blob Storage,Networking,SQL S0,2026-01-28 10:00:00,157.98,Requests,USD,68.84
+BA1002,SUB103,Development,East US,SQL Database,Networking,D2s v3,2026-01-28 11:00:00,256.53,Requests,USD,208.11
+BA1003,SUB102,Testing,Central India,Blob Storage,Database,Hot LRS,2026-01-28 12:00:00,470.4,Requests,USD,245.14
+BA1001,SUB103,Development,Central India,Blob Storage,Compute,D2s v3,2026-01-28 13:00:00,24.84,Hours,USD,123.97
+BA1001,SUB102,Production,West US,SQL Database,Database,SQL S0,2026-01-28 14:00:00,176.76,GB,USD,3.42
+BA1002,SUB103,Testing,Central India,Azure Functions,Compute,Bandwidth,2026-01-28 15:00:00,428.43,Requests,USD,35.87
+BA1002,SUB102,Testing,Europe,Virtual Machines,Storage,Bandwidth,2026-01-28 16:00:00,198.63,GB,USD,81.2
+BA1002,SUB101,Production,East US,SQL Database,Storage,Bandwidth,2026-01-28 17:00:00,100.38,Requests,USD,145.07
+BA1001,SUB102,Testing,Central India,Blob Storage,Database,D2s v3,2026-01-28 18:00:00,212.97,Requests,USD,19.7
+BA1003,SUB102,Analytics,Europe,Virtual Machines,Compute,Hot LRS,2026-01-28 19:00:00,193.39,Hours,USD,235.9
+BA1001,SUB103,Development,West US,SQL Database,Database,D2s v3,2026-01-28 20:00:00,457.79,GB,USD,91.91
+BA1003,SUB102,Development,Europe,Virtual Machines,Database,Bandwidth,2026-01-28 21:00:00,381.21,Hours,USD,228.23
+BA1001,SUB101,Development,West US,Virtual Machines,Compute,SQL S0,2026-01-28 22:00:00,253.05,Hours,USD,195.35
+BA1003,SUB101,Analytics,West US,SQL Database,Database,Bandwidth,2026-01-28 23:00:00,494.2,GB,USD,189.1
+BA1001,SUB103,Development,East US,Virtual Machines,Storage,SQL S0,2026-01-29 00:00:00,233.17,Hours,USD,152.07
+BA1002,SUB101,Production,East US,Azure Functions,Networking,Hot LRS,2026-01-29 01:00:00,30.06,Requests,USD,157.07
+BA1001,SUB102,Testing,Europe,SQL Database,Networking,SQL S0,2026-01-29 02:00:00,131.87,Requests,USD,159.86
+BA1003,SUB101,Analytics,East US,Azure Functions,Database,D2s v3,2026-01-29 03:00:00,218.6,Requests,USD,157.55
+BA1001,SUB103,Development,East US,Blob Storage,Compute,D2s v3,2026-01-29 04:00:00,79.29,Requests,USD,138.88
+BA1001,SUB102,Production,East US,Virtual Machines,Compute,D2s v3,2026-01-29 05:00:00,473.83,Requests,USD,246.62
+BA1001,SUB103,Testing,Europe,Blob Storage,Storage,SQL S0,2026-01-29 06:00:00,383.66,Hours,USD,183.34
+BA1002,SUB102,Testing,Central India,Blob Storage,Compute,D2s v3,2026-01-29 07:00:00,134.88,Hours,USD,194.46
+BA1001,SUB101,Analytics,East US,Virtual Machines,Compute,D2s v3,2026-01-29 08:00:00,295.81,Requests,USD,218.24
+BA1002,SUB103,Analytics,East US,SQL Database,Storage,D2s v3,2026-01-29 09:00:00,361.0,Requests,USD,54.69
+BA1002,SUB103,Analytics,Europe,Virtual Machines,Database,Hot LRS,2026-01-29 10:00:00,470.7,Hours,USD,21.87
+BA1001,SUB102,Production,Central India,Blob Storage,Networking,SQL S0,2026-01-29 11:00:00,440.94,GB,USD,121.24
+BA1001,SUB103,Production,East US,Blob Storage,Storage,SQL S0,2026-01-29 12:00:00,258.08,Hours,USD,129.01
+BA1001,SUB102,Analytics,West US,SQL Database,Database,Bandwidth,2026-01-29 13:00:00,387.55,Hours,USD,207.47
+BA1003,SUB102,Development,Europe,Virtual Machines,Storage,SQL S0,2026-01-29 14:00:00,281.51,Hours,USD,111.5
+BA1001,SUB102,Testing,East US,Blob Storage,Database,Hot LRS,2026-01-29 15:00:00,276.8,Hours,USD,143.14
+BA1002,SUB102,Testing,East US,Azure Functions,Storage,SQL S0,2026-01-29 16:00:00,58.26,Hours,USD,132.24
+BA1001,SUB101,Production,West US,Blob Storage,Database,Hot LRS,2026-01-29 17:00:00,63.94,GB,USD,10.51
+BA1003,SUB102,Testing,West US,Blob Storage,Storage,Hot LRS,2026-01-29 18:00:00,265.24,Requests,USD,154.19
+BA1001,SUB103,Development,Europe,SQL Database,Database,SQL S0,2026-01-29 19:00:00,135.16,Requests,USD,207.18
+BA1003,SUB101,Testing,Europe,Azure Functions,Storage,Bandwidth,2026-01-29 20:00:00,11.5,GB,USD,40.22
+BA1003,SUB103,Production,West US,Blob Storage,Networking,D2s v3,2026-01-29 21:00:00,361.7,Requests,USD,148.99
+BA1001,SUB101,Production,Europe,Blob Storage,Networking,D2s v3,2026-01-29 22:00:00,17.21,Requests,USD,148.81
+BA1002,SUB102,Development,West US,Azure Functions,Compute,SQL S0,2026-01-29 23:00:00,298.04,Requests,USD,41.88
+BA1003,SUB101,Development,East US,Virtual Machines,Database,SQL S0,2026-01-30 00:00:00,270.06,GB,USD,31.74
+BA1001,SUB101,Testing,West US,Virtual Machines,Storage,Hot LRS,2026-01-30 01:00:00,484.44,GB,USD,245.03
+BA1001,SUB103,Testing,West US,Blob Storage,Database,SQL S0,2026-01-30 02:00:00,242.62,Requests,USD,99.04
+BA1002,SUB103,Production,Central India,Blob Storage,Networking,Hot LRS,2026-01-30 03:00:00,32.74,Requests,USD,57.63
+BA1003,SUB102,Development,West US,Virtual Machines,Database,Bandwidth,2026-01-30 04:00:00,276.29,Requests,USD,43.66
+BA1003,SUB101,Development,West US,SQL Database,Storage,SQL S0,2026-01-30 05:00:00,420.71,Hours,USD,167.23
+BA1001,SUB101,Development,Central India,Azure Functions,Database,D2s v3,2026-01-30 06:00:00,498.43,Hours,USD,152.75
+BA1001,SUB101,Testing,Europe,Azure Functions,Storage,D2s v3,2026-01-30 07:00:00,215.74,Hours,USD,161.24
+BA1002,SUB102,Development,Central India,SQL Database,Networking,SQL S0,2026-01-30 08:00:00,160.83,GB,USD,22.91
+BA1002,SUB102,Production,East US,SQL Database,Networking,Hot LRS,2026-01-30 09:00:00,453.42,Requests,USD,223.49
+BA1003,SUB102,Production,Central India,SQL Database,Networking,D2s v3,2026-01-30 10:00:00,96.43,GB,USD,97.93
+BA1003,SUB102,Testing,East US,SQL Database,Compute,Hot LRS,2026-01-30 11:00:00,308.1,GB,USD,79.03
+BA1001,SUB102,Analytics,Europe,SQL Database,Networking,SQL S0,2026-01-30 12:00:00,203.45,GB,USD,116.13
+BA1003,SUB103,Testing,Central India,SQL Database,Database,SQL S0,2026-01-30 13:00:00,21.5,Requests,USD,98.13
+BA1002,SUB101,Analytics,Central India,Azure Functions,Compute,D2s v3,2026-01-30 14:00:00,174.3,Hours,USD,216.03
+BA1002,SUB101,Development,Europe,SQL Database,Networking,SQL S0,2026-01-30 15:00:00,133.35,Requests,USD,232.39
+BA1001,SUB101,Testing,East US,Virtual Machines,Database,Bandwidth,2026-01-30 16:00:00,343.36,Requests,USD,76.56
+BA1002,SUB101,Production,Central India,SQL Database,Database,Bandwidth,2026-01-30 17:00:00,474.45,GB,USD,216.12
+BA1002,SUB101,Development,East US,SQL Database,Database,D2s v3,2026-01-30 18:00:00,134.76,GB,USD,195.6
+BA1002,SUB101,Production,Central India,Azure Functions,Storage,Bandwidth,2026-01-30 19:00:00,405.92,GB,USD,232.77
+BA1002,SUB101,Development,West US,Azure Functions,Compute,Hot LRS,2026-01-30 20:00:00,28.62,Hours,USD,62.19
+BA1001,SUB101,Testing,Central India,SQL Database,Database,D2s v3,2026-01-30 21:00:00,269.52,Hours,USD,144.66
+BA1001,SUB103,Analytics,Europe,Azure Functions,Storage,D2s v3,2026-01-30 22:00:00,36.2,Hours,USD,69.36
+BA1003,SUB101,Development,Europe,Blob Storage,Networking,Hot LRS,2026-01-30 23:00:00,467.08,Requests,USD,206.2
+BA1002,SUB103,Analytics,East US,Azure Functions,Database,Bandwidth,2026-01-31 00:00:00,383.41,GB,USD,2.33
+BA1003,SUB102,Development,Central India,Azure Functions,Storage,Bandwidth,2026-01-31 01:00:00,329.32,Requests,USD,141.64
+BA1001,SUB101,Production,East US,Azure Functions,Database,Bandwidth,2026-01-31 02:00:00,412.12,Hours,USD,85.46
+BA1001,SUB102,Production,East US,Azure Functions,Compute,D2s v3,2026-01-31 03:00:00,324.11,GB,USD,81.35
+BA1001,SUB102,Development,West US,Virtual Machines,Compute,D2s v3,2026-01-31 04:00:00,484.5,Hours,USD,161.58
+BA1001,SUB102,Analytics,West US,Virtual Machines,Networking,Bandwidth,2026-01-31 05:00:00,357.27,GB,USD,213.02
+BA1001,SUB103,Testing,Europe,Virtual Machines,Database,SQL S0,2026-01-31 06:00:00,462.4,GB,USD,152.69
+BA1001,SUB102,Testing,East US,SQL Database,Storage,Bandwidth,2026-01-31 07:00:00,259.05,Requests,USD,213.44
+BA1001,SUB102,Production,Europe,SQL Database,Networking,Hot LRS,2026-01-31 08:00:00,59.42,Requests,USD,66.88
+BA1002,SUB102,Testing,Central India,Blob Storage,Database,D2s v3,2026-01-31 09:00:00,264.56,Hours,USD,130.36
+BA1003,SUB101,Production,East US,Virtual Machines,Networking,Hot LRS,2026-01-31 10:00:00,64.31,Requests,USD,113.18
+BA1001,SUB101,Testing,East US,SQL Database,Storage,Hot LRS,2026-01-31 11:00:00,296.65,Requests,USD,3.9
+BA1002,SUB103,Development,Central India,Azure Functions,Networking,D2s v3,2026-01-31 12:00:00,241.76,Requests,USD,139.65
+BA1002,SUB103,Production,Central India,Azure Functions,Networking,SQL S0,2026-01-31 13:00:00,311.67,GB,USD,165.72
+BA1003,SUB101,Production,Europe,Virtual Machines,Networking,Bandwidth,2026-01-31 14:00:00,6.01,Requests,USD,148.39
+BA1001,SUB103,Development,Europe,Blob Storage,Database,Hot LRS,2026-01-31 15:00:00,98.23,Hours,USD,184.33
+BA1003,SUB101,Production,Central India,Blob Storage,Storage,D2s v3,2026-01-31 16:00:00,246.17,GB,USD,143.26
+BA1001,SUB102,Testing,Europe,Azure Functions,Compute,Hot LRS,2026-01-31 17:00:00,475.3,GB,USD,17.62
+BA1002,SUB102,Testing,Central India,Blob Storage,Database,Bandwidth,2026-01-31 18:00:00,192.42,Requests,USD,29.99
+BA1002,SUB103,Production,East US,Virtual Machines,Compute,SQL S0,2026-01-31 19:00:00,212.76,GB,USD,149.52
+BA1002,SUB101,Testing,East US,Azure Functions,Compute,SQL S0,2026-01-31 20:00:00,357.63,Hours,USD,69.47
+BA1002,SUB101,Analytics,West US,SQL Database,Database,SQL S0,2026-01-31 21:00:00,302.29,Hours,USD,20.83
+BA1003,SUB103,Production,East US,SQL Database,Database,D2s v3,2026-01-31 22:00:00,150.16,GB,USD,107.97
+BA1001,SUB101,Development,Central India,Blob Storage,Storage,D2s v3,2026-01-31 23:00:00,206.0,Requests,USD,139.03
+BA1001,SUB102,Analytics,Europe,Azure Functions,Storage,SQL S0,2026-02-01 00:00:00,109.63,Requests,USD,82.86
+BA1003,SUB103,Production,West US,Azure Functions,Networking,Bandwidth,2026-02-01 01:00:00,483.04,GB,USD,180.39
+BA1001,SUB103,Development,Europe,SQL Database,Compute,Bandwidth,2026-02-01 02:00:00,66.19,Hours,USD,161.3
+BA1002,SUB101,Testing,Central India,Azure Functions,Storage,D2s v3,2026-02-01 03:00:00,186.55,GB,USD,83.87
+BA1001,SUB103,Development,East US,Azure Functions,Networking,SQL S0,2026-02-01 04:00:00,13.89,Requests,USD,188.96
+BA1002,SUB101,Analytics,West US,Azure Functions,Storage,Bandwidth,2026-02-01 05:00:00,111.67,Requests,USD,162.53
+BA1003,SUB101,Testing,Central India,Blob Storage,Database,Bandwidth,2026-02-01 06:00:00,390.46,GB,USD,159.72
+BA1001,SUB101,Production,West US,Azure Functions,Storage,Bandwidth,2026-02-01 07:00:00,101.39,Hours,USD,138.8
+BA1003,SUB101,Testing,West US,Virtual Machines,Compute,D2s v3,2026-02-01 08:00:00,40.95,GB,USD,3.84
+BA1001,SUB101,Production,East US,Blob Storage,Storage,SQL S0,2026-02-01 09:00:00,237.75,Hours,USD,174.43
+BA1002,SUB103,Production,Central India,Azure Functions,Compute,Hot LRS,2026-02-01 10:00:00,5.97,Hours,USD,94.63
+BA1003,SUB102,Development,Europe,Azure Functions,Database,SQL S0,2026-02-01 11:00:00,43.3,GB,USD,235.71
+BA1001,SUB102,Development,West US,Virtual Machines,Compute,SQL S0,2026-02-01 12:00:00,404.01,GB,USD,204.68
+BA1002,SUB103,Development,West US,Blob Storage,Storage,D2s v3,2026-02-01 13:00:00,385.97,Hours,USD,147.34
+BA1003,SUB103,Analytics,Europe,SQL Database,Networking,Bandwidth,2026-02-01 14:00:00,457.65,Hours,USD,63.79
+BA1003,SUB102,Analytics,Central India,SQL Database,Database,Bandwidth,2026-02-01 15:00:00,427.4,Hours,USD,51.73
+BA1001,SUB102,Development,West US,Blob Storage,Storage,D2s v3,2026-02-01 16:00:00,341.9,Hours,USD,85.76
+BA1001,SUB102,Analytics,West US,Azure Functions,Database,D2s v3,2026-02-01 17:00:00,27.11,Requests,USD,119.67
+BA1001,SUB102,Testing,West US,Azure Functions,Database,D2s v3,2026-02-01 18:00:00,391.64,GB,USD,74.72
+BA1002,SUB102,Testing,Central India,SQL Database,Storage,D2s v3,2026-02-01 19:00:00,422.91,Hours,USD,129.22
+BA1001,SUB101,Analytics,Central India,SQL Database,Storage,D2s v3,2026-02-01 20:00:00,399.74,GB,USD,42.18
+BA1003,SUB103,Analytics,Europe,SQL Database,Networking,Hot LRS,2026-02-01 21:00:00,254.73,Hours,USD,244.45
+BA1003,SUB101,Testing,Central India,Virtual Machines,Database,SQL S0,2026-02-01 22:00:00,117.22,GB,USD,27.87
+BA1001,SUB102,Production,Central India,SQL Database,Database,SQL S0,2026-02-01 23:00:00,422.82,GB,USD,233.05
+BA1001,SUB102,Testing,East US,Virtual Machines,Storage,SQL S0,2026-02-02 00:00:00,363.85,Hours,USD,228.48
+BA1003,SUB102,Testing,Europe,Blob Storage,Compute,Bandwidth,2026-02-02 01:00:00,490.4,Hours,USD,131.81
+BA1002,SUB101,Analytics,West US,Azure Functions,Storage,Hot LRS,2026-02-02 02:00:00,78.69,GB,USD,181.5
+BA1001,SUB101,Testing,Central India,SQL Database,Database,SQL S0,2026-02-02 03:00:00,113.61,GB,USD,109.58
+BA1001,SUB102,Analytics,West US,Azure Functions,Storage,Bandwidth,2026-02-02 04:00:00,106.69,GB,USD,157.88
+BA1003,SUB101,Analytics,West US,Azure Functions,Networking,Hot LRS,2026-02-02 05:00:00,396.48,Requests,USD,85.8
+BA1001,SUB101,Development,East US,SQL Database,Compute,Hot LRS,2026-02-02 06:00:00,94.27,Hours,USD,75.99
+BA1002,SUB102,Testing,Central India,SQL Database,Storage,Bandwidth,2026-02-02 07:00:00,34.26,Requests,USD,144.98
+BA1003,SUB101,Production,Europe,Blob Storage,Networking,Hot LRS,2026-02-02 08:00:00,499.28,Requests,USD,125.03
+BA1001,SUB103,Development,Central India,Virtual Machines,Database,Bandwidth,2026-02-02 09:00:00,13.38,Hours,USD,145.3
+BA1003,SUB103,Analytics,West US,Virtual Machines,Storage,SQL S0,2026-02-02 10:00:00,417.79,Hours,USD,72.38
+BA1001,SUB103,Analytics,Europe,Azure Functions,Database,Bandwidth,2026-02-02 11:00:00,183.32,Requests,USD,92.37
+BA1001,SUB103,Production,Central India,SQL Database,Networking,Hot LRS,2026-02-02 12:00:00,420.97,Hours,USD,21.89
+BA1001,SUB102,Analytics,West US,Blob Storage,Database,SQL S0,2026-02-02 13:00:00,277.76,GB,USD,14.02
+BA1002,SUB102,Testing,West US,Blob Storage,Networking,SQL S0,2026-02-02 14:00:00,450.91,GB,USD,64.11
+BA1002,SUB102,Development,East US,Blob Storage,Networking,D2s v3,2026-02-02 15:00:00,463.17,Requests,USD,19.49
+BA1003,SUB103,Analytics,East US,Blob Storage,Networking,D2s v3,2026-02-02 16:00:00,5.54,Requests,USD,26.84
+BA1001,SUB103,Analytics,East US,Blob Storage,Storage,Hot LRS,2026-02-02 17:00:00,38.63,Hours,USD,203.42
+BA1001,SUB101,Production,West US,Virtual Machines,Database,Bandwidth,2026-02-02 18:00:00,125.93,Hours,USD,10.68
+BA1002,SUB101,Testing,Central India,Virtual Machines,Database,Bandwidth,2026-02-02 19:00:00,334.99,Requests,USD,165.08
+BA1001,SUB103,Analytics,East US,Virtual Machines,Compute,Hot LRS,2026-02-02 20:00:00,444.25,Requests,USD,68.87
+BA1002,SUB103,Production,Central India,SQL Database,Compute,SQL S0,2026-02-02 21:00:00,230.51,GB,USD,218.01
+BA1001,SUB103,Analytics,East US,Azure Functions,Compute,Hot LRS,2026-02-02 22:00:00,303.88,GB,USD,121.76
+BA1003,SUB103,Production,Europe,Blob Storage,Compute,Hot LRS,2026-02-02 23:00:00,95.06,Hours,USD,77.09
+BA1001,SUB101,Production,Europe,SQL Database,Database,SQL S0,2026-02-03 00:00:00,402.68,GB,USD,129.89
+BA1001,SUB103,Testing,East US,Blob Storage,Networking,Bandwidth,2026-02-03 01:00:00,483.7,Hours,USD,96.11
+BA1002,SUB101,Analytics,West US,Virtual Machines,Networking,Hot LRS,2026-02-03 02:00:00,135.03,Hours,USD,141.51
+BA1001,SUB103,Testing,East US,SQL Database,Storage,Bandwidth,2026-02-03 03:00:00,247.92,Hours,USD,29.52
+BA1001,SUB103,Production,East US,Virtual Machines,Networking,Hot LRS,2026-02-03 04:00:00,43.97,GB,USD,249.25
+BA1002,SUB103,Development,West US,Blob Storage,Database,SQL S0,2026-02-03 05:00:00,280.01,Requests,USD,106.96
+BA1003,SUB101,Analytics,Europe,Blob Storage,Database,SQL S0,2026-02-03 06:00:00,251.89,Requests,USD,87.71
+BA1003,SUB101,Development,Central India,Azure Functions,Database,D2s v3,2026-02-03 07:00:00,73.07,GB,USD,177.84
+BA1002,SUB102,Analytics,East US,Blob Storage,Storage,SQL S0,2026-02-03 08:00:00,221.59,Requests,USD,91.61
+BA1002,SUB103,Testing,West US,Virtual Machines,Compute,D2s v3,2026-02-03 09:00:00,167.72,Hours,USD,208.49
+BA1002,SUB102,Testing,East US,Blob Storage,Networking,Hot LRS,2026-02-03 10:00:00,261.39,Requests,USD,114.11
+BA1002,SUB102,Testing,West US,Azure Functions,Database,Bandwidth,2026-02-03 11:00:00,293.24,GB,USD,180.17
+BA1002,SUB101,Testing,Central India,Azure Functions,Database,SQL S0,2026-02-03 12:00:00,5.24,Requests,USD,27.76
+BA1003,SUB101,Testing,Central India,Virtual Machines,Compute,SQL S0,2026-02-03 13:00:00,380.74,Hours,USD,211.68
+BA1003,SUB102,Development,Europe,SQL Database,Database,SQL S0,2026-02-03 14:00:00,356.79,Hours,USD,184.19
+BA1002,SUB103,Testing,West US,Blob Storage,Networking,Hot LRS,2026-02-03 15:00:00,183.78,GB,USD,53.72
+BA1001,SUB101,Production,West US,Azure Functions,Storage,D2s v3,2026-02-03 16:00:00,27.42,GB,USD,37.18
+BA1002,SUB103,Production,Europe,Blob Storage,Database,Hot LRS,2026-02-03 17:00:00,377.71,GB,USD,79.76
+BA1001,SUB103,Development,Europe,Blob Storage,Networking,Bandwidth,2026-02-03 18:00:00,477.63,Hours,USD,244.04
+BA1002,SUB102,Analytics,West US,SQL Database,Database,Hot LRS,2026-02-03 19:00:00,120.84,Requests,USD,64.95
+BA1002,SUB102,Production,Europe,Azure Functions,Compute,Bandwidth,2026-02-03 20:00:00,162.44,Requests,USD,114.58
+BA1003,SUB102,Analytics,Central India,Blob Storage,Database,SQL S0,2026-02-03 21:00:00,92.72,GB,USD,8.48
+BA1001,SUB102,Development,East US,Azure Functions,Database,Bandwidth,2026-02-03 22:00:00,288.89,Requests,USD,99.91
+BA1001,SUB101,Analytics,Central India,Virtual Machines,Storage,Bandwidth,2026-02-03 23:00:00,78.27,Requests,USD,143.26
+BA1003,SUB101,Analytics,Europe,Virtual Machines,Compute,D2s v3,2026-02-04 00:00:00,178.74,GB,USD,238.33
+BA1003,SUB102,Analytics,West US,Blob Storage,Compute,Bandwidth,2026-02-04 01:00:00,348.81,GB,USD,129.67
+BA1003,SUB101,Analytics,West US,Azure Functions,Storage,Bandwidth,2026-02-04 02:00:00,280.5,Hours,USD,204.96
+BA1003,SUB102,Development,Central India,Blob Storage,Database,Hot LRS,2026-02-04 03:00:00,193.84,Hours,USD,137.23
+BA1001,SUB103,Production,West US,Azure Functions,Networking,SQL S0,2026-02-04 04:00:00,210.7,Hours,USD,11.16
+BA1001,SUB103,Testing,Europe,Azure Functions,Compute,Hot LRS,2026-02-04 05:00:00,281.49,Hours,USD,79.44
+BA1002,SUB103,Analytics,Central India,SQL Database,Compute,Hot LRS,2026-02-04 06:00:00,3.93,Requests,USD,144.31
+BA1002,SUB102,Production,West US,SQL Database,Database,SQL S0,2026-02-04 07:00:00,40.18,Requests,USD,237.7
+BA1003,SUB103,Production,East US,SQL Database,Database,SQL S0,2026-02-04 08:00:00,440.75,Hours,USD,214.92
+BA1003,SUB101,Development,East US,Blob Storage,Compute,Bandwidth,2026-02-04 09:00:00,39.86,Hours,USD,57.86
+BA1003,SUB103,Production,Europe,SQL Database,Database,Bandwidth,2026-02-04 10:00:00,353.69,GB,USD,55.81
+BA1002,SUB103,Development,West US,SQL Database,Networking,D2s v3,2026-02-04 11:00:00,460.1,Requests,USD,51.09
+BA1002,SUB103,Analytics,Europe,Virtual Machines,Compute,Hot LRS,2026-02-04 12:00:00,136.07,Requests,USD,230.7
+BA1002,SUB101,Analytics,Central India,Azure Functions,Networking,SQL S0,2026-02-04 13:00:00,185.88,Hours,USD,213.31
+BA1002,SUB102,Testing,East US,Azure Functions,Networking,Bandwidth,2026-02-04 14:00:00,284.89,Requests,USD,193.95
+BA1002,SUB101,Testing,Central India,SQL Database,Database,SQL S0,2026-02-04 15:00:00,440.97,GB,USD,98.79
+BA1002,SUB102,Testing,West US,Azure Functions,Networking,Bandwidth,2026-02-04 16:00:00,471.01,GB,USD,126.59
+BA1002,SUB102,Production,Europe,Virtual Machines,Database,D2s v3,2026-02-04 17:00:00,370.04,Requests,USD,116.62
+BA1003,SUB103,Analytics,Europe,Virtual Machines,Storage,D2s v3,2026-02-04 18:00:00,44.22,Hours,USD,64.1
+BA1003,SUB102,Development,Europe,SQL Database,Database,SQL S0,2026-02-04 19:00:00,334.91,Requests,USD,126.75
+BA1003,SUB101,Testing,Central India,Virtual Machines,Networking,D2s v3,2026-02-04 20:00:00,205.74,GB,USD,8.59
+BA1003,SUB101,Development,East US,Azure Functions,Storage,SQL S0,2026-02-04 21:00:00,235.88,Hours,USD,33.82
+BA1002,SUB102,Development,Central India,Blob Storage,Database,Bandwidth,2026-02-04 22:00:00,25.53,Requests,USD,221.76
+BA1001,SUB103,Testing,Central India,Azure Functions,Networking,Hot LRS,2026-02-04 23:00:00,96.34,Hours,USD,188.17
+BA1002,SUB103,Analytics,West US,Blob Storage,Compute,D2s v3,2026-02-05 00:00:00,395.47,Hours,USD,106.29
+BA1001,SUB101,Testing,West US,SQL Database,Compute,Bandwidth,2026-02-05 01:00:00,227.53,GB,USD,129.77
+BA1003,SUB103,Development,West US,Blob Storage,Database,Hot LRS,2026-02-05 02:00:00,151.53,Hours,USD,93.13
+BA1002,SUB102,Testing,East US,Virtual Machines,Database,Hot LRS,2026-02-05 03:00:00,192.63,Requests,USD,185.45
+BA1003,SUB102,Development,East US,Azure Functions,Compute,Hot LRS,2026-02-05 04:00:00,427.35,Hours,USD,196.26
+BA1002,SUB101,Development,West US,Blob Storage,Networking,Bandwidth,2026-02-05 05:00:00,374.75,Hours,USD,191.06
+BA1003,SUB102,Testing,West US,Azure Functions,Networking,Bandwidth,2026-02-05 06:00:00,136.89,Requests,USD,180.93
+BA1001,SUB101,Production,East US,SQL Database,Networking,SQL S0,2026-02-05 07:00:00,59.63,GB,USD,51.92
+BA1001,SUB102,Testing,Europe,SQL Database,Database,Hot LRS,2026-02-05 08:00:00,126.75,GB,USD,85.15
+BA1001,SUB101,Production,East US,Virtual Machines,Storage,Hot LRS,2026-02-05 09:00:00,460.46,Requests,USD,117.99
+BA1002,SUB103,Development,East US,SQL Database,Storage,Hot LRS,2026-02-05 10:00:00,291.21,Requests,USD,83.37
+BA1001,SUB102,Development,East US,Blob Storage,Storage,SQL S0,2026-02-05 11:00:00,267.21,GB,USD,188.98
+BA1002,SUB102,Production,West US,SQL Database,Storage,Hot LRS,2026-02-05 12:00:00,298.6,Hours,USD,83.01
+BA1001,SUB101,Development,Europe,Virtual Machines,Storage,Bandwidth,2026-02-05 13:00:00,183.65,Requests,USD,35.42
+BA1001,SUB101,Production,East US,Azure Functions,Database,Hot LRS,2026-02-05 14:00:00,403.75,Hours,USD,100.36
+BA1002,SUB102,Production,West US,Azure Functions,Database,D2s v3,2026-02-05 15:00:00,262.12,Requests,USD,245.0
+BA1002,SUB101,Development,Central India,SQL Database,Storage,Bandwidth,2026-02-05 16:00:00,59.26,GB,USD,57.24
+BA1001,SUB102,Analytics,Central India,Blob Storage,Database,SQL S0,2026-02-05 17:00:00,65.4,Hours,USD,153.43
+BA1002,SUB103,Production,East US,Virtual Machines,Database,Hot LRS,2026-02-05 18:00:00,268.89,Hours,USD,108.81
+BA1001,SUB101,Testing,Central India,Blob Storage,Storage,D2s v3,2026-02-05 19:00:00,468.35,Requests,USD,18.69
+BA1002,SUB102,Testing,Europe,Virtual Machines,Networking,SQL S0,2026-02-05 20:00:00,154.87,Hours,USD,122.48
+BA1003,SUB103,Development,Central India,SQL Database,Database,SQL S0,2026-02-05 21:00:00,434.9,Requests,USD,175.84
+BA1003,SUB103,Analytics,Central India,Virtual Machines,Networking,Bandwidth,2026-02-05 22:00:00,382.28,GB,USD,128.79
+BA1003,SUB102,Development,Europe,Virtual Machines,Database,SQL S0,2026-02-05 23:00:00,124.66,Hours,USD,218.15
+BA1003,SUB101,Analytics,East US,SQL Database,Database,SQL S0,2026-02-06 00:00:00,19.13,Requests,USD,72.95
+BA1003,SUB102,Production,East US,Blob Storage,Storage,SQL S0,2026-02-06 01:00:00,51.82,Hours,USD,22.48
+BA1001,SUB103,Production,Europe,SQL Database,Database,SQL S0,2026-02-06 02:00:00,364.52,Requests,USD,234.2
+BA1003,SUB102,Production,Europe,Virtual Machines,Compute,Hot LRS,2026-02-06 03:00:00,100.64,Requests,USD,95.17
+BA1003,SUB101,Production,Europe,SQL Database,Compute,Hot LRS,2026-02-06 04:00:00,186.26,Requests,USD,144.52
+BA1003,SUB103,Testing,Central India,Virtual Machines,Storage,Hot LRS,2026-02-06 05:00:00,251.35,GB,USD,198.21
+BA1003,SUB102,Testing,Europe,SQL Database,Networking,Hot LRS,2026-02-06 06:00:00,363.01,Hours,USD,81.75
+BA1002,SUB101,Development,West US,Azure Functions,Networking,D2s v3,2026-02-06 07:00:00,57.5,GB,USD,179.32
+BA1001,SUB103,Analytics,Central India,Azure Functions,Networking,Hot LRS,2026-02-06 08:00:00,203.78,Requests,USD,34.72
+BA1003,SUB101,Production,East US,SQL Database,Compute,SQL S0,2026-02-06 09:00:00,243.05,Requests,USD,73.53
+BA1003,SUB103,Production,East US,Blob Storage,Networking,Hot LRS,2026-02-06 10:00:00,270.87,GB,USD,37.03
+BA1003,SUB102,Analytics,East US,Virtual Machines,Networking,Hot LRS,2026-02-06 11:00:00,409.36,GB,USD,203.0
+BA1001,SUB101,Analytics,Central India,Azure Functions,Storage,Bandwidth,2026-02-06 12:00:00,86.67,Hours,USD,56.44
+BA1002,SUB103,Development,West US,Blob Storage,Networking,SQL S0,2026-02-06 13:00:00,404.11,Requests,USD,179.63
+BA1001,SUB101,Analytics,Europe,Virtual Machines,Compute,Hot LRS,2026-02-06 14:00:00,346.75,GB,USD,235.88
+BA1002,SUB101,Production,Europe,Azure Functions,Compute,Hot LRS,2026-02-06 15:00:00,278.38,Requests,USD,132.42
+BA1003,SUB102,Production,East US,Azure Functions,Compute,Hot LRS,2026-02-06 16:00:00,350.06,Requests,USD,135.47
+BA1003,SUB101,Production,East US,SQL Database,Storage,D2s v3,2026-02-06 17:00:00,206.6,Hours,USD,115.8
+BA1001,SUB103,Production,Central India,Virtual Machines,Storage,Hot LRS,2026-02-06 18:00:00,70.06,Hours,USD,82.15
+BA1001,SUB103,Production,West US,Blob Storage,Database,Bandwidth,2026-02-06 19:00:00,333.22,Hours,USD,119.44
+BA1002,SUB103,Development,Europe,Blob Storage,Networking,SQL S0,2026-02-06 20:00:00,262.81,GB,USD,151.1
+BA1002,SUB103,Production,Central India,Blob Storage,Storage,SQL S0,2026-02-06 21:00:00,320.05,Requests,USD,246.51
+BA1001,SUB102,Development,Europe,Virtual Machines,Compute,Hot LRS,2026-02-06 22:00:00,169.66,GB,USD,234.5
+BA1002,SUB101,Production,East US,Blob Storage,Compute,Hot LRS,2026-02-06 23:00:00,453.53,GB,USD,215.68
+BA1001,SUB102,Testing,Europe,Blob Storage,Storage,Hot LRS,2026-02-07 00:00:00,294.1,Hours,USD,222.39
+BA1002,SUB101,Testing,West US,Blob Storage,Storage,SQL S0,2026-02-07 01:00:00,43.62,Requests,USD,117.49
+BA1001,SUB101,Testing,West US,SQL Database,Storage,SQL S0,2026-02-07 02:00:00,225.45,Requests,USD,164.7
+BA1001,SUB101,Testing,East US,SQL Database,Database,D2s v3,2026-02-07 03:00:00,378.42,Hours,USD,223.87
+BA1001,SUB102,Development,West US,Virtual Machines,Compute,Bandwidth,2026-02-07 04:00:00,397.27,Requests,USD,98.84
+BA1002,SUB101,Development,West US,Virtual Machines,Database,D2s v3,2026-02-07 05:00:00,247.8,Hours,USD,240.48
+BA1002,SUB102,Analytics,Central India,Blob Storage,Database,Bandwidth,2026-02-07 06:00:00,447.48,GB,USD,104.53
+BA1002,SUB103,Production,Europe,SQL Database,Networking,D2s v3,2026-02-07 07:00:00,134.57,GB,USD,150.67
+BA1001,SUB103,Testing,East US,Azure Functions,Compute,SQL S0,2026-02-07 08:00:00,205.89,Hours,USD,177.74
+BA1002,SUB101,Development,East US,Azure Functions,Compute,D2s v3,2026-02-07 09:00:00,449.4,GB,USD,237.7
+BA1002,SUB102,Production,East US,Blob Storage,Storage,Bandwidth,2026-02-07 10:00:00,448.23,GB,USD,61.91
+BA1001,SUB103,Production,East US,Blob Storage,Storage,Hot LRS,2026-02-07 11:00:00,343.17,Hours,USD,186.79
+BA1003,SUB102,Development,East US,SQL Database,Networking,Bandwidth,2026-02-07 12:00:00,429.63,GB,USD,130.68
+BA1001,SUB102,Testing,West US,SQL Database,Database,Hot LRS,2026-02-07 13:00:00,45.3,Requests,USD,67.87
+BA1002,SUB101,Analytics,Central India,SQL Database,Storage,SQL S0,2026-02-07 14:00:00,432.63,GB,USD,194.38
+BA1001,SUB103,Production,East US,Virtual Machines,Storage,Bandwidth,2026-02-07 15:00:00,160.99,Hours,USD,138.5
+BA1003,SUB101,Analytics,Central India,Virtual Machines,Compute,D2s v3,2026-02-07 16:00:00,89.99,Requests,USD,165.58
+BA1001,SUB101,Testing,Central India,Blob Storage,Compute,Bandwidth,2026-02-07 17:00:00,120.45,Requests,USD,81.4
+BA1002,SUB103,Testing,West US,Virtual Machines,Storage,Hot LRS,2026-02-07 18:00:00,209.57,GB,USD,120.84
+BA1003,SUB103,Analytics,East US,SQL Database,Compute,SQL S0,2026-02-07 19:00:00,126.34,Requests,USD,154.72
+BA1002,SUB102,Testing,West US,SQL Database,Networking,D2s v3,2026-02-07 20:00:00,160.96,Hours,USD,101.82
+BA1003,SUB103,Production,East US,Virtual Machines,Storage,Bandwidth,2026-02-07 21:00:00,68.35,Requests,USD,50.39
+BA1003,SUB102,Analytics,West US,Azure Functions,Compute,Hot LRS,2026-02-07 22:00:00,148.79,GB,USD,240.45
+BA1001,SUB102,Testing,Central India,Blob Storage,Networking,D2s v3,2026-02-07 23:00:00,286.57,GB,USD,128.36
+BA1001,SUB102,Analytics,East US,Azure Functions,Compute,SQL S0,2026-02-08 00:00:00,221.49,Requests,USD,183.75
+BA1002,SUB103,Production,Europe,Blob Storage,Compute,D2s v3,2026-02-08 01:00:00,174.01,Hours,USD,103.35
+BA1001,SUB101,Testing,Central India,Azure Functions,Compute,SQL S0,2026-02-08 02:00:00,373.48,Hours,USD,89.43
+BA1001,SUB102,Production,Europe,Virtual Machines,Storage,D2s v3,2026-02-08 03:00:00,446.86,GB,USD,102.38
+BA1003,SUB101,Testing,Central India,Blob Storage,Database,Bandwidth,2026-02-08 04:00:00,378.64,GB,USD,102.89
+BA1001,SUB101,Development,West US,Blob Storage,Compute,Hot LRS,2026-02-08 05:00:00,166.67,Hours,USD,136.5
+BA1003,SUB103,Testing,East US,Blob Storage,Networking,Bandwidth,2026-02-08 06:00:00,372.48,Requests,USD,136.32
+BA1003,SUB101,Analytics,Central India,SQL Database,Storage,Bandwidth,2026-02-08 07:00:00,76.84,Requests,USD,124.79
+BA1003,SUB101,Testing,West US,SQL Database,Storage,SQL S0,2026-02-08 08:00:00,66.03,Requests,USD,34.56
+BA1002,SUB103,Production,East US,Azure Functions,Networking,SQL S0,2026-02-08 09:00:00,173.47,Requests,USD,124.52
+BA1002,SUB102,Production,East US,Virtual Machines,Compute,SQL S0,2026-02-08 10:00:00,404.04,Hours,USD,43.11
+BA1002,SUB101,Testing,Central India,SQL Database,Database,Bandwidth,2026-02-08 11:00:00,123.93,GB,USD,32.41
+BA1003,SUB103,Analytics,East US,Blob Storage,Compute,D2s v3,2026-02-08 12:00:00,32.56,GB,USD,233.23
+BA1002,SUB101,Development,Central India,SQL Database,Networking,D2s v3,2026-02-08 13:00:00,66.72,Requests,USD,151.63
+BA1002,SUB101,Analytics,East US,Virtual Machines,Storage,Bandwidth,2026-02-08 14:00:00,429.51,Hours,USD,165.21
+BA1001,SUB102,Development,Europe,SQL Database,Database,Bandwidth,2026-02-08 15:00:00,317.26,Hours,USD,101.05
+BA1002,SUB101,Production,West US,Blob Storage,Storage,Hot LRS,2026-02-08 16:00:00,127.35,Requests,USD,227.34
+BA1002,SUB103,Analytics,Europe,Azure Functions,Networking,SQL S0,2026-02-08 17:00:00,278.09,Requests,USD,159.84
+BA1003,SUB101,Development,Central India,Blob Storage,Compute,SQL S0,2026-02-08 18:00:00,264.26,Requests,USD,192.52
+BA1003,SUB102,Testing,Europe,Virtual Machines,Database,Bandwidth,2026-02-08 19:00:00,328.06,GB,USD,92.77
+BA1003,SUB102,Production,Central India,Azure Functions,Storage,Bandwidth,2026-02-08 20:00:00,117.36,Requests,USD,240.04
+BA1003,SUB103,Testing,East US,SQL Database,Storage,D2s v3,2026-02-08 21:00:00,432.34,GB,USD,205.29
+BA1003,SUB102,Production,East US,SQL Database,Storage,Bandwidth,2026-02-08 22:00:00,155.37,Hours,USD,213.63
+BA1003,SUB101,Analytics,Central India,SQL Database,Compute,D2s v3,2026-02-08 23:00:00,347.37,Hours,USD,43.88
+BA1002,SUB102,Analytics,Europe,Azure Functions,Database,Bandwidth,2026-02-09 00:00:00,9.05,GB,USD,68.47
+BA1003,SUB103,Production,East US,Blob Storage,Compute,Hot LRS,2026-02-09 01:00:00,186.96,GB,USD,72.12
+BA1003,SUB102,Production,West US,Azure Functions,Compute,Hot LRS,2026-02-09 02:00:00,176.5,GB,USD,68.46
+BA1001,SUB102,Production,East US,Azure Functions,Compute,D2s v3,2026-02-09 03:00:00,272.2,GB,USD,214.0
+BA1002,SUB102,Analytics,West US,Virtual Machines,Networking,SQL S0,2026-02-09 04:00:00,37.3,Requests,USD,8.94
+BA1002,SUB103,Development,Europe,Azure Functions,Networking,Hot LRS,2026-02-09 05:00:00,395.28,Hours,USD,19.95
+BA1002,SUB102,Testing,West US,SQL Database,Networking,D2s v3,2026-02-09 06:00:00,109.67,Requests,USD,69.2
+BA1003,SUB102,Testing,West US,Blob Storage,Database,Bandwidth,2026-02-09 07:00:00,338.84,GB,USD,50.77
+BA1003,SUB101,Analytics,West US,Blob Storage,Compute,Bandwidth,2026-02-09 08:00:00,401.8,Requests,USD,58.73
+BA1003,SUB103,Testing,West US,Blob Storage,Compute,D2s v3,2026-02-09 09:00:00,281.38,Requests,USD,199.69
+BA1001,SUB102,Production,East US,SQL Database,Networking,SQL S0,2026-02-09 10:00:00,370.7,Hours,USD,141.22
+BA1003,SUB103,Development,West US,SQL Database,Compute,D2s v3,2026-02-09 11:00:00,331.27,Requests,USD,2.44
+BA1001,SUB102,Testing,East US,SQL Database,Compute,D2s v3,2026-02-09 12:00:00,178.41,Hours,USD,107.9
+BA1002,SUB102,Development,West US,SQL Database,Storage,Hot LRS,2026-02-09 13:00:00,404.62,GB,USD,102.56
+BA1003,SUB102,Production,Central India,SQL Database,Compute,D2s v3,2026-02-09 14:00:00,148.06,Requests,USD,29.37
+BA1001,SUB101,Testing,Europe,Azure Functions,Storage,D2s v3,2026-02-09 15:00:00,286.04,GB,USD,169.36
+BA1001,SUB101,Analytics,West US,SQL Database,Compute,Bandwidth,2026-02-09 16:00:00,372.95,Hours,USD,175.82
+BA1003,SUB101,Development,Central India,SQL Database,Database,Hot LRS,2026-02-09 17:00:00,190.1,GB,USD,180.5
+BA1002,SUB103,Production,West US,SQL Database,Networking,Bandwidth,2026-02-09 18:00:00,152.08,GB,USD,182.39
+BA1002,SUB103,Development,West US,SQL Database,Storage,Bandwidth,2026-02-09 19:00:00,230.21,Hours,USD,1.01
+BA1002,SUB101,Testing,West US,Blob Storage,Networking,SQL S0,2026-02-09 20:00:00,409.16,GB,USD,238.53
+BA1001,SUB103,Testing,Central India,SQL Database,Storage,SQL S0,2026-02-09 21:00:00,465.03,GB,USD,203.74
+BA1001,SUB102,Analytics,Europe,Azure Functions,Storage,Hot LRS,2026-02-09 22:00:00,273.0,GB,USD,226.09
+BA1001,SUB102,Production,Central India,Azure Functions,Storage,Hot LRS,2026-02-09 23:00:00,331.07,Requests,USD,4.9
+BA1001,SUB102,Production,Europe,Azure Functions,Database,SQL S0,2026-02-10 00:00:00,451.73,GB,USD,233.53
+BA1002,SUB101,Analytics,West US,Virtual Machines,Compute,SQL S0,2026-02-10 01:00:00,50.17,Hours,USD,202.64
+BA1003,SUB103,Analytics,East US,Blob Storage,Storage,SQL S0,2026-02-10 02:00:00,116.81,Requests,USD,209.47
+BA1001,SUB101,Production,West US,SQL Database,Database,SQL S0,2026-02-10 03:00:00,354.74,Requests,USD,24.23
+BA1001,SUB103,Development,Europe,Virtual Machines,Storage,SQL S0,2026-02-10 04:00:00,412.05,Hours,USD,184.96
+BA1002,SUB102,Development,Central India,SQL Database,Compute,Bandwidth,2026-02-10 05:00:00,428.66,GB,USD,240.02
+BA1003,SUB101,Analytics,West US,Virtual Machines,Storage,Hot LRS,2026-02-10 06:00:00,208.14,Requests,USD,169.96
+BA1003,SUB103,Development,Central India,Virtual Machines,Database,Bandwidth,2026-02-10 07:00:00,45.58,Requests,USD,143.07
+BA1002,SUB103,Production,Central India,Azure Functions,Compute,Bandwidth,2026-02-10 08:00:00,219.45,Requests,USD,236.46
+BA1002,SUB102,Testing,Central India,Azure Functions,Database,D2s v3,2026-02-10 09:00:00,116.14,GB,USD,111.29
+BA1003,SUB101,Testing,West US,Virtual Machines,Compute,Bandwidth,2026-02-10 10:00:00,146.31,Requests,USD,150.22
+BA1001,SUB101,Development,Central India,Azure Functions,Compute,SQL S0,2026-02-10 11:00:00,386.36,Hours,USD,119.61
+BA1003,SUB101,Analytics,Central India,Virtual Machines,Networking,SQL S0,2026-02-10 12:00:00,38.69,GB,USD,233.28
+BA1002,SUB102,Analytics,West US,Blob Storage,Networking,D2s v3,2026-02-10 13:00:00,413.96,Hours,USD,19.95
+BA1001,SUB101,Analytics,Central India,Azure Functions,Networking,D2s v3,2026-02-10 14:00:00,214.41,Hours,USD,125.78
+BA1001,SUB102,Analytics,West US,Azure Functions,Compute,D2s v3,2026-02-10 15:00:00,298.44,Requests,USD,172.05
+BA1002,SUB102,Analytics,Europe,Azure Functions,Storage,D2s v3,2026-02-10 16:00:00,45.74,Requests,USD,198.18
+BA1002,SUB102,Development,Europe,Blob Storage,Database,D2s v3,2026-02-10 17:00:00,169.34,Requests,USD,146.17
+BA1002,SUB103,Testing,Europe,Virtual Machines,Database,Bandwidth,2026-02-10 18:00:00,45.76,Hours,USD,227.32
+BA1003,SUB101,Testing,Central India,SQL Database,Database,D2s v3,2026-02-10 19:00:00,480.81,GB,USD,235.56
+BA1003,SUB101,Development,East US,Azure Functions,Networking,Bandwidth,2026-02-10 20:00:00,403.82,Requests,USD,17.02
+BA1001,SUB102,Analytics,East US,Virtual Machines,Compute,Hot LRS,2026-02-10 21:00:00,230.36,Requests,USD,101.19
+BA1002,SUB102,Development,Central India,Blob Storage,Networking,D2s v3,2026-02-10 22:00:00,112.58,Hours,USD,6.84
+BA1001,SUB101,Testing,East US,SQL Database,Storage,D2s v3,2026-02-10 23:00:00,466.79,GB,USD,83.02
+BA1001,SUB102,Production,West US,Azure Functions,Compute,Bandwidth,2026-02-11 00:00:00,172.95,Hours,USD,134.68
+BA1001,SUB101,Development,East US,Blob Storage,Database,Hot LRS,2026-02-11 01:00:00,81.33,Requests,USD,227.79
+BA1001,SUB103,Analytics,Central India,Blob Storage,Networking,Bandwidth,2026-02-11 02:00:00,282.02,Hours,USD,211.79
+BA1002,SUB102,Testing,Central India,SQL Database,Networking,Bandwidth,2026-02-11 03:00:00,471.94,Requests,USD,32.75
+BA1001,SUB101,Testing,West US,Virtual Machines,Storage,D2s v3,2026-02-11 04:00:00,2.91,GB,USD,24.16
+BA1002,SUB102,Testing,Europe,Azure Functions,Storage,SQL S0,2026-02-11 05:00:00,119.82,Hours,USD,147.73
+BA1002,SUB101,Testing,Central India,Azure Functions,Networking,SQL S0,2026-02-11 06:00:00,469.29,Requests,USD,133.5
+BA1003,SUB101,Analytics,West US,Virtual Machines,Storage,Bandwidth,2026-02-11 07:00:00,86.37,Requests,USD,67.33
+BA1002,SUB102,Production,East US,Virtual Machines,Database,D2s v3,2026-02-11 08:00:00,57.51,Requests,USD,224.96
+BA1003,SUB103,Testing,East US,Virtual Machines,Storage,Hot LRS,2026-02-11 09:00:00,285.52,Requests,USD,231.91
+BA1002,SUB101,Development,West US,SQL Database,Storage,SQL S0,2026-02-11 10:00:00,431.06,Hours,USD,101.25
+BA1002,SUB101,Production,West US,SQL Database,Networking,Hot LRS,2026-02-11 11:00:00,239.08,Requests,USD,222.69
+BA1002,SUB101,Testing,Central India,Azure Functions,Networking,SQL S0,2026-02-11 12:00:00,497.29,Hours,USD,96.6
+BA1003,SUB103,Production,East US,SQL Database,Compute,D2s v3,2026-02-11 13:00:00,339.91,Requests,USD,184.47
+BA1003,SUB103,Development,West US,Blob Storage,Compute,Bandwidth,2026-02-11 14:00:00,37.96,Hours,USD,119.51
+BA1001,SUB102,Testing,East US,Azure Functions,Networking,Hot LRS,2026-02-11 15:00:00,496.42,Hours,USD,31.52
+BA1003,SUB103,Development,West US,SQL Database,Storage,Hot LRS,2026-02-11 16:00:00,204.54,Requests,USD,232.06
+BA1003,SUB102,Analytics,East US,Virtual Machines,Storage,Bandwidth,2026-02-11 17:00:00,144.41,Requests,USD,114.07
+BA1003,SUB102,Testing,Europe,Blob Storage,Compute,Hot LRS,2026-02-11 18:00:00,279.38,Requests,USD,183.89
+BA1003,SUB103,Testing,Central India,Virtual Machines,Compute,SQL S0,2026-02-11 19:00:00,152.85,Requests,USD,92.43
+BA1001,SUB102,Testing,East US,Azure Functions,Compute,Bandwidth,2026-02-11 20:00:00,44.14,GB,USD,5.7
+BA1003,SUB103,Testing,Europe,Virtual Machines,Database,SQL S0,2026-02-11 21:00:00,1.71,Requests,USD,26.03
+BA1002,SUB102,Analytics,East US,SQL Database,Database,SQL S0,2026-02-11 22:00:00,225.34,Requests,USD,124.56
+BA1002,SUB103,Testing,East US,SQL Database,Compute,D2s v3,2026-02-11 23:00:00,418.59,Requests,USD,172.8
+BA1003,SUB103,Production,Europe,Azure Functions,Storage,SQL S0,2026-02-12 00:00:00,286.59,Hours,USD,84.35
+BA1003,SUB102,Testing,East US,Virtual Machines,Compute,D2s v3,2026-02-12 01:00:00,499.6,Requests,USD,174.18
+BA1002,SUB101,Analytics,East US,Azure Functions,Database,Hot LRS,2026-02-12 02:00:00,144.14,Hours,USD,174.96
+BA1002,SUB102,Testing,Central India,Virtual Machines,Storage,Hot LRS,2026-02-12 03:00:00,140.95,Hours,USD,176.28
+BA1001,SUB103,Production,Europe,Blob Storage,Database,D2s v3,2026-02-12 04:00:00,80.71,Hours,USD,123.64
+BA1002,SUB101,Analytics,Europe,SQL Database,Storage,SQL S0,2026-02-12 05:00:00,82.87,Hours,USD,228.81
+BA1002,SUB102,Analytics,West US,Azure Functions,Database,Bandwidth,2026-02-12 06:00:00,143.31,GB,USD,122.81
+BA1003,SUB102,Production,East US,Blob Storage,Storage,Bandwidth,2026-02-12 07:00:00,396.63,Requests,USD,113.12
+BA1002,SUB102,Production,Central India,Blob Storage,Storage,D2s v3,2026-02-12 08:00:00,452.97,Hours,USD,50.65
+BA1001,SUB101,Production,East US,Azure Functions,Storage,Hot LRS,2026-02-12 09:00:00,487.57,Requests,USD,77.61
+BA1002,SUB103,Production,East US,Azure Functions,Storage,Hot LRS,2026-02-12 10:00:00,116.91,Hours,USD,11.54
+BA1003,SUB102,Production,West US,Blob Storage,Networking,Bandwidth,2026-02-12 11:00:00,440.77,GB,USD,158.75
+BA1003,SUB102,Analytics,East US,Virtual Machines,Database,D2s v3,2026-02-12 12:00:00,164.8,Hours,USD,62.89
+BA1002,SUB102,Analytics,Central India,Blob Storage,Database,Bandwidth,2026-02-12 13:00:00,57.31,Requests,USD,76.73
+BA1003,SUB102,Testing,Central India,Azure Functions,Networking,SQL S0,2026-02-12 14:00:00,435.14,Requests,USD,192.93
+BA1001,SUB102,Testing,West US,Blob Storage,Storage,SQL S0,2026-02-12 15:00:00,318.42,GB,USD,82.48
+BA1001,SUB103,Development,East US,Virtual Machines,Storage,D2s v3,2026-02-12 16:00:00,83.2,Requests,USD,61.31
+BA1002,SUB103,Testing,Central India,SQL Database,Database,D2s v3,2026-02-12 17:00:00,215.49,Requests,USD,43.1
+BA1002,SUB102,Testing,East US,SQL Database,Networking,SQL S0,2026-02-12 18:00:00,144.34,Hours,USD,193.94
+BA1002,SUB101,Production,East US,Blob Storage,Storage,Hot LRS,2026-02-12 19:00:00,368.66,Requests,USD,33.3
+BA1003,SUB103,Production,East US,Virtual Machines,Storage,D2s v3,2026-02-12 20:00:00,227.25,Hours,USD,113.98
+BA1001,SUB101,Testing,West US,SQL Database,Storage,SQL S0,2026-02-12 21:00:00,494.65,GB,USD,127.23
+BA1001,SUB103,Development,East US,Blob Storage,Compute,SQL S0,2026-02-12 22:00:00,28.32,Requests,USD,172.16
+BA1003,SUB102,Production,Central India,Blob Storage,Networking,Hot LRS,2026-02-12 23:00:00,178.15,Hours,USD,158.69
+BA1001,SUB103,Testing,East US,Virtual Machines,Storage,Hot LRS,2026-02-13 00:00:00,241.47,Requests,USD,202.87
+BA1002,SUB102,Testing,Central India,Azure Functions,Compute,Hot LRS,2026-02-13 01:00:00,252.06,Hours,USD,12.14
+BA1002,SUB103,Analytics,East US,Blob Storage,Networking,Hot LRS,2026-02-13 02:00:00,158.65,GB,USD,74.81
+BA1002,SUB102,Development,Central India,Azure Functions,Storage,Bandwidth,2026-02-13 03:00:00,364.89,Hours,USD,70.75
+BA1001,SUB102,Analytics,Central India,Azure Functions,Database,Hot LRS,2026-02-13 04:00:00,437.5,Requests,USD,37.36
+BA1002,SUB102,Development,East US,SQL Database,Compute,Bandwidth,2026-02-13 05:00:00,469.42,Hours,USD,73.01
+BA1003,SUB102,Production,East US,Azure Functions,Compute,D2s v3,2026-02-13 06:00:00,402.74,Requests,USD,78.13
+BA1003,SUB101,Development,Central India,Virtual Machines,Storage,SQL S0,2026-02-13 07:00:00,425.44,GB,USD,130.95
+BA1001,SUB102,Testing,Europe,SQL Database,Storage,Bandwidth,2026-02-13 08:00:00,275.72,Hours,USD,166.26
+BA1003,SUB101,Testing,West US,SQL Database,Compute,D2s v3,2026-02-13 09:00:00,413.12,Requests,USD,95.89
+BA1003,SUB101,Development,Europe,SQL Database,Database,D2s v3,2026-02-13 10:00:00,152.45,Requests,USD,180.15
+BA1001,SUB102,Development,Europe,Blob Storage,Database,Bandwidth,2026-02-13 11:00:00,199.84,Requests,USD,84.71
+BA1002,SUB101,Development,East US,Blob Storage,Networking,D2s v3,2026-02-13 12:00:00,159.14,Hours,USD,73.28
+BA1002,SUB103,Analytics,West US,Azure Functions,Storage,D2s v3,2026-02-13 13:00:00,234.23,Hours,USD,135.76
+BA1002,SUB102,Development,Europe,SQL Database,Database,Bandwidth,2026-02-13 14:00:00,143.5,Hours,USD,6.91
+BA1001,SUB101,Production,East US,SQL Database,Networking,D2s v3,2026-02-13 15:00:00,480.84,GB,USD,20.87
+BA1003,SUB102,Analytics,Europe,Virtual Machines,Database,Hot LRS,2026-02-13 16:00:00,157.11,Requests,USD,105.07
+BA1002,SUB102,Analytics,Europe,Azure Functions,Storage,Hot LRS,2026-02-13 17:00:00,49.92,Requests,USD,235.79
+BA1002,SUB102,Development,East US,Virtual Machines,Networking,SQL S0,2026-02-13 18:00:00,263.88,GB,USD,180.66
+BA1001,SUB101,Production,East US,Azure Functions,Networking,D2s v3,2026-02-13 19:00:00,29.49,GB,USD,22.94
+BA1002,SUB103,Analytics,East US,Azure Functions,Networking,SQL S0,2026-02-13 20:00:00,56.16,Hours,USD,211.73
+BA1001,SUB103,Testing,West US,Blob Storage,Database,Hot LRS,2026-02-13 21:00:00,110.48,Hours,USD,183.34
+BA1003,SUB101,Analytics,Europe,Blob Storage,Storage,Hot LRS,2026-02-13 22:00:00,232.71,Hours,USD,153.13
+BA1001,SUB102,Development,East US,Virtual Machines,Networking,Hot LRS,2026-02-13 23:00:00,217.19,Hours,USD,205.25
+BA1001,SUB101,Production,Central India,Azure Functions,Compute,D2s v3,2026-02-14 00:00:00,400.05,Hours,USD,101.62
+BA1001,SUB101,Development,Europe,SQL Database,Storage,D2s v3,2026-02-14 01:00:00,370.0,Hours,USD,56.15
+BA1001,SUB101,Testing,Central India,Blob Storage,Compute,Hot LRS,2026-02-14 02:00:00,213.73,GB,USD,128.49
+BA1003,SUB102,Testing,West US,SQL Database,Compute,SQL S0,2026-02-14 03:00:00,167.52,GB,USD,137.66
+BA1003,SUB101,Testing,East US,Virtual Machines,Networking,SQL S0,2026-02-14 04:00:00,158.92,GB,USD,135.04
+BA1002,SUB102,Development,Central India,Blob Storage,Networking,Bandwidth,2026-02-14 05:00:00,387.22,Requests,USD,141.7
+BA1003,SUB101,Analytics,West US,Blob Storage,Database,Hot LRS,2026-02-14 06:00:00,26.98,Requests,USD,237.23
+BA1003,SUB103,Development,East US,Azure Functions,Database,SQL S0,2026-02-14 07:00:00,7.4,Hours,USD,225.66
+BA1002,SUB101,Production,Central India,Virtual Machines,Database,Hot LRS,2026-02-14 08:00:00,397.98,GB,USD,219.05
+BA1003,SUB101,Analytics,Central India,Azure Functions,Storage,SQL S0,2026-02-14 09:00:00,239.1,Requests,USD,200.55
+BA1001,SUB103,Testing,West US,Blob Storage,Database,Bandwidth,2026-02-14 10:00:00,66.31,Requests,USD,235.91
+BA1001,SUB102,Development,East US,Virtual Machines,Compute,Bandwidth,2026-02-14 11:00:00,118.55,GB,USD,25.53
+BA1002,SUB102,Testing,East US,Blob Storage,Database,Hot LRS,2026-02-14 12:00:00,466.32,Requests,USD,67.02
+BA1002,SUB101,Testing,Central India,Virtual Machines,Networking,SQL S0,2026-02-14 13:00:00,429.89,Requests,USD,124.27
+BA1002,SUB103,Production,Central India,Blob Storage,Database,D2s v3,2026-02-14 14:00:00,355.18,GB,USD,211.79
+BA1001,SUB102,Analytics,Central India,SQL Database,Storage,Bandwidth,2026-02-14 15:00:00,241.63,Requests,USD,126.79
+BA1003,SUB101,Production,East US,SQL Database,Storage,Hot LRS,2026-02-14 16:00:00,260.64,GB,USD,187.26
+BA1001,SUB103,Production,West US,Azure Functions,Compute,Hot LRS,2026-02-14 17:00:00,487.65,Requests,USD,35.6
+BA1002,SUB102,Production,West US,SQL Database,Storage,SQL S0,2026-02-14 18:00:00,482.92,GB,USD,63.85
+BA1003,SUB102,Testing,East US,Blob Storage,Database,Hot LRS,2026-02-14 19:00:00,108.42,Requests,USD,183.21
+BA1003,SUB103,Production,Europe,Blob Storage,Networking,Bandwidth,2026-02-14 20:00:00,405.74,Requests,USD,42.02
+BA1001,SUB103,Production,West US,SQL Database,Storage,Hot LRS,2026-02-14 21:00:00,99.42,GB,USD,88.49
+BA1002,SUB103,Analytics,Central India,Azure Functions,Compute,Hot LRS,2026-02-14 22:00:00,107.56,Requests,USD,66.95
+BA1001,SUB103,Analytics,Europe,SQL Database,Database,D2s v3,2026-02-14 23:00:00,338.37,GB,USD,88.12
+BA1003,SUB101,Production,Europe,Virtual Machines,Compute,D2s v3,2026-02-15 00:00:00,203.1,GB,USD,177.37
+BA1001,SUB103,Analytics,West US,Virtual Machines,Storage,Bandwidth,2026-02-15 01:00:00,465.84,Requests,USD,92.59
+BA1001,SUB102,Analytics,Europe,Virtual Machines,Storage,SQL S0,2026-02-15 02:00:00,45.42,Hours,USD,139.26
+BA1002,SUB102,Production,Europe,SQL Database,Compute,D2s v3,2026-02-15 03:00:00,256.25,Requests,USD,25.88
+BA1002,SUB101,Testing,West US,SQL Database,Database,SQL S0,2026-02-15 04:00:00,459.34,Hours,USD,201.45
+BA1003,SUB102,Production,West US,SQL Database,Storage,Bandwidth,2026-02-15 05:00:00,452.15,Hours,USD,93.1
+BA1001,SUB102,Analytics,Europe,Virtual Machines,Networking,D2s v3,2026-02-15 06:00:00,79.11,Requests,USD,162.49
+BA1001,SUB103,Testing,Central India,Azure Functions,Storage,SQL S0,2026-02-15 07:00:00,183.95,Hours,USD,181.62
+BA1001,SUB102,Development,East US,Blob Storage,Database,D2s v3,2026-02-15 08:00:00,309.94,GB,USD,53.21
+BA1003,SUB101,Testing,Europe,SQL Database,Storage,Bandwidth,2026-02-15 09:00:00,80.54,GB,USD,221.28
+BA1003,SUB103,Analytics,Europe,Azure Functions,Compute,Bandwidth,2026-02-15 10:00:00,484.04,Hours,USD,154.44
+BA1002,SUB103,Testing,Central India,Blob Storage,Storage,D2s v3,2026-02-15 11:00:00,457.46,GB,USD,107.75
+BA1002,SUB101,Production,Europe,Blob Storage,Storage,SQL S0,2026-02-15 12:00:00,84.31,Requests,USD,46.4
+BA1002,SUB103,Development,Europe,Blob Storage,Database,Hot LRS,2026-02-15 13:00:00,61.46,GB,USD,235.63
+BA1001,SUB103,Development,East US,Azure Functions,Compute,Hot LRS,2026-02-15 14:00:00,43.62,Hours,USD,189.01
+BA1001,SUB101,Development,East US,Azure Functions,Database,D2s v3,2026-02-15 15:00:00,454.81,Requests,USD,52.8
+BA1002,SUB103,Analytics,East US,Virtual Machines,Storage,SQL S0,2026-02-15 16:00:00,97.62,GB,USD,85.09
+BA1001,SUB101,Analytics,West US,Azure Functions,Networking,Hot LRS,2026-02-15 17:00:00,208.73,Requests,USD,202.61
+BA1002,SUB101,Development,West US,Azure Functions,Storage,Bandwidth,2026-02-15 18:00:00,224.98,Hours,USD,174.22
+BA1003,SUB102,Testing,East US,Azure Functions,Database,SQL S0,2026-02-15 19:00:00,299.91,GB,USD,191.68
+BA1002,SUB102,Development,East US,Blob Storage,Networking,Hot LRS,2026-02-15 20:00:00,36.8,Requests,USD,110.86
+BA1003,SUB103,Testing,West US,SQL Database,Database,SQL S0,2026-02-15 21:00:00,114.15,Requests,USD,179.4
+BA1001,SUB103,Testing,Central India,Virtual Machines,Database,D2s v3,2026-02-15 22:00:00,465.81,GB,USD,97.24
+BA1002,SUB101,Analytics,Europe,SQL Database,Compute,SQL S0,2026-02-15 23:00:00,454.3,Requests,USD,53.6
+BA1001,SUB103,Testing,Europe,SQL Database,Networking,Hot LRS,2026-02-16 00:00:00,390.86,Requests,USD,158.54
+BA1003,SUB101,Development,East US,Azure Functions,Storage,D2s v3,2026-02-16 01:00:00,10.68,Hours,USD,244.03
+BA1003,SUB101,Analytics,Central India,Virtual Machines,Database,SQL S0,2026-02-16 02:00:00,164.18,Hours,USD,78.34
+BA1003,SUB103,Production,West US,SQL Database,Storage,Bandwidth,2026-02-16 03:00:00,314.35,Hours,USD,115.78
+BA1001,SUB101,Production,East US,SQL Database,Compute,Hot LRS,2026-02-16 04:00:00,138.32,Hours,USD,168.83
+BA1001,SUB102,Analytics,Central India,Virtual Machines,Compute,D2s v3,2026-02-16 05:00:00,454.88,Hours,USD,135.84
+BA1001,SUB103,Development,Central India,Azure Functions,Networking,SQL S0,2026-02-16 06:00:00,317.31,Hours,USD,211.01
+BA1001,SUB102,Production,Central India,SQL Database,Compute,Bandwidth,2026-02-16 07:00:00,36.88,GB,USD,190.67
+BA1003,SUB103,Production,West US,Blob Storage,Compute,Hot LRS,2026-02-16 08:00:00,454.59,Hours,USD,15.52
+BA1003,SUB101,Testing,West US,SQL Database,Storage,Bandwidth,2026-02-16 09:00:00,478.93,Requests,USD,249.61
+BA1002,SUB103,Testing,Europe,Blob Storage,Compute,SQL S0,2026-02-16 10:00:00,39.78,GB,USD,188.35
+BA1002,SUB102,Development,Europe,Azure Functions,Compute,SQL S0,2026-02-16 11:00:00,266.65,Requests,USD,216.11
+BA1001,SUB101,Analytics,Central India,SQL Database,Database,D2s v3,2026-02-16 12:00:00,152.38,Hours,USD,163.15
+BA1003,SUB103,Development,Central India,Virtual Machines,Compute,Bandwidth,2026-02-16 13:00:00,197.03,Hours,USD,214.21
+BA1003,SUB103,Analytics,West US,Virtual Machines,Database,D2s v3,2026-02-16 14:00:00,90.65,Requests,USD,28.98
+BA1003,SUB103,Production,Europe,SQL Database,Compute,Hot LRS,2026-02-16 15:00:00,289.46,Requests,USD,87.59
+BA1002,SUB102,Testing,Central India,Azure Functions,Compute,D2s v3,2026-02-16 16:00:00,479.03,Requests,USD,219.23
+BA1002,SUB102,Development,Europe,Azure Functions,Networking,Hot LRS,2026-02-16 17:00:00,252.03,GB,USD,51.21
+BA1003,SUB103,Development,Europe,Virtual Machines,Networking,SQL S0,2026-02-16 18:00:00,42.37,Hours,USD,20.48
+BA1003,SUB101,Analytics,Central India,SQL Database,Database,SQL S0,2026-02-16 19:00:00,310.38,Requests,USD,197.24
+BA1003,SUB101,Analytics,West US,Azure Functions,Compute,Bandwidth,2026-02-16 20:00:00,170.77,Hours,USD,209.04
+BA1002,SUB102,Development,Central India,Virtual Machines,Storage,Hot LRS,2026-02-16 21:00:00,428.11,Requests,USD,41.5
+BA1003,SUB101,Analytics,Central India,Blob Storage,Networking,SQL S0,2026-02-16 22:00:00,217.9,Hours,USD,213.73
+BA1003,SUB102,Development,Europe,SQL Database,Storage,Bandwidth,2026-02-16 23:00:00,97.23,GB,USD,172.01
+BA1001,SUB103,Development,Central India,Blob Storage,Networking,Bandwidth,2026-02-17 00:00:00,96.36,Hours,USD,130.5
+BA1001,SUB102,Development,West US,Blob Storage,Networking,D2s v3,2026-02-17 01:00:00,384.61,Requests,USD,207.73
+BA1002,SUB102,Production,Central India,Azure Functions,Compute,Bandwidth,2026-02-17 02:00:00,133.53,Hours,USD,105.39
+BA1003,SUB103,Analytics,West US,Azure Functions,Networking,SQL S0,2026-02-17 03:00:00,383.85,GB,USD,49.3
+BA1003,SUB101,Testing,West US,Azure Functions,Storage,D2s v3,2026-02-17 04:00:00,103.74,GB,USD,71.93
+BA1001,SUB102,Testing,Europe,SQL Database,Networking,Hot LRS,2026-02-17 05:00:00,161.52,Hours,USD,126.79
+BA1002,SUB102,Analytics,East US,Blob Storage,Database,Hot LRS,2026-02-17 06:00:00,233.28,Requests,USD,133.3
+BA1001,SUB103,Development,East US,SQL Database,Compute,SQL S0,2026-02-17 07:00:00,471.65,GB,USD,201.59
+BA1001,SUB101,Testing,Europe,Azure Functions,Compute,SQL S0,2026-02-17 08:00:00,465.93,GB,USD,198.05
+BA1001,SUB102,Testing,Central India,Blob Storage,Database,D2s v3,2026-02-17 09:00:00,104.23,Hours,USD,145.76
+BA1001,SUB103,Analytics,Europe,SQL Database,Database,D2s v3,2026-02-17 10:00:00,179.75,GB,USD,195.42
+BA1003,SUB102,Testing,West US,SQL Database,Database,SQL S0,2026-02-17 11:00:00,75.55,GB,USD,48.75
+BA1003,SUB103,Development,East US,Virtual Machines,Networking,SQL S0,2026-02-17 12:00:00,255.48,Requests,USD,13.47
+BA1001,SUB101,Analytics,Europe,SQL Database,Compute,Hot LRS,2026-02-17 13:00:00,230.83,Requests,USD,218.53
+BA1002,SUB101,Development,Central India,Azure Functions,Database,Hot LRS,2026-02-17 14:00:00,450.48,Requests,USD,19.81
+BA1002,SUB101,Testing,Europe,SQL Database,Networking,Hot LRS,2026-02-17 15:00:00,465.07,Hours,USD,62.43
+BA1002,SUB101,Testing,East US,Blob Storage,Database,SQL S0,2026-02-17 16:00:00,192.4,GB,USD,174.13
+BA1002,SUB102,Development,Europe,SQL Database,Storage,Bandwidth,2026-02-17 17:00:00,246.38,Hours,USD,102.95
+BA1001,SUB102,Production,Europe,Virtual Machines,Storage,SQL S0,2026-02-17 18:00:00,448.22,GB,USD,219.2
+BA1003,SUB101,Testing,East US,Blob Storage,Compute,SQL S0,2026-02-17 19:00:00,403.55,GB,USD,75.2
+BA1002,SUB101,Production,West US,Blob Storage,Networking,Hot LRS,2026-02-17 20:00:00,2.82,GB,USD,3.96
+BA1001,SUB101,Testing,West US,Virtual Machines,Storage,SQL S0,2026-02-17 21:00:00,160.71,Requests,USD,75.86
+BA1002,SUB102,Production,East US,Azure Functions,Storage,D2s v3,2026-02-17 22:00:00,211.47,Hours,USD,144.94
+BA1002,SUB101,Production,Europe,Blob Storage,Networking,SQL S0,2026-02-17 23:00:00,115.63,Hours,USD,94.61
+BA1001,SUB101,Production,East US,Azure Functions,Database,SQL S0,2026-02-18 00:00:00,100.59,GB,USD,134.18
+BA1003,SUB101,Development,West US,Blob Storage,Networking,SQL S0,2026-02-18 01:00:00,19.85,Hours,USD,219.27
+BA1003,SUB103,Production,Central India,Blob Storage,Database,SQL S0,2026-02-18 02:00:00,322.04,Requests,USD,228.21
+BA1001,SUB101,Production,Europe,Azure Functions,Storage,Bandwidth,2026-02-18 03:00:00,131.99,Hours,USD,67.23
+BA1003,SUB103,Production,West US,Blob Storage,Storage,SQL S0,2026-02-18 04:00:00,27.12,GB,USD,116.07
+BA1001,SUB103,Testing,Europe,Azure Functions,Storage,D2s v3,2026-02-18 05:00:00,116.26,Requests,USD,137.74
+BA1001,SUB101,Production,East US,Virtual Machines,Compute,D2s v3,2026-02-18 06:00:00,401.16,Requests,USD,237.33
+BA1001,SUB103,Testing,Central India,Azure Functions,Compute,SQL S0,2026-02-18 07:00:00,425.89,GB,USD,249.66
+BA1003,SUB101,Production,East US,Virtual Machines,Compute,Hot LRS,2026-02-18 08:00:00,242.05,Hours,USD,59.62
+BA1001,SUB102,Production,Central India,Blob Storage,Networking,Bandwidth,2026-02-18 09:00:00,208.62,GB,USD,182.02
+BA1002,SUB102,Development,Europe,Azure Functions,Storage,SQL S0,2026-02-18 10:00:00,488.95,Hours,USD,95.13
+BA1003,SUB102,Testing,Europe,Blob Storage,Storage,SQL S0,2026-02-18 11:00:00,101.08,Hours,USD,3.02
+BA1003,SUB102,Production,East US,Azure Functions,Networking,SQL S0,2026-02-18 12:00:00,108.46,Requests,USD,3.3
+BA1003,SUB103,Testing,Central India,Virtual Machines,Compute,Hot LRS,2026-02-18 13:00:00,146.64,GB,USD,115.68
+BA1003,SUB101,Testing,Central India,Virtual Machines,Networking,Hot LRS,2026-02-18 14:00:00,87.21,Requests,USD,122.6
+BA1002,SUB101,Analytics,Europe,Azure Functions,Compute,Hot LRS,2026-02-18 15:00:00,190.3,GB,USD,6.62
+BA1003,SUB101,Development,East US,Virtual Machines,Storage,Bandwidth,2026-02-18 16:00:00,455.51,GB,USD,172.04
+BA1003,SUB102,Development,Central India,Blob Storage,Database,D2s v3,2026-02-18 17:00:00,308.06,Requests,USD,74.21
+BA1001,SUB102,Development,Europe,Blob Storage,Compute,Bandwidth,2026-02-18 18:00:00,206.56,GB,USD,140.41
+BA1003,SUB101,Analytics,West US,SQL Database,Storage,Hot LRS,2026-02-18 19:00:00,467.27,GB,USD,75.93
+BA1002,SUB102,Analytics,East US,Virtual Machines,Storage,D2s v3,2026-02-18 20:00:00,25.18,Hours,USD,42.62
+BA1002,SUB101,Development,West US,Blob Storage,Database,D2s v3,2026-02-18 21:00:00,105.93,GB,USD,102.39
+BA1002,SUB101,Analytics,East US,Azure Functions,Storage,Hot LRS,2026-02-18 22:00:00,283.38,GB,USD,58.84
+BA1002,SUB101,Analytics,Europe,Virtual Machines,Storage,Hot LRS,2026-02-18 23:00:00,308.16,Requests,USD,134.17
+BA1003,SUB101,Analytics,Central India,Blob Storage,Compute,Bandwidth,2026-02-19 00:00:00,20.74,Requests,USD,50.51
+BA1003,SUB101,Development,Central India,Virtual Machines,Compute,Hot LRS,2026-02-19 01:00:00,202.12,GB,USD,127.59
+BA1002,SUB101,Development,Central India,Azure Functions,Database,D2s v3,2026-02-19 02:00:00,324.93,Hours,USD,40.19
+BA1002,SUB101,Development,East US,Blob Storage,Database,SQL S0,2026-02-19 03:00:00,349.34,Hours,USD,168.07
+BA1003,SUB102,Analytics,Europe,SQL Database,Storage,Hot LRS,2026-02-19 04:00:00,319.43,Requests,USD,188.73
+BA1002,SUB101,Development,West US,SQL Database,Compute,Hot LRS,2026-02-19 05:00:00,160.96,GB,USD,28.49
+BA1001,SUB101,Analytics,Europe,Virtual Machines,Database,Bandwidth,2026-02-19 06:00:00,47.67,GB,USD,117.48
+BA1002,SUB102,Production,West US,Azure Functions,Database,Bandwidth,2026-02-19 07:00:00,214.13,Hours,USD,18.65
+BA1002,SUB102,Analytics,East US,Blob Storage,Networking,Hot LRS,2026-02-19 08:00:00,65.25,Hours,USD,149.95
+BA1001,SUB102,Testing,East US,Azure Functions,Database,D2s v3,2026-02-19 09:00:00,473.86,Hours,USD,66.84
+BA1001,SUB101,Development,West US,Blob Storage,Storage,D2s v3,2026-02-19 10:00:00,238.11,Requests,USD,132.38
+BA1003,SUB103,Development,West US,Virtual Machines,Compute,SQL S0,2026-02-19 11:00:00,159.31,GB,USD,129.85
+BA1003,SUB103,Testing,West US,Blob Storage,Database,Hot LRS,2026-02-19 12:00:00,383.39,Requests,USD,231.16
+BA1001,SUB102,Analytics,Europe,Azure Functions,Networking,Bandwidth,2026-02-19 13:00:00,249.48,GB,USD,137.72
+BA1001,SUB103,Production,West US,Azure Functions,Compute,D2s v3,2026-02-19 14:00:00,155.71,Requests,USD,146.17
+BA1003,SUB102,Testing,East US,Virtual Machines,Database,SQL S0,2026-02-19 15:00:00,406.17,GB,USD,101.01
+BA1002,SUB101,Testing,East US,Azure Functions,Networking,Hot LRS,2026-02-19 16:00:00,433.71,Hours,USD,237.32
+BA1001,SUB103,Analytics,Central India,Blob Storage,Database,D2s v3,2026-02-19 17:00:00,336.83,Hours,USD,194.52
+BA1003,SUB101,Development,West US,Virtual Machines,Compute,Hot LRS,2026-02-19 18:00:00,24.44,Hours,USD,72.07
+BA1002,SUB103,Analytics,Europe,Blob Storage,Compute,Hot LRS,2026-02-19 19:00:00,283.6,Requests,USD,211.21
+BA1001,SUB101,Testing,Europe,Azure Functions,Compute,D2s v3,2026-02-19 20:00:00,381.88,Hours,USD,108.67
+BA1002,SUB103,Testing,Europe,Virtual Machines,Storage,D2s v3,2026-02-19 21:00:00,69.12,GB,USD,207.34
+BA1003,SUB101,Development,Central India,Blob Storage,Database,D2s v3,2026-02-19 22:00:00,115.11,Requests,USD,205.9
+BA1001,SUB101,Development,East US,Azure Functions,Storage,Hot LRS,2026-02-19 23:00:00,441.37,GB,USD,48.03
+BA1002,SUB103,Development,Europe,Azure Functions,Compute,Hot LRS,2026-02-20 00:00:00,11.04,Requests,USD,175.58
+BA1001,SUB101,Analytics,East US,SQL Database,Networking,SQL S0,2026-02-20 01:00:00,376.61,GB,USD,73.37
+BA1002,SUB101,Development,Central India,Azure Functions,Database,Bandwidth,2026-02-20 02:00:00,237.41,GB,USD,75.08
+BA1003,SUB101,Testing,West US,Blob Storage,Storage,Hot LRS,2026-02-20 03:00:00,223.94,Requests,USD,74.79
+BA1003,SUB103,Testing,West US,Virtual Machines,Database,Bandwidth,2026-02-20 04:00:00,4.54,Requests,USD,181.67
+BA1001,SUB103,Production,West US,SQL Database,Networking,D2s v3,2026-02-20 05:00:00,409.88,Hours,USD,58.23
+BA1002,SUB101,Analytics,Europe,Azure Functions,Storage,Hot LRS,2026-02-20 06:00:00,180.55,Hours,USD,1.23
+BA1001,SUB101,Production,West US,Azure Functions,Compute,SQL S0,2026-02-20 07:00:00,270.84,GB,USD,179.09
+BA1001,SUB103,Testing,Europe,Azure Functions,Storage,SQL S0,2026-02-20 08:00:00,338.97,GB,USD,43.63
+BA1002,SUB103,Production,Central India,Blob Storage,Database,Bandwidth,2026-02-20 09:00:00,351.61,GB,USD,27.02
+BA1002,SUB101,Testing,Central India,SQL Database,Database,D2s v3,2026-02-20 10:00:00,478.03,Requests,USD,60.14
+BA1002,SUB101,Production,Europe,Blob Storage,Database,Bandwidth,2026-02-20 11:00:00,266.14,Requests,USD,95.6
+BA1003,SUB101,Development,East US,SQL Database,Database,D2s v3,2026-02-20 12:00:00,200.46,Hours,USD,119.5
+BA1001,SUB102,Production,West US,Virtual Machines,Compute,SQL S0,2026-02-20 13:00:00,476.9,GB,USD,12.1
+BA1001,SUB103,Development,West US,Blob Storage,Storage,Bandwidth,2026-02-20 14:00:00,321.41,Hours,USD,242.67
+BA1003,SUB102,Development,West US,Blob Storage,Compute,SQL S0,2026-02-20 15:00:00,149.78,Requests,USD,179.3
+BA1002,SUB103,Analytics,Europe,Virtual Machines,Compute,SQL S0,2026-02-20 16:00:00,64.11,Requests,USD,81.48
+BA1003,SUB103,Development,Central India,SQL Database,Compute,D2s v3,2026-02-20 17:00:00,421.43,Requests,USD,80.36
+BA1003,SUB103,Development,West US,Azure Functions,Database,Bandwidth,2026-02-20 18:00:00,181.73,Hours,USD,112.69
+BA1003,SUB103,Production,Central India,Virtual Machines,Database,Bandwidth,2026-02-20 19:00:00,330.57,Requests,USD,156.93
+BA1001,SUB103,Testing,West US,Azure Functions,Database,SQL S0,2026-02-20 20:00:00,235.94,GB,USD,37.45
+BA1003,SUB103,Analytics,West US,Azure Functions,Storage,SQL S0,2026-02-20 21:00:00,100.27,Hours,USD,48.04
+BA1001,SUB103,Development,Europe,Virtual Machines,Networking,D2s v3,2026-02-20 22:00:00,301.24,Requests,USD,215.0
+BA1001,SUB102,Analytics,East US,SQL Database,Database,Hot LRS,2026-02-20 23:00:00,31.28,Hours,USD,64.81
+BA1001,SUB101,Production,Europe,Azure Functions,Storage,Hot LRS,2026-02-21 00:00:00,207.26,Hours,USD,95.67
+BA1002,SUB101,Development,West US,Virtual Machines,Database,SQL S0,2026-02-21 01:00:00,273.76,Requests,USD,217.95
+BA1001,SUB102,Production,West US,Blob Storage,Database,Hot LRS,2026-02-21 02:00:00,218.59,Requests,USD,166.12
+BA1001,SUB102,Analytics,East US,Blob Storage,Compute,Hot LRS,2026-02-21 03:00:00,374.59,Hours,USD,86.09
+BA1002,SUB102,Production,Central India,Blob Storage,Compute,Hot LRS,2026-02-21 04:00:00,414.13,Hours,USD,171.24
+BA1001,SUB102,Analytics,Central India,Virtual Machines,Compute,Hot LRS,2026-02-21 05:00:00,385.85,Requests,USD,5.9
+BA1003,SUB103,Production,West US,Blob Storage,Storage,SQL S0,2026-02-21 06:00:00,20.37,GB,USD,184.18
+BA1003,SUB101,Analytics,Central India,Azure Functions,Networking,Hot LRS,2026-02-21 07:00:00,97.87,Hours,USD,122.27
+BA1001,SUB103,Testing,West US,Blob Storage,Networking,Hot LRS,2026-02-21 08:00:00,268.77,Hours,USD,203.48
+BA1002,SUB101,Production,East US,Blob Storage,Storage,D2s v3,2026-02-21 09:00:00,467.48,GB,USD,238.7
+BA1003,SUB101,Production,East US,Azure Functions,Database,SQL S0,2026-02-21 10:00:00,417.64,Requests,USD,231.52
+BA1002,SUB102,Testing,West US,Blob Storage,Storage,Bandwidth,2026-02-21 11:00:00,421.42,Requests,USD,227.41
+BA1002,SUB103,Testing,East US,Azure Functions,Database,Bandwidth,2026-02-21 12:00:00,152.3,GB,USD,128.53
+BA1003,SUB102,Production,Europe,Blob Storage,Storage,D2s v3,2026-02-21 13:00:00,215.29,Requests,USD,90.68
+BA1002,SUB103,Testing,Europe,Azure Functions,Storage,D2s v3,2026-02-21 14:00:00,235.88,Requests,USD,116.79
+BA1003,SUB101,Development,East US,Blob Storage,Storage,SQL S0,2026-02-21 15:00:00,79.53,Hours,USD,172.78
+BA1002,SUB102,Analytics,West US,Azure Functions,Networking,Bandwidth,2026-02-21 16:00:00,16.5,Hours,USD,221.12
+BA1003,SUB102,Analytics,West US,Virtual Machines,Compute,Hot LRS,2026-02-21 17:00:00,473.5,Hours,USD,52.54
+BA1001,SUB101,Analytics,East US,Azure Functions,Storage,D2s v3,2026-02-21 18:00:00,121.12,GB,USD,229.63
+BA1003,SUB101,Development,Central India,Blob Storage,Networking,Bandwidth,2026-02-21 19:00:00,120.73,Requests,USD,203.98
+BA1003,SUB101,Testing,Europe,Blob Storage,Compute,SQL S0,2026-02-21 20:00:00,42.61,Requests,USD,244.74
+BA1003,SUB102,Testing,Central India,SQL Database,Compute,Hot LRS,2026-02-21 21:00:00,464.33,Hours,USD,220.18
+BA1003,SUB103,Production,West US,Azure Functions,Storage,SQL S0,2026-02-21 22:00:00,290.29,Hours,USD,70.7
+BA1002,SUB102,Testing,West US,Virtual Machines,Database,D2s v3,2026-02-21 23:00:00,333.85,GB,USD,27.38
+BA1001,SUB103,Production,Central India,Azure Functions,Database,Bandwidth,2026-02-22 00:00:00,455.88,Requests,USD,28.95
+BA1003,SUB102,Development,East US,Azure Functions,Database,Bandwidth,2026-02-22 01:00:00,173.46,GB,USD,73.51
+BA1002,SUB102,Analytics,Central India,Virtual Machines,Storage,Bandwidth,2026-02-22 02:00:00,311.13,Requests,USD,153.93
+BA1001,SUB101,Analytics,Central India,Azure Functions,Database,Bandwidth,2026-02-22 03:00:00,20.36,GB,USD,201.28
+BA1001,SUB103,Analytics,Europe,Virtual Machines,Networking,Hot LRS,2026-02-22 04:00:00,94.2,Hours,USD,224.91
+BA1001,SUB102,Testing,Europe,Virtual Machines,Networking,Hot LRS,2026-02-22 05:00:00,415.79,GB,USD,156.31
+BA1001,SUB102,Production,Central India,Azure Functions,Networking,SQL S0,2026-02-22 06:00:00,383.62,GB,USD,2.4
+BA1003,SUB101,Production,Central India,Azure Functions,Networking,Hot LRS,2026-02-22 07:00:00,175.97,Hours,USD,47.39
+BA1003,SUB101,Development,West US,Blob Storage,Compute,D2s v3,2026-02-22 08:00:00,189.03,Requests,USD,25.83
+BA1002,SUB103,Testing,Europe,Blob Storage,Networking,D2s v3,2026-02-22 09:00:00,267.24,Requests,USD,91.47
+BA1002,SUB102,Development,Europe,SQL Database,Database,Bandwidth,2026-02-22 10:00:00,1.12,Hours,USD,125.84
+BA1002,SUB103,Production,West US,SQL Database,Storage,D2s v3,2026-02-22 11:00:00,121.38,GB,USD,11.81
+BA1001,SUB102,Production,East US,Azure Functions,Database,SQL S0,2026-02-22 12:00:00,104.91,GB,USD,87.77
+BA1001,SUB103,Analytics,Europe,Virtual Machines,Networking,Hot LRS,2026-02-22 13:00:00,125.99,GB,USD,45.62
+BA1003,SUB101,Testing,Europe,SQL Database,Compute,Hot LRS,2026-02-22 14:00:00,403.15,Requests,USD,162.12
+BA1001,SUB102,Production,East US,Azure Functions,Networking,Hot LRS,2026-02-22 15:00:00,140.56,GB,USD,116.6
+BA1001,SUB103,Analytics,Europe,SQL Database,Storage,D2s v3,2026-02-22 16:00:00,96.57,Requests,USD,124.33
+BA1001,SUB101,Testing,Europe,Virtual Machines,Database,Hot LRS,2026-02-22 17:00:00,252.63,GB,USD,107.5
+BA1002,SUB101,Development,East US,Azure Functions,Storage,Bandwidth,2026-02-22 18:00:00,432.96,Hours,USD,239.05
+BA1002,SUB103,Testing,East US,Virtual Machines,Storage,Bandwidth,2026-02-22 19:00:00,121.43,Hours,USD,54.47
+BA1003,SUB102,Testing,Central India,Azure Functions,Storage,Bandwidth,2026-02-22 20:00:00,40.19,Requests,USD,129.65
+BA1001,SUB102,Production,West US,SQL Database,Database,D2s v3,2026-02-22 21:00:00,178.85,Requests,USD,184.27
+BA1001,SUB101,Production,West US,Blob Storage,Networking,Hot LRS,2026-02-22 22:00:00,374.08,Hours,USD,139.65
+BA1003,SUB102,Testing,East US,SQL Database,Storage,D2s v3,2026-02-22 23:00:00,275.79,Hours,USD,232.33
+BA1001,SUB102,Production,East US,SQL Database,Database,Hot LRS,2026-02-23 00:00:00,408.58,GB,USD,95.11
+BA1001,SUB102,Production,Europe,Blob Storage,Compute,SQL S0,2026-02-23 01:00:00,479.84,Hours,USD,116.46
+BA1002,SUB101,Production,Central India,Blob Storage,Database,SQL S0,2026-02-23 02:00:00,396.54,Requests,USD,23.04
+BA1003,SUB103,Analytics,Central India,Azure Functions,Compute,D2s v3,2026-02-23 03:00:00,302.3,Hours,USD,152.64
+BA1003,SUB102,Analytics,East US,Azure Functions,Database,Bandwidth,2026-02-23 04:00:00,247.18,Requests,USD,72.76
+BA1003,SUB101,Testing,Europe,Virtual Machines,Networking,D2s v3,2026-02-23 05:00:00,20.99,Requests,USD,40.92
+BA1003,SUB101,Production,Europe,Virtual Machines,Storage,Bandwidth,2026-02-23 06:00:00,492.18,GB,USD,136.59
+BA1002,SUB103,Analytics,West US,SQL Database,Networking,Hot LRS,2026-02-23 07:00:00,192.36,GB,USD,133.55
+BA1002,SUB102,Testing,West US,Blob Storage,Database,Bandwidth,2026-02-23 08:00:00,76.96,GB,USD,19.89
+BA1001,SUB102,Production,Europe,Virtual Machines,Storage,Bandwidth,2026-02-23 09:00:00,333.69,GB,USD,174.86
+BA1001,SUB103,Development,West US,SQL Database,Compute,Hot LRS,2026-02-23 10:00:00,142.86,Hours,USD,156.32
+BA1001,SUB103,Production,East US,Blob Storage,Database,SQL S0,2026-02-23 11:00:00,293.3,GB,USD,48.07
+BA1001,SUB101,Production,Europe,Azure Functions,Storage,Hot LRS,2026-02-23 12:00:00,293.8,Hours,USD,117.89
+BA1002,SUB101,Analytics,West US,SQL Database,Compute,D2s v3,2026-02-23 13:00:00,223.42,GB,USD,180.36
+BA1003,SUB103,Testing,Central India,Azure Functions,Compute,D2s v3,2026-02-23 14:00:00,418.22,GB,USD,132.83
+BA1002,SUB102,Testing,Europe,Virtual Machines,Networking,D2s v3,2026-02-23 15:00:00,133.22,Requests,USD,99.48
+BA1001,SUB101,Analytics,Europe,Virtual Machines,Database,D2s v3,2026-02-23 16:00:00,224.87,Hours,USD,81.26
+BA1002,SUB101,Production,Central India,Blob Storage,Compute,D2s v3,2026-02-23 17:00:00,269.31,Requests,USD,152.99
+BA1003,SUB102,Development,East US,SQL Database,Storage,SQL S0,2026-02-23 18:00:00,332.15,GB,USD,234.84
+BA1003,SUB101,Production,Central India,Azure Functions,Compute,SQL S0,2026-02-23 19:00:00,392.2,Hours,USD,168.26
+BA1002,SUB102,Production,Europe,Blob Storage,Compute,Bandwidth,2026-02-23 20:00:00,198.01,GB,USD,19.61
+BA1002,SUB102,Development,East US,Virtual Machines,Networking,D2s v3,2026-02-23 21:00:00,323.38,Requests,USD,115.71
+BA1002,SUB102,Analytics,West US,Virtual Machines,Networking,Hot LRS,2026-02-23 22:00:00,76.15,Hours,USD,222.82
+BA1001,SUB103,Testing,West US,SQL Database,Storage,D2s v3,2026-02-23 23:00:00,466.39,Requests,USD,24.52
+BA1002,SUB103,Analytics,West US,Azure Functions,Networking,SQL S0,2026-02-24 00:00:00,192.15,GB,USD,247.23
+BA1002,SUB103,Analytics,Europe,SQL Database,Compute,D2s v3,2026-02-24 01:00:00,365.03,GB,USD,237.32
+BA1002,SUB102,Production,Central India,Azure Functions,Compute,SQL S0,2026-02-24 02:00:00,11.15,GB,USD,20.49
+BA1003,SUB102,Testing,East US,Azure Functions,Networking,Bandwidth,2026-02-24 03:00:00,103.39,Hours,USD,233.42
+BA1003,SUB103,Testing,West US,SQL Database,Compute,Bandwidth,2026-02-24 04:00:00,244.05,Requests,USD,91.42
+BA1001,SUB101,Analytics,East US,Blob Storage,Compute,Bandwidth,2026-02-24 05:00:00,439.25,Requests,USD,211.33
+BA1001,SUB102,Development,Europe,SQL Database,Storage,SQL S0,2026-02-24 06:00:00,264.1,GB,USD,105.18
+BA1003,SUB101,Analytics,West US,SQL Database,Networking,D2s v3,2026-02-24 07:00:00,465.01,Requests,USD,110.77
+BA1003,SUB101,Development,Europe,Virtual Machines,Compute,D2s v3,2026-02-24 08:00:00,242.41,Hours,USD,158.93
+BA1003,SUB102,Testing,Central India,Virtual Machines,Networking,Hot LRS,2026-02-24 09:00:00,245.73,GB,USD,193.84
+BA1002,SUB102,Analytics,Europe,SQL Database,Storage,SQL S0,2026-02-24 10:00:00,60.75,GB,USD,9.41
+BA1002,SUB101,Production,Europe,SQL Database,Networking,Hot LRS,2026-02-24 11:00:00,401.53,GB,USD,148.7
+BA1003,SUB101,Analytics,Central India,Virtual Machines,Compute,Bandwidth,2026-02-24 12:00:00,124.24,Hours,USD,47.5
+BA1002,SUB103,Testing,East US,Azure Functions,Networking,D2s v3,2026-02-24 13:00:00,449.91,GB,USD,87.14
+BA1002,SUB103,Production,Central India,SQL Database,Compute,SQL S0,2026-02-24 14:00:00,455.5,GB,USD,87.64
+BA1001,SUB102,Production,Central India,Blob Storage,Compute,Hot LRS,2026-02-24 15:00:00,471.71,GB,USD,117.8
+BA1003,SUB103,Development,Europe,Blob Storage,Compute,Hot LRS,2026-02-24 16:00:00,260.6,GB,USD,84.2
+BA1003,SUB103,Production,East US,Blob Storage,Storage,Hot LRS,2026-02-24 17:00:00,338.87,Requests,USD,27.73
+BA1002,SUB103,Production,West US,SQL Database,Networking,D2s v3,2026-02-24 18:00:00,389.48,GB,USD,37.26
+BA1003,SUB103,Analytics,Central India,Azure Functions,Storage,D2s v3,2026-02-24 19:00:00,66.38,Hours,USD,9.33
+BA1001,SUB101,Testing,East US,Azure Functions,Networking,D2s v3,2026-02-24 20:00:00,300.88,GB,USD,118.09
+BA1001,SUB102,Development,Central India,Virtual Machines,Storage,SQL S0,2026-02-24 21:00:00,18.11,GB,USD,238.66
+BA1001,SUB103,Analytics,Central India,SQL Database,Database,D2s v3,2026-02-24 22:00:00,249.29,Requests,USD,29.8
+BA1003,SUB101,Production,Central India,Azure Functions,Compute,SQL S0,2026-02-24 23:00:00,78.27,GB,USD,236.62
+BA1003,SUB101,Production,Central India,SQL Database,Compute,Hot LRS,2026-02-25 00:00:00,92.28,Requests,USD,183.61
+BA1003,SUB101,Development,Europe,Virtual Machines,Storage,Hot LRS,2026-02-25 01:00:00,183.16,Hours,USD,159.74
+BA1003,SUB103,Testing,East US,Virtual Machines,Database,Bandwidth,2026-02-25 02:00:00,216.79,Requests,USD,161.67
+BA1003,SUB103,Development,East US,Virtual Machines,Compute,D2s v3,2026-02-25 03:00:00,311.96,GB,USD,206.86
+BA1001,SUB102,Analytics,East US,Blob Storage,Networking,Hot LRS,2026-02-25 04:00:00,38.14,Hours,USD,27.62
+BA1002,SUB103,Development,Central India,SQL Database,Storage,D2s v3,2026-02-25 05:00:00,252.34,GB,USD,126.68
+BA1001,SUB103,Production,Europe,Virtual Machines,Compute,SQL S0,2026-02-25 06:00:00,92.13,Requests,USD,174.58
+BA1003,SUB101,Analytics,Central India,SQL Database,Compute,Hot LRS,2026-02-25 07:00:00,287.41,Hours,USD,147.12
+BA1001,SUB102,Production,Central India,Blob Storage,Storage,D2s v3,2026-02-25 08:00:00,319.06,Hours,USD,208.36
+BA1003,SUB103,Testing,East US,Blob Storage,Storage,Hot LRS,2026-02-25 09:00:00,278.8,Requests,USD,19.0
+BA1003,SUB103,Production,Central India,Virtual Machines,Networking,Hot LRS,2026-02-25 10:00:00,369.41,Requests,USD,172.98
+BA1001,SUB101,Production,West US,Virtual Machines,Networking,D2s v3,2026-02-25 11:00:00,168.47,Hours,USD,133.97
+BA1003,SUB101,Development,Central India,Azure Functions,Compute,Hot LRS,2026-02-25 12:00:00,382.79,Hours,USD,95.41
+BA1002,SUB103,Production,West US,SQL Database,Compute,Hot LRS,2026-02-25 13:00:00,216.95,Requests,USD,85.73
+BA1003,SUB102,Analytics,Central India,Virtual Machines,Storage,Hot LRS,2026-02-25 14:00:00,242.61,GB,USD,155.59
+BA1002,SUB102,Analytics,Europe,Azure Functions,Compute,Hot LRS,2026-02-25 15:00:00,324.4,Hours,USD,222.86
+BA1002,SUB101,Testing,Europe,SQL Database,Compute,SQL S0,2026-02-25 16:00:00,10.16,Requests,USD,124.55
+BA1003,SUB101,Analytics,East US,Virtual Machines,Storage,Hot LRS,2026-02-25 17:00:00,327.34,GB,USD,206.36
+BA1001,SUB103,Development,Central India,Azure Functions,Compute,Bandwidth,2026-02-25 18:00:00,309.67,Hours,USD,101.14
+BA1002,SUB101,Testing,West US,Azure Functions,Compute,Hot LRS,2026-02-25 19:00:00,155.61,Hours,USD,26.5
+BA1001,SUB103,Analytics,West US,SQL Database,Database,D2s v3,2026-02-25 20:00:00,43.81,Requests,USD,16.31
+BA1002,SUB102,Development,Central India,Azure Functions,Networking,Bandwidth,2026-02-25 21:00:00,46.38,GB,USD,13.78
+BA1003,SUB102,Analytics,West US,SQL Database,Storage,SQL S0,2026-02-25 22:00:00,461.69,Hours,USD,95.66
+BA1003,SUB103,Analytics,Europe,SQL Database,Database,Bandwidth,2026-02-25 23:00:00,344.95,GB,USD,84.97
+BA1002,SUB101,Production,West US,SQL Database,Networking,Bandwidth,2026-02-26 00:00:00,64.42,GB,USD,179.77
+BA1003,SUB102,Analytics,East US,Blob Storage,Networking,Bandwidth,2026-02-26 01:00:00,179.0,Hours,USD,185.96
+BA1002,SUB101,Analytics,Europe,Azure Functions,Networking,D2s v3,2026-02-26 02:00:00,296.65,GB,USD,13.66
+BA1003,SUB102,Development,Europe,SQL Database,Database,D2s v3,2026-02-26 03:00:00,417.95,Hours,USD,56.06
+BA1001,SUB103,Development,Europe,Virtual Machines,Database,D2s v3,2026-02-26 04:00:00,22.79,GB,USD,69.29
+BA1003,SUB103,Production,Central India,Blob Storage,Networking,SQL S0,2026-02-26 05:00:00,119.08,Hours,USD,137.36
+BA1001,SUB103,Analytics,Central India,Blob Storage,Compute,D2s v3,2026-02-26 06:00:00,444.98,Requests,USD,36.98
+BA1003,SUB102,Production,Europe,Azure Functions,Compute,D2s v3,2026-02-26 07:00:00,5.57,Hours,USD,34.35
+BA1001,SUB101,Analytics,Central India,SQL Database,Database,Bandwidth,2026-02-26 08:00:00,101.5,Hours,USD,236.0
+BA1003,SUB101,Testing,West US,Azure Functions,Database,D2s v3,2026-02-26 09:00:00,479.55,Hours,USD,201.25
+BA1001,SUB101,Testing,Central India,Blob Storage,Database,Hot LRS,2026-02-26 10:00:00,307.09,GB,USD,45.98
+BA1002,SUB102,Production,Central India,SQL Database,Networking,D2s v3,2026-02-26 11:00:00,131.57,Requests,USD,102.24
+BA1002,SUB102,Production,Europe,Virtual Machines,Compute,SQL S0,2026-02-26 12:00:00,34.43,GB,USD,89.55
+BA1001,SUB102,Production,East US,SQL Database,Database,SQL S0,2026-02-26 13:00:00,15.07,GB,USD,197.96
+BA1003,SUB102,Development,East US,Blob Storage,Database,Hot LRS,2026-02-26 14:00:00,123.13,Hours,USD,128.04
+BA1001,SUB102,Development,East US,Virtual Machines,Storage,SQL S0,2026-02-26 15:00:00,440.86,GB,USD,32.83
+BA1003,SUB101,Development,West US,SQL Database,Networking,SQL S0,2026-02-26 16:00:00,208.54,Hours,USD,185.01
+BA1002,SUB102,Production,Central India,Virtual Machines,Storage,Bandwidth,2026-02-26 17:00:00,360.45,Requests,USD,99.83
+BA1003,SUB102,Analytics,East US,Virtual Machines,Compute,Hot LRS,2026-02-26 18:00:00,459.22,GB,USD,66.47
+BA1002,SUB101,Testing,Europe,Blob Storage,Storage,Bandwidth,2026-02-26 19:00:00,204.61,GB,USD,94.5
+BA1003,SUB102,Production,East US,Virtual Machines,Storage,Bandwidth,2026-02-26 20:00:00,96.45,GB,USD,124.94
+BA1003,SUB101,Development,East US,Azure Functions,Storage,D2s v3,2026-02-26 21:00:00,259.04,Hours,USD,86.44
+BA1003,SUB101,Development,Central India,Blob Storage,Networking,Hot LRS,2026-02-26 22:00:00,454.13,Hours,USD,61.23
+BA1001,SUB103,Production,Central India,Azure Functions,Compute,D2s v3,2026-02-26 23:00:00,402.38,GB,USD,100.23
+BA1001,SUB103,Production,Central India,Virtual Machines,Storage,D2s v3,2026-02-27 00:00:00,33.85,GB,USD,5.77
+BA1002,SUB103,Development,West US,Azure Functions,Networking,Bandwidth,2026-02-27 01:00:00,346.59,Requests,USD,193.35
+BA1002,SUB103,Analytics,West US,SQL Database,Compute,SQL S0,2026-02-27 02:00:00,286.38,Requests,USD,43.57
+BA1001,SUB102,Development,East US,Virtual Machines,Database,Hot LRS,2026-02-27 03:00:00,453.82,Requests,USD,11.93
+BA1002,SUB103,Development,Central India,SQL Database,Storage,SQL S0,2026-02-27 04:00:00,62.12,Requests,USD,163.77
+BA1001,SUB101,Production,East US,Azure Functions,Compute,Bandwidth,2026-02-27 05:00:00,267.48,Requests,USD,193.71
+BA1003,SUB102,Analytics,Europe,SQL Database,Storage,Bandwidth,2026-02-27 06:00:00,439.85,Hours,USD,203.64
+BA1002,SUB103,Development,Europe,Virtual Machines,Database,Bandwidth,2026-02-27 07:00:00,205.6,Requests,USD,123.88
+BA1002,SUB101,Development,Central India,SQL Database,Compute,Bandwidth,2026-02-27 08:00:00,241.52,Requests,USD,52.14
+BA1001,SUB102,Testing,Central India,Azure Functions,Networking,Bandwidth,2026-02-27 09:00:00,36.16,GB,USD,184.57
+BA1002,SUB102,Production,Europe,Azure Functions,Compute,Bandwidth,2026-02-27 10:00:00,139.79,Hours,USD,175.23
+BA1002,SUB103,Testing,Central India,Azure Functions,Networking,SQL S0,2026-02-27 11:00:00,162.93,Requests,USD,62.32
+BA1003,SUB102,Testing,West US,Virtual Machines,Compute,D2s v3,2026-02-27 12:00:00,472.62,Requests,USD,225.95
+BA1002,SUB101,Development,West US,Azure Functions,Networking,SQL S0,2026-02-27 13:00:00,142.05,Requests,USD,26.99
+BA1003,SUB102,Production,Central India,Virtual Machines,Database,Hot LRS,2026-02-27 14:00:00,230.97,GB,USD,245.69
+BA1001,SUB101,Analytics,Europe,SQL Database,Database,SQL S0,2026-02-27 15:00:00,335.98,GB,USD,215.2
+BA1002,SUB102,Development,East US,Azure Functions,Database,Bandwidth,2026-02-27 16:00:00,81.93,GB,USD,172.29
+BA1003,SUB103,Analytics,Central India,SQL Database,Compute,SQL S0,2026-02-27 17:00:00,243.73,Requests,USD,234.75
+BA1001,SUB101,Analytics,Central India,Blob Storage,Database,D2s v3,2026-02-27 18:00:00,369.53,GB,USD,180.86
+BA1002,SUB102,Production,East US,SQL Database,Storage,Hot LRS,2026-02-27 19:00:00,433.56,Requests,USD,48.42
+BA1001,SUB102,Testing,Central India,Blob Storage,Database,SQL S0,2026-02-27 20:00:00,313.5,Hours,USD,111.1
+BA1002,SUB102,Production,East US,SQL Database,Networking,D2s v3,2026-02-27 21:00:00,334.86,Requests,USD,18.8
+BA1001,SUB101,Analytics,Europe,Virtual Machines,Networking,SQL S0,2026-02-27 22:00:00,64.02,GB,USD,98.02
+BA1001,SUB101,Development,West US,SQL Database,Networking,Hot LRS,2026-02-27 23:00:00,472.94,Hours,USD,185.66
+BA1003,SUB101,Analytics,Europe,Virtual Machines,Compute,SQL S0,2026-02-28 00:00:00,67.15,Requests,USD,97.22
+BA1001,SUB103,Development,West US,Virtual Machines,Storage,Bandwidth,2026-02-28 01:00:00,387.56,Hours,USD,83.24
+BA1002,SUB103,Development,East US,Azure Functions,Database,SQL S0,2026-02-28 02:00:00,133.14,Hours,USD,149.24
+BA1002,SUB101,Production,West US,Virtual Machines,Storage,D2s v3,2026-02-28 03:00:00,466.86,Hours,USD,218.18
+BA1003,SUB102,Analytics,Europe,Blob Storage,Storage,SQL S0,2026-02-28 04:00:00,360.26,Requests,USD,12.85
+BA1002,SUB103,Testing,West US,Azure Functions,Networking,D2s v3,2026-02-28 05:00:00,377.15,GB,USD,96.98
+BA1002,SUB101,Analytics,East US,Azure Functions,Networking,Hot LRS,2026-02-28 06:00:00,110.31,Requests,USD,40.4
+BA1002,SUB102,Analytics,West US,SQL Database,Networking,SQL S0,2026-02-28 07:00:00,222.08,GB,USD,174.14
+BA1001,SUB103,Testing,Central India,Virtual Machines,Compute,Hot LRS,2026-02-28 08:00:00,309.29,Requests,USD,27.33
+BA1001,SUB102,Production,Europe,Virtual Machines,Storage,Hot LRS,2026-02-28 09:00:00,385.22,Requests,USD,166.54
+BA1002,SUB102,Analytics,Central India,Blob Storage,Storage,SQL S0,2026-02-28 10:00:00,52.88,Requests,USD,72.26
+BA1003,SUB102,Analytics,East US,SQL Database,Compute,D2s v3,2026-02-28 11:00:00,481.22,GB,USD,50.53
+BA1001,SUB102,Development,West US,SQL Database,Compute,Hot LRS,2026-02-28 12:00:00,445.22,Requests,USD,234.15
+BA1003,SUB103,Analytics,Central India,Azure Functions,Compute,Hot LRS,2026-02-28 13:00:00,135.9,Hours,USD,5.61
+BA1002,SUB103,Testing,Central India,Azure Functions,Storage,SQL S0,2026-02-28 14:00:00,411.56,Requests,USD,110.01
+BA1002,SUB103,Development,West US,Azure Functions,Storage,SQL S0,2026-02-28 15:00:00,259.64,Hours,USD,6.39
+BA1001,SUB101,Production,West US,Blob Storage,Networking,SQL S0,2026-02-28 16:00:00,231.44,GB,USD,121.41
+BA1002,SUB103,Development,Europe,Blob Storage,Networking,SQL S0,2026-02-28 17:00:00,157.9,GB,USD,125.76
+BA1001,SUB102,Testing,Central India,Azure Functions,Storage,SQL S0,2026-02-28 18:00:00,290.9,Requests,USD,81.09
+BA1002,SUB103,Testing,Central India,SQL Database,Networking,Bandwidth,2026-02-28 19:00:00,365.21,Requests,USD,33.91
+BA1002,SUB102,Development,East US,Blob Storage,Compute,SQL S0,2026-02-28 20:00:00,206.06,Requests,USD,94.72
+BA1001,SUB101,Production,Europe,SQL Database,Database,D2s v3,2026-02-28 21:00:00,314.98,Hours,USD,168.39
+BA1001,SUB102,Development,East US,SQL Database,Networking,Hot LRS,2026-02-28 22:00:00,349.96,GB,USD,195.82
+BA1001,SUB102,Production,Central India,Virtual Machines,Storage,D2s v3,2026-02-28 23:00:00,355.85,Hours,USD,133.16
+BA1002,SUB102,Development,East US,Azure Functions,Networking,D2s v3,2026-03-01 00:00:00,26.93,Hours,USD,147.87
+BA1002,SUB101,Testing,Central India,Virtual Machines,Networking,Bandwidth,2026-03-01 01:00:00,430.01,Requests,USD,50.95
+BA1003,SUB103,Analytics,Central India,Azure Functions,Networking,SQL S0,2026-03-01 02:00:00,229.67,Requests,USD,72.55
+BA1001,SUB103,Analytics,East US,Azure Functions,Database,Hot LRS,2026-03-01 03:00:00,131.95,Hours,USD,41.31
+BA1002,SUB101,Production,East US,SQL Database,Compute,D2s v3,2026-03-01 04:00:00,121.64,Hours,USD,63.07
+BA1002,SUB102,Production,West US,Azure Functions,Storage,SQL S0,2026-03-01 05:00:00,242.02,Requests,USD,57.0
+BA1001,SUB103,Production,West US,SQL Database,Database,SQL S0,2026-03-01 06:00:00,443.53,Requests,USD,130.34
+BA1003,SUB101,Testing,West US,SQL Database,Storage,Bandwidth,2026-03-01 07:00:00,189.8,Hours,USD,141.11
+BA1001,SUB103,Development,Central India,Azure Functions,Storage,Bandwidth,2026-03-01 08:00:00,375.11,Requests,USD,236.29
+BA1003,SUB101,Testing,East US,SQL Database,Storage,Bandwidth,2026-03-01 09:00:00,49.31,Requests,USD,49.7
+BA1002,SUB102,Analytics,Europe,SQL Database,Database,Hot LRS,2026-03-01 10:00:00,238.55,Hours,USD,160.78
+BA1003,SUB103,Production,Central India,SQL Database,Compute,D2s v3,2026-03-01 11:00:00,495.85,Hours,USD,204.5
+BA1002,SUB101,Development,Europe,Blob Storage,Storage,Bandwidth,2026-03-01 12:00:00,385.45,GB,USD,140.5
+BA1001,SUB103,Analytics,East US,SQL Database,Compute,Bandwidth,2026-03-01 13:00:00,106.05,Hours,USD,64.5
+BA1001,SUB103,Analytics,Central India,Blob Storage,Compute,Bandwidth,2026-03-01 14:00:00,251.22,Requests,USD,66.38
+BA1001,SUB103,Analytics,Europe,Blob Storage,Networking,D2s v3,2026-03-01 15:00:00,117.58,Hours,USD,10.77
+BA1003,SUB103,Testing,Europe,SQL Database,Database,D2s v3,2026-03-01 16:00:00,205.37,Hours,USD,77.06
+BA1002,SUB101,Production,West US,SQL Database,Database,Bandwidth,2026-03-01 17:00:00,390.26,Hours,USD,186.41
+BA1001,SUB102,Analytics,West US,Blob Storage,Networking,Bandwidth,2026-03-01 18:00:00,385.84,GB,USD,12.83
+BA1001,SUB101,Production,West US,Blob Storage,Networking,SQL S0,2026-03-01 19:00:00,114.82,GB,USD,55.6
+BA1002,SUB101,Testing,Central India,SQL Database,Compute,Bandwidth,2026-03-01 20:00:00,461.19,Requests,USD,176.85
+BA1001,SUB101,Analytics,East US,SQL Database,Storage,Hot LRS,2026-03-01 21:00:00,296.69,GB,USD,195.88
+BA1002,SUB102,Testing,East US,Azure Functions,Database,Hot LRS,2026-03-01 22:00:00,190.58,Hours,USD,114.37
+BA1002,SUB103,Testing,West US,Blob Storage,Storage,Bandwidth,2026-03-01 23:00:00,251.47,GB,USD,174.82
+BA1002,SUB103,Production,West US,Blob Storage,Storage,D2s v3,2026-03-02 00:00:00,302.93,Hours,USD,97.6
+BA1002,SUB103,Analytics,West US,Azure Functions,Networking,SQL S0,2026-03-02 01:00:00,280.39,GB,USD,40.82
+BA1002,SUB102,Testing,Europe,Blob Storage,Storage,D2s v3,2026-03-02 02:00:00,243.72,GB,USD,100.14
+BA1003,SUB103,Analytics,West US,Virtual Machines,Compute,Bandwidth,2026-03-02 03:00:00,252.96,GB,USD,145.41
+BA1001,SUB102,Production,Europe,Blob Storage,Networking,Hot LRS,2026-03-02 04:00:00,89.03,Hours,USD,237.07
+BA1003,SUB103,Testing,East US,Azure Functions,Storage,SQL S0,2026-03-02 05:00:00,406.55,GB,USD,18.12
+BA1001,SUB103,Production,Central India,Virtual Machines,Networking,D2s v3,2026-03-02 06:00:00,271.34,Hours,USD,127.34
+BA1003,SUB101,Analytics,Central India,SQL Database,Compute,D2s v3,2026-03-02 07:00:00,66.41,Hours,USD,82.9
+BA1002,SUB102,Analytics,Central India,Azure Functions,Compute,Bandwidth,2026-03-02 08:00:00,383.31,Requests,USD,127.57
+BA1001,SUB101,Production,Central India,Azure Functions,Storage,SQL S0,2026-03-02 09:00:00,466.29,GB,USD,6.97
+BA1001,SUB101,Development,Europe,SQL Database,Networking,Hot LRS,2026-03-02 10:00:00,473.71,Requests,USD,78.94
+BA1003,SUB101,Testing,Europe,Azure Functions,Storage,Bandwidth,2026-03-02 11:00:00,185.14,Requests,USD,205.15
+BA1003,SUB102,Analytics,West US,Blob Storage,Storage,SQL S0,2026-03-02 12:00:00,68.62,Hours,USD,138.93
+BA1001,SUB102,Analytics,Europe,SQL Database,Networking,D2s v3,2026-03-02 13:00:00,259.68,GB,USD,113.2
+BA1003,SUB103,Testing,West US,Azure Functions,Storage,Bandwidth,2026-03-02 14:00:00,57.19,Hours,USD,72.1
+BA1003,SUB101,Production,West US,SQL Database,Compute,D2s v3,2026-03-02 15:00:00,467.06,Hours,USD,75.21
+BA1003,SUB103,Production,Central India,SQL Database,Networking,D2s v3,2026-03-02 16:00:00,92.61,GB,USD,96.39
+BA1002,SUB101,Production,Europe,SQL Database,Networking,Bandwidth,2026-03-02 17:00:00,127.13,Hours,USD,209.06
+BA1002,SUB102,Development,Europe,Virtual Machines,Networking,Bandwidth,2026-03-02 18:00:00,203.91,GB,USD,241.84
+BA1003,SUB102,Development,West US,Azure Functions,Networking,Bandwidth,2026-03-02 19:00:00,192.2,GB,USD,110.23
+BA1003,SUB102,Analytics,West US,Virtual Machines,Storage,Bandwidth,2026-03-02 20:00:00,397.54,Hours,USD,98.94
+BA1002,SUB101,Production,East US,Azure Functions,Storage,Bandwidth,2026-03-02 21:00:00,228.7,Hours,USD,211.79
+BA1002,SUB102,Testing,East US,Blob Storage,Compute,D2s v3,2026-03-02 22:00:00,86.21,Requests,USD,107.3
+BA1001,SUB101,Analytics,West US,Blob Storage,Database,Hot LRS,2026-03-02 23:00:00,134.34,Hours,USD,138.45
+BA1001,SUB103,Testing,East US,Blob Storage,Database,Hot LRS,2026-03-03 00:00:00,255.05,GB,USD,58.5
+BA1002,SUB101,Analytics,East US,Azure Functions,Compute,Bandwidth,2026-03-03 01:00:00,74.58,Requests,USD,186.13
+BA1003,SUB103,Development,West US,SQL Database,Database,D2s v3,2026-03-03 02:00:00,306.22,GB,USD,133.47
+BA1003,SUB101,Analytics,West US,SQL Database,Compute,Hot LRS,2026-03-03 03:00:00,283.31,Requests,USD,202.45
+BA1003,SUB103,Development,Europe,Virtual Machines,Storage,Hot LRS,2026-03-03 04:00:00,357.64,Hours,USD,195.4
+BA1003,SUB102,Analytics,West US,Virtual Machines,Networking,Hot LRS,2026-03-03 05:00:00,468.91,Hours,USD,54.54
+BA1001,SUB103,Production,West US,Blob Storage,Networking,D2s v3,2026-03-03 06:00:00,456.22,Hours,USD,179.19
+BA1002,SUB102,Testing,Central India,Virtual Machines,Storage,Bandwidth,2026-03-03 07:00:00,473.09,GB,USD,200.21
+BA1003,SUB102,Production,Europe,Azure Functions,Networking,Bandwidth,2026-03-03 08:00:00,123.11,Requests,USD,87.18
+BA1001,SUB103,Analytics,Europe,Azure Functions,Networking,Bandwidth,2026-03-03 09:00:00,66.65,GB,USD,43.98
+BA1003,SUB101,Analytics,Europe,Virtual Machines,Database,SQL S0,2026-03-03 10:00:00,151.84,Requests,USD,1.66
+BA1002,SUB101,Analytics,Central India,Virtual Machines,Storage,SQL S0,2026-03-03 11:00:00,447.65,Hours,USD,113.28
+BA1001,SUB101,Development,West US,Virtual Machines,Database,SQL S0,2026-03-03 12:00:00,486.05,GB,USD,88.76
+BA1002,SUB101,Testing,Europe,Virtual Machines,Database,D2s v3,2026-03-03 13:00:00,429.8,Hours,USD,139.17
+BA1002,SUB101,Testing,Europe,Blob Storage,Networking,Hot LRS,2026-03-03 14:00:00,55.9,GB,USD,47.82
+BA1001,SUB102,Analytics,East US,Blob Storage,Networking,Hot LRS,2026-03-03 15:00:00,473.77,Hours,USD,215.06
+BA1001,SUB101,Analytics,Europe,Virtual Machines,Storage,D2s v3,2026-03-03 16:00:00,212.26,GB,USD,65.18
+BA1001,SUB102,Development,West US,Azure Functions,Networking,D2s v3,2026-03-03 17:00:00,5.65,GB,USD,57.38
+BA1001,SUB102,Production,West US,Blob Storage,Networking,Bandwidth,2026-03-03 18:00:00,221.75,Requests,USD,120.7
+BA1001,SUB102,Production,East US,Azure Functions,Storage,Bandwidth,2026-03-03 19:00:00,23.99,Hours,USD,125.21
+BA1001,SUB103,Testing,Europe,SQL Database,Networking,SQL S0,2026-03-03 20:00:00,272.4,Requests,USD,54.56
+BA1001,SUB103,Development,Europe,Azure Functions,Database,SQL S0,2026-03-03 21:00:00,169.94,Requests,USD,68.69
+BA1003,SUB102,Analytics,Europe,Virtual Machines,Storage,D2s v3,2026-03-03 22:00:00,237.24,Hours,USD,43.26
+BA1002,SUB103,Testing,Central India,SQL Database,Networking,SQL S0,2026-03-03 23:00:00,306.97,GB,USD,179.9
+BA1001,SUB101,Development,Europe,Blob Storage,Compute,Hot LRS,2026-03-04 00:00:00,434.53,Requests,USD,192.75
+BA1003,SUB101,Production,West US,Blob Storage,Storage,D2s v3,2026-03-04 01:00:00,331.29,Hours,USD,116.12
+BA1003,SUB102,Development,West US,SQL Database,Storage,D2s v3,2026-03-04 02:00:00,217.59,GB,USD,178.81
+BA1003,SUB101,Production,Central India,Azure Functions,Compute,Hot LRS,2026-03-04 03:00:00,409.89,Requests,USD,184.25
+BA1002,SUB102,Development,Central India,Blob Storage,Networking,Bandwidth,2026-03-04 04:00:00,452.89,Requests,USD,35.43
+BA1001,SUB102,Testing,Europe,Virtual Machines,Networking,Bandwidth,2026-03-04 05:00:00,60.76,Requests,USD,241.58
+BA1003,SUB101,Production,East US,SQL Database,Storage,Hot LRS,2026-03-04 06:00:00,266.43,GB,USD,205.44
+BA1002,SUB103,Testing,Central India,Virtual Machines,Storage,Hot LRS,2026-03-04 07:00:00,142.97,Requests,USD,51.92
+BA1002,SUB101,Testing,Central India,SQL Database,Networking,SQL S0,2026-03-04 08:00:00,24.48,GB,USD,47.36
+BA1002,SUB101,Production,Europe,Blob Storage,Networking,D2s v3,2026-03-04 09:00:00,334.6,Requests,USD,32.29
+BA1003,SUB102,Production,Europe,Azure Functions,Database,SQL S0,2026-03-04 10:00:00,431.52,Hours,USD,35.46
+BA1001,SUB102,Analytics,Central India,SQL Database,Storage,Hot LRS,2026-03-04 11:00:00,82.29,Requests,USD,187.29
