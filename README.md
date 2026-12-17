@@ -1,2 +1,12 @@
-# FinOpsFlow-Cloud-Cost-Intelligence-Unit-Economics-Engine
-Team no-17, Data Analytics, 1- Tejas Gahire(Lead),2-Nisha Richel,3- Vaishnavi Bhatsangave, 4- Narmada somgani
+# FinOpsFlow - Cloud Cost Intelligence and Unit Economics Engine
+
+**Team No:** 17
+
+**Domain:** Data Analytics
+
+## Team Members
+
+1. Tejas Gahire (Team Lead)
+2. Nisha Richel
+3. Vaishnavi Bhatsangave
+4. Narmada Somgani
