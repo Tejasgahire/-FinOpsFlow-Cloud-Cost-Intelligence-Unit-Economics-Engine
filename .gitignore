@@ -227,3 +227,11 @@ __marimo__/
 !.env.example
 .vscode/
 .DS_Store
+# FinOpsFlow generated data files
+*.parquet
+*.zip
+FinOpsFlow_Parquet_Outputs/
+temp_parquet/
+
+# Local database files
+*.duckdb
