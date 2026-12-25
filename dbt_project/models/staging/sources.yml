@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: finops
+    description: "FinOpsFlow source tables."
+    schema: main
+    tables:
+      - name: focus_normalized
+        description: "Combined AWS and Azure normalized cloud cost source table."
