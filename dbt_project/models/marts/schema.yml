@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: fct_cloud_cost
+    description: "Combines AWS and Azure cloud cost records while preserving original billed costs and provider-specific fields."
+    columns:
+      - name: cloud_provider
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['AWS', 'Azure']
+      - name: source_row_number
+        data_tests:
+          - not_null
+      - name: BilledCost
+        data_tests:
+          - not_null

@@ -1,0 +1,37 @@
+version: 2
+
+models:
+  - name: stg_finops_aws
+    description: "AWS rows from finops.focus_normalized."
+    columns:
+      - name: BilledCost
+        data_tests:
+          - not_null
+      - name: source_row_number
+        data_tests:
+          - not_null
+      - name: service_name
+        data_tests:
+          - not_null
+      - name: x_aws_billing_period_start
+        data_tests:
+          - not_null
+      - name: x_aws_charge_period_start
+        data_tests:
+          - not_null
+
+  - name: stg_finops_azure
+    description: "Azure rows from finops.focus_normalized."
+    columns:
+      - name: BilledCost
+        data_tests:
+          - not_null
+      - name: source_row_number
+        data_tests:
+          - not_null
+      - name: service_product
+        data_tests:
+          - not_null
+      - name: azure_source_date
+        data_tests:
+          - not_null
