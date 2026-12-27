@@ -8,3 +8,6 @@ pyarrow
 # Testing dependencies
 pytest
 httpx
+
+# dbt transformation dependencies
+dbt-duckdb==1.12.0
