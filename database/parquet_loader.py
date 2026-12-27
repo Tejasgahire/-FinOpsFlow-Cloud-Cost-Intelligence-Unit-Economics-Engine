@@ -13,35 +13,52 @@ PARQUET_TABLES = {
 
 
 def load_parquet_files():
-    db = DuckDBManager()
+    """Load all Parquet datasets into DuckDB safely."""
 
-    try:
-        print("\nFINOPSFLOW - DUCKDB PARQUET INTEGRATION")
+    print("\nFINOPSFLOW - DUCKDB PARQUET INTEGRATION")
 
-        for table_name, file_path in PARQUET_TABLES.items():
+    # Validate all files before modifying database tables.
+    missing_files = [
+        str(file_path)
+        for file_path in PARQUET_TABLES.values()
+        if not file_path.is_file()
+    ]
 
-            if not file_path.exists():
-                raise FileNotFoundError(f"Missing file: {file_path}")
+    if missing_files:
+        raise FileNotFoundError(
+            "Missing Parquet files:\n" + "\n".join(missing_files)
+        )
 
-            parquet_path = file_path.as_posix()
+    with DuckDBManager() as db:
+        try:
+            db.execute_query("BEGIN TRANSACTION")
 
-            query = f"""
-                CREATE OR REPLACE TABLE {table_name} AS
-                SELECT * FROM read_parquet('{parquet_path}')
-            """
+            for table_name, file_path in PARQUET_TABLES.items():
 
-            db.execute_query(query)
+                db.execute_query(
+                    f"""
+                    CREATE OR REPLACE TABLE {table_name} AS
+                    SELECT * FROM read_parquet(?)
+                    """,
+                    [str(file_path)]
+                )
 
-            count = db.fetch_all(
-                f"SELECT COUNT(*) FROM {table_name}"
-            )[0][0]
+                count = db.fetch_all(
+                    f"SELECT COUNT(*) FROM {table_name}"
+                )[0][0]
 
-            print(f"{table_name}: {count} records loaded successfully.")
+                print(
+                    f"{table_name}: "
+                    f"{count} records loaded successfully."
+                )
 
-        print("\nAll five datasets loaded successfully.")
+            db.execute_query("COMMIT")
 
-    finally:
-        db.close()
+            print("\nAll five datasets loaded successfully.")
+
+        except Exception:
+            db.execute_query("ROLLBACK")
+            raise
 
 
 if __name__ == "__main__":
