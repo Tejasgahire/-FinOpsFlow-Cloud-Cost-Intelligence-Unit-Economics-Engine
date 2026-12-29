@@ -1,6 +1,7 @@
 from fastapi.testclient import TestClient
 
 from backend.app.main import app
+import backend.app.main as main
 
 client = TestClient(app)
 
@@ -17,6 +18,7 @@ def test_health_endpoint():
 
     assert response.status_code == 200
     assert response.json()["status"] == "healthy"
+    assert response.json()["database"] == "connected"
 
 
 def test_summary_endpoint():
@@ -85,3 +87,45 @@ def test_category_breakdown_endpoint():
 
     assert response.status_code == 200
     assert len(response.json()) > 0
+
+
+def test_health_endpoint_database_failure(monkeypatch):
+
+    class BrokenDatabase:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, exc_type, exc_value, traceback):
+            return False
+
+        def fetch_all(self, query):
+            raise RuntimeError("Database unavailable")
+
+    monkeypatch.setattr(main, "DuckDBManager", BrokenDatabase)
+
+    response = client.get("/health")
+
+    assert response.status_code == 503
+    assert response.json()["detail"] == "Database connection unavailable"
+def test_health_endpoint_executes_query_and_closes_connection(monkeypatch):
+    calls = {"query": None, "closed": False}
+
+    class MockDatabase:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, exc_type, exc_value, traceback):
+            calls["closed"] = True
+            return False
+
+        def fetch_all(self, query):
+            calls["query"] = query
+            return [(1,)]
+
+    monkeypatch.setattr(main, "DuckDBManager", MockDatabase)
+
+    response = client.get("/health")
+
+    assert response.status_code == 200
+    assert calls["query"] == "SELECT 1"
+    assert calls["closed"] is True
