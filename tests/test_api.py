@@ -129,3 +129,69 @@ def test_health_endpoint_executes_query_and_closes_connection(monkeypatch):
     assert response.status_code == 200
     assert calls["query"] == "SELECT 1"
     assert calls["closed"] is True
+def test_analytics_response_schema_fields():
+    expected_fields = {
+        "/api/summary": {
+            "provider", "total_records", "positive_cost",
+            "negative_cost", "net_cost", "spending_percentage"
+        },
+        "/api/service-breakdown": {
+            "provider", "service", "total_records", "positive_cost",
+            "negative_cost", "net_cost", "spending_percentage"
+        },
+        "/api/daily-trends": {
+            "provider", "usage_date", "total_records",
+            "positive_cost", "negative_cost", "net_cost"
+        },
+        "/api/negative-costs": {
+            "provider", "total_records", "negative_records",
+            "total_negative_cost", "affected_services",
+            "negative_record_percentage"
+        },
+        "/api/top-services": {
+            "provider", "service", "total_records", "net_cost", "rank"
+        },
+        "/api/region-breakdown": {
+            "provider", "region", "total_records", "net_cost",
+            "negative_cost"
+        },
+        "/api/category-breakdown": {
+            "provider", "category", "total_records", "net_cost",
+            "positive_cost", "negative_cost"
+        }
+    }
+
+    for endpoint, fields in expected_fields.items():
+        response = client.get(endpoint)
+
+        assert response.status_code == 200
+
+        data = response.json()
+
+        assert len(data) > 0
+        assert set(data[0].keys()) == fields
+
+
+def test_analytics_response_schemas_in_openapi():
+    openapi = client.get("/openapi.json").json()
+
+    endpoints = [
+        "/api/summary",
+        "/api/service-breakdown",
+        "/api/daily-trends",
+        "/api/negative-costs",
+        "/api/top-services",
+        "/api/region-breakdown",
+        "/api/category-breakdown"
+    ]
+
+    for endpoint in endpoints:
+        response_schema = (
+            openapi["paths"][endpoint]["get"]
+            ["responses"]["200"]["content"]
+            ["application/json"]["schema"]
+        )
+
+        assert response_schema["type"] == "array"
+        assert "items" in response_schema
+        assert "$ref" in response_schema["items"]

@@ -11,6 +11,16 @@ from backend.app.services.analytics import (
     get_cost_category_breakdown
 )
 
+from backend.app.schemas.analytics_schemas import (
+    ProviderSummary,
+    ServiceBreakdown,
+    DailyTrend,
+    NegativeCostSummary,
+    TopService,
+    RegionBreakdown,
+    CategoryBreakdown
+)
+
 router = APIRouter(prefix="/api", tags=["Cloud Cost Analytics"])
 
 logger = logging.getLogger(__name__)
@@ -27,38 +37,38 @@ def execute_analytics(function, *args):
         )
 
 
-@router.get("/summary")
+@router.get("/summary", response_model=list[ProviderSummary])
 def provider_summary():
     return execute_analytics(get_provider_cost_summary)
 
 
-@router.get("/service-breakdown")
+@router.get("/service-breakdown", response_model=list[ServiceBreakdown])
 def service_breakdown():
     return execute_analytics(get_service_cost_breakdown)
 
 
-@router.get("/daily-trends")
+@router.get("/daily-trends", response_model=list[DailyTrend])
 def daily_trends():
     return execute_analytics(get_daily_cost_trends)
 
 
-@router.get("/negative-costs")
+@router.get("/negative-costs", response_model=list[NegativeCostSummary])
 def negative_costs():
     return execute_analytics(get_negative_cost_summary)
 
 
-@router.get("/top-services")
+@router.get("/top-services", response_model=list[TopService])
 def top_services(
     top_n: int = Query(default=10, ge=1, le=100)
 ):
     return execute_analytics(get_top_spending_services, top_n)
 
 
-@router.get("/region-breakdown")
+@router.get("/region-breakdown", response_model=list[RegionBreakdown])
 def region_breakdown():
     return execute_analytics(get_region_cost_breakdown)
 
 
-@router.get("/category-breakdown")
+@router.get("/category-breakdown", response_model=list[CategoryBreakdown])
 def category_breakdown():
     return execute_analytics(get_cost_category_breakdown)
