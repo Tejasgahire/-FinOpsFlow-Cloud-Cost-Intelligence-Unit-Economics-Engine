@@ -1,11 +1,16 @@
 from fastapi.testclient import TestClient
 import backend.app.routes.analytics_routes as analytics_routes
+import backend.app.main as main
 
 from backend.app.main import app
-import backend.app.main as main
+
 
 client = TestClient(app)
 
+
+# --------------------------------------------------
+# Basic API Endpoint Tests
+# --------------------------------------------------
 
 def test_home_endpoint():
     response = client.get("/")
@@ -90,6 +95,10 @@ def test_category_breakdown_endpoint():
     assert len(response.json()) > 0
 
 
+# --------------------------------------------------
+# Database Health Check Tests
+# --------------------------------------------------
+
 def test_health_endpoint_database_failure(monkeypatch):
 
     class BrokenDatabase:
@@ -108,6 +117,8 @@ def test_health_endpoint_database_failure(monkeypatch):
 
     assert response.status_code == 503
     assert response.json()["detail"] == "Database connection unavailable"
+
+
 def test_health_endpoint_executes_query_and_closes_connection(monkeypatch):
     calls = {"query": None, "closed": False}
 
@@ -130,6 +141,12 @@ def test_health_endpoint_executes_query_and_closes_connection(monkeypatch):
     assert response.status_code == 200
     assert calls["query"] == "SELECT 1"
     assert calls["closed"] is True
+
+
+# --------------------------------------------------
+# API Response Schema Tests
+# --------------------------------------------------
+
 def test_analytics_response_schema_fields():
     expected_fields = {
         "/api/summary": {
@@ -196,6 +213,8 @@ def test_analytics_response_schemas_in_openapi():
         assert response_schema["type"] == "array"
         assert "items" in response_schema
         assert "$ref" in response_schema["items"]
+
+
 def test_analytics_response_data_types():
     endpoint_fields = {
         "/api/summary": {
@@ -256,6 +275,8 @@ def test_analytics_response_data_types():
             for field in fields["numeric"]:
                 assert isinstance(record[field], (int, float))
                 assert not isinstance(record[field], bool)
+
+
 def test_analytics_response_required_values_not_null():
     endpoints = [
         "/api/summary",
@@ -280,6 +301,12 @@ def test_analytics_response_required_values_not_null():
                 assert value is not None, (
                     f"{endpoint}: Required field '{field}' is None"
                 )
+
+
+# --------------------------------------------------
+# API Parameter Validation Tests
+# --------------------------------------------------
+
 def test_top_services_valid_boundary_values():
     for top_n in [1, 100]:
         response = client.get(
@@ -294,6 +321,8 @@ def test_top_services_valid_boundary_values():
         for record in data:
             assert record["rank"] <= top_n
             assert record["rank"] >= 1
+
+
 def test_top_services_invalid_parameter_types():
     invalid_values = ["abc", "1.5", ""]
 
@@ -303,7 +332,14 @@ def test_top_services_invalid_parameter_types():
         )
 
         assert response.status_code == 422
+
+
+# --------------------------------------------------
+# Analytics Error Handling Tests
+# --------------------------------------------------
+
 def test_analytics_endpoint_database_failure(monkeypatch, caplog):
+
     def broken_analytics():
         raise RuntimeError("Database unavailable")
 
@@ -322,7 +358,10 @@ def test_analytics_endpoint_database_failure(monkeypatch, caplog):
     )
 
     assert "Analytics execution failed" in caplog.text
+
+
 def test_analytics_endpoint_empty_response(monkeypatch):
+
     def empty_analytics():
         return []
 
@@ -336,3 +375,57 @@ def test_analytics_endpoint_empty_response(monkeypatch):
 
     assert response.status_code == 200
     assert response.json() == []
+
+
+# --------------------------------------------------
+# CORS Configuration and Security Tests
+# --------------------------------------------------
+
+def test_cors_allows_frontend_origin():
+    response = client.get(
+        "/",
+        headers={"Origin": "http://localhost:5173"}
+    )
+
+    assert response.status_code == 200
+    assert response.headers["access-control-allow-origin"] == (
+        "http://localhost:5173"
+    )
+
+
+def test_cors_preflight_request():
+    response = client.options(
+        "/api/summary",
+        headers={
+            "Origin": "http://localhost:5173",
+            "Access-Control-Request-Method": "GET"
+        }
+    )
+
+    assert response.status_code == 200
+    assert response.headers["access-control-allow-origin"] == (
+        "http://localhost:5173"
+    )
+    assert "GET" in response.headers["access-control-allow-methods"]
+
+
+def test_cors_allows_alternate_frontend_origin():
+    response = client.get(
+        "/",
+        headers={"Origin": "http://127.0.0.1:5173"}
+    )
+
+    assert response.status_code == 200
+    assert response.headers["access-control-allow-origin"] == (
+        "http://127.0.0.1:5173"
+    )
+
+
+def test_cors_rejects_unauthorized_origin():
+    response = client.get(
+        "/",
+        headers={"Origin": "http://unauthorized.example"}
+    )
+
+    assert response.status_code == 200
+    assert "access-control-allow-origin" not in response.headers
