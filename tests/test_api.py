@@ -1,4 +1,5 @@
 from fastapi.testclient import TestClient
+import backend.app.routes.analytics_routes as analytics_routes
 
 from backend.app.main import app
 import backend.app.main as main
@@ -195,3 +196,143 @@ def test_analytics_response_schemas_in_openapi():
         assert response_schema["type"] == "array"
         assert "items" in response_schema
         assert "$ref" in response_schema["items"]
+def test_analytics_response_data_types():
+    endpoint_fields = {
+        "/api/summary": {
+            "string": ["provider"],
+            "numeric": [
+                "total_records", "positive_cost", "negative_cost",
+                "net_cost", "spending_percentage"
+            ]
+        },
+        "/api/service-breakdown": {
+            "string": ["provider", "service"],
+            "numeric": [
+                "total_records", "positive_cost", "negative_cost",
+                "net_cost", "spending_percentage"
+            ]
+        },
+        "/api/daily-trends": {
+            "string": ["provider", "usage_date"],
+            "numeric": [
+                "total_records", "positive_cost",
+                "negative_cost", "net_cost"
+            ]
+        },
+        "/api/negative-costs": {
+            "string": ["provider"],
+            "numeric": [
+                "total_records", "negative_records",
+                "total_negative_cost", "affected_services",
+                "negative_record_percentage"
+            ]
+        },
+        "/api/top-services": {
+            "string": ["provider", "service"],
+            "numeric": ["total_records", "net_cost", "rank"]
+        },
+        "/api/region-breakdown": {
+            "string": ["provider", "region"],
+            "numeric": ["total_records", "net_cost", "negative_cost"]
+        },
+        "/api/category-breakdown": {
+            "string": ["provider", "category"],
+            "numeric": [
+                "total_records", "net_cost",
+                "positive_cost", "negative_cost"
+            ]
+        }
+    }
+
+    for endpoint, fields in endpoint_fields.items():
+        response = client.get(endpoint)
+
+        assert response.status_code == 200
+
+        for record in response.json():
+            for field in fields["string"]:
+                assert isinstance(record[field], str)
+
+            for field in fields["numeric"]:
+                assert isinstance(record[field], (int, float))
+                assert not isinstance(record[field], bool)
+def test_analytics_response_required_values_not_null():
+    endpoints = [
+        "/api/summary",
+        "/api/service-breakdown",
+        "/api/daily-trends",
+        "/api/negative-costs",
+        "/api/top-services",
+        "/api/region-breakdown",
+        "/api/category-breakdown"
+    ]
+
+    for endpoint in endpoints:
+        response = client.get(endpoint)
+
+        assert response.status_code == 200
+
+        data = response.json()
+        assert len(data) > 0
+
+        for record in data:
+            for field, value in record.items():
+                assert value is not None, (
+                    f"{endpoint}: Required field '{field}' is None"
+                )
+def test_top_services_valid_boundary_values():
+    for top_n in [1, 100]:
+        response = client.get(
+            f"/api/top-services?top_n={top_n}"
+        )
+
+        assert response.status_code == 200
+
+        data = response.json()
+        assert len(data) > 0
+
+        for record in data:
+            assert record["rank"] <= top_n
+            assert record["rank"] >= 1
+def test_top_services_invalid_parameter_types():
+    invalid_values = ["abc", "1.5", ""]
+
+    for value in invalid_values:
+        response = client.get(
+            f"/api/top-services?top_n={value}"
+        )
+
+        assert response.status_code == 422
+def test_analytics_endpoint_database_failure(monkeypatch, caplog):
+    def broken_analytics():
+        raise RuntimeError("Database unavailable")
+
+    monkeypatch.setattr(
+        analytics_routes,
+        "get_provider_cost_summary",
+        broken_analytics
+    )
+
+    response = client.get("/api/summary")
+
+    assert response.status_code == 500
+
+    assert response.json()["detail"] == (
+        "Analytics request failed. Check server logs."
+    )
+
+    assert "Analytics execution failed" in caplog.text
+def test_analytics_endpoint_empty_response(monkeypatch):
+    def empty_analytics():
+        return []
+
+    monkeypatch.setattr(
+        analytics_routes,
+        "get_provider_cost_summary",
+        empty_analytics
+    )
+
+    response = client.get("/api/summary")
+
+    assert response.status_code == 200
+    assert response.json() == []
