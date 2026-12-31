@@ -1,6 +1,8 @@
 from fastapi.testclient import TestClient
 import backend.app.routes.analytics_routes as analytics_routes
 import backend.app.main as main
+import logging
+from fastapi import HTTPException
 
 from backend.app.main import app
 
@@ -338,6 +340,10 @@ def test_top_services_invalid_parameter_types():
 # Analytics Error Handling Tests
 # --------------------------------------------------
 
+# --------------------------------------------------
+# Analytics Error Handling Tests
+# --------------------------------------------------
+
 def test_analytics_endpoint_database_failure(monkeypatch, caplog):
 
     def broken_analytics():
@@ -349,7 +355,11 @@ def test_analytics_endpoint_database_failure(monkeypatch, caplog):
         broken_analytics
     )
 
-    response = client.get("/api/summary")
+    with caplog.at_level(
+        logging.ERROR,
+        logger="backend.app.routes.analytics_routes"
+    ):
+        response = client.get("/api/summary")
 
     assert response.status_code == 500
 
@@ -357,7 +367,77 @@ def test_analytics_endpoint_database_failure(monkeypatch, caplog):
         "Analytics request failed. Check server logs."
     )
 
-    assert "Analytics execution failed" in caplog.text
+    assert (
+        "Analytics execution failed for endpoint: summary"
+        in caplog.text
+    )
+
+    assert "RuntimeError: Database unavailable" in caplog.text
+
+
+def test_analytics_endpoint_preserves_http_exception(monkeypatch):
+
+    def forbidden_analytics():
+        raise HTTPException(
+            status_code=403,
+            detail="Access forbidden"
+        )
+
+    monkeypatch.setattr(
+        analytics_routes,
+        "get_provider_cost_summary",
+        forbidden_analytics
+    )
+
+    response = client.get("/api/summary")
+
+    assert response.status_code == 403
+    assert response.json()["detail"] == "Access forbidden"
+
+
+def test_analytics_endpoint_preserves_not_found_exception(monkeypatch):
+
+    def missing_resource():
+        raise HTTPException(
+            status_code=404,
+            detail="Resource not found"
+        )
+
+    monkeypatch.setattr(
+        analytics_routes,
+        "get_service_cost_breakdown",
+        missing_resource
+    )
+
+    response = client.get("/api/service-breakdown")
+
+    assert response.status_code == 404
+    assert response.json()["detail"] == "Resource not found"
+
+
+def test_analytics_endpoint_logs_correct_endpoint(monkeypatch, caplog):
+
+    def broken_analytics():
+        raise RuntimeError("Region database failure")
+
+    monkeypatch.setattr(
+        analytics_routes,
+        "get_region_cost_breakdown",
+        broken_analytics
+    )
+
+    with caplog.at_level(
+        logging.ERROR,
+        logger="backend.app.routes.analytics_routes"
+    ):
+        response = client.get("/api/region-breakdown")
+
+    assert response.status_code == 500
+
+    assert (
+        "Analytics execution failed for endpoint: region-breakdown"
+        in caplog.text
+    )
 
 
 def test_analytics_endpoint_empty_response(monkeypatch):
@@ -375,7 +455,6 @@ def test_analytics_endpoint_empty_response(monkeypatch):
 
     assert response.status_code == 200
     assert response.json() == []
-
 
 # --------------------------------------------------
 # CORS Configuration and Security Tests
